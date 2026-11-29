@@ -1,6 +1,246 @@
 {
-  "last_updated": "2026-11-28T03:36:54.130Z",
+  "last_updated": "2026-11-29T02:43:19.379Z",
   "articles": [
+    {
+      "id": "bba987f969e20478",
+      "title": "How to easily measure temperature with a Raspberry Pi",
+      "url": "https://berthub.eu/articles/posts/measuring-temperature-raspberry-pi/",
+      "source": "Bert Hubert's writings",
+      "source_url": "https://berthub.eu/articles/",
+      "published": "2026-11-28T12:50:00.000Z",
+      "summary_en": "The author explores affordable methods for measuring room temperature using a Raspberry Pi while avoiding soldering. The article highlights the challenge of finding a simple, non-soldering solution for electronics beginners.",
+      "summary_zh": "作者探討如何使用樹莓派以經濟實惠的方式測量室溫，同時堅持不焊接的原則。文章強調了對於電子初學者而言，尋找簡單且無需焊接的解決方案所面臨的挑戰。",
+      "keywords": [
+        "Raspberry Pi",
+        "temperature sensor",
+        "electronics",
+        "DIY",
+        "no-solder"
+      ],
+      "pacer": "P",
+      "pacer_reason_en": "The article is framed as a practical project guide aimed at finding a specific, easy-to-implement solution for a task.",
+      "pacer_reason_zh": "該文章旨在尋找特定任務的實作解決方案，屬於實用的專案指南性質。"
+    },
+    {
+      "id": "383b6d1640104579",
+      "title": "Reading List 11/28/2026",
+      "url": "https://www.construction-physics.com/p/reading-list-11282026",
+      "source": "Construction Physics",
+      "source_url": "https://www.construction-physics.com/",
+      "published": "2026-11-28T18:16:29.000Z",
+      "summary_en": "This digest explores current developments across construction, energy, and aerospace industries. Key topics include the operational challenges facing modular housing startup Boxabl, rising electricity demands in Asia, and recent updates regarding SpaceX’s satellite initiatives and Anthropic’s computational infrastructure.",
+      "summary_zh": "本篇摘要探討了建築、能源及航太產業的最新發展。重點內容涵蓋模組化房屋新創公司 Boxabl 面臨的營運挑戰、亞洲不斷增長的電力需求，以及 SpaceX 衛星計畫與 Anthropic 運算基礎設施的最新進展。",
+      "keywords": [
+        "Construction",
+        "Energy",
+        "SpaceX",
+        "Anthropic",
+        "Boxabl"
+      ],
+      "pacer": "R",
+      "pacer_reason_en": "The article is a curated list of various industry news items and external links, serving as a reference digest for readers.",
+      "pacer_reason_zh": "本文為各產業新聞與外部連結的精選列表，作為讀者的參考摘要。"
+    },
+    {
+      "id": "f83da7c4622ea279",
+      "title": "This Week in Package Management: 28 November 2026",
+      "url": "https://nesbitt.io/2026/11/28/this-week-in-package-management.html",
+      "source": "Andrew Nesbitt",
+      "source_url": "https://nesbitt.io/",
+      "published": "2026-11-28T10:00:00.000Z",
+      "summary_en": "This weekly digest covers critical security vulnerabilities affecting major package managers, including a server compromise at Hex.pm and remote code execution risks in Composer and pnpm. It advises users to reset security credentials and update their software to the latest versions to mitigate these exploits.",
+      "summary_zh": "本週摘要涵蓋了影響主要套件管理器的重大安全性漏洞，包括 Hex.pm 的伺服器受駭事件，以及 Composer 與 pnpm 中的遠端程式碼執行風險。建議使用者重設安全性憑證並更新軟體版本，以降低這些攻擊帶來的威脅。",
+      "keywords": [
+        "package management",
+        "cybersecurity",
+        "Hex.pm",
+        "Composer",
+        "vulnerabilities"
+      ],
+      "pacer": "R",
+      "pacer_reason_en": "The article functions as a periodic reference collection of news and security updates for package management systems.",
+      "pacer_reason_zh": "本文作為套件管理系統新聞與安全性更新的定期參考彙整。"
+    },
+    {
+      "id": "490f56bc7e51de84",
+      "title": "An elementary refutation of ETH",
+      "url": "https://www.johndcook.com/blog/2026/11/28/elementary-refutation-of-eth/",
+      "source": "John D. Cook",
+      "source_url": "https://www.johndcook.com/blog",
+      "published": "2026-11-28T22:48:04.000Z",
+      "summary_en": "Researchers Noam Mazor and Rafael Pass have released a new, self-contained paper that claims to refute the Exponential Time Hypothesis (ETH). This follows recent similar claims by Anthropic and OpenAI, highlighting ongoing academic interest in the validity of this computational complexity assumption.",
+      "summary_zh": "研究人員 Noam Mazor 和 Rafael Pass 發表了一篇新的論文，聲稱提供了一種簡潔且獨立的證明來反駁指數時間假設 (ETH)。此舉延續了近期 Anthropic 與 OpenAI 對該計算複雜度假設的挑戰，引發了學界的持續關注。",
+      "keywords": [
+        "ETH",
+        "Exponential Time Hypothesis",
+        "Computational Complexity",
+        "Proof",
+        "John D. Cook"
+      ],
+      "pacer": "E",
+      "pacer_reason_en": "The article discusses and evaluates findings related to proofs and research papers, serving as evidence-based commentary on a theoretical topic.",
+      "pacer_reason_zh": "本文討論並評估與證明及研究論文相關的發現，屬於針對理論主題的實證性評論。"
+    },
+    {
+      "id": "9677cf1c8462c0ef",
+      "title": "Cryptography in the Age of AI",
+      "url": "https://www.johndcook.com/blog/2026/11/28/cryptography-and-ai/",
+      "source": "John D. Cook",
+      "source_url": "https://www.johndcook.com/blog",
+      "published": "2026-11-28T20:07:12.000Z",
+      "summary_en": "This article discusses the speculation that AI labs may be withholding advanced cryptographic breakthroughs due to safety and security concerns. The author notes that the absence of AI-assisted proofs in cryptography serves as circumstantial evidence, though it remains unproven.",
+      "summary_zh": "本文探討了關於 AI 實驗室可能因安全考量而隱藏重大密碼學研究成果的推測。作者指出，密碼學在近期 AI 輔助證明的數學領域中缺席，這雖可作為間接證據，但尚不足以證實該推測。",
+      "keywords": [
+        "Cryptography",
+        "AI",
+        "Mathematics",
+        "Security",
+        "AI-assisted proof"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article explores a conceptual question regarding the intersection of AI development and cryptographic advancement.",
+      "pacer_reason_zh": "本文探討了關於人工智慧發展與密碼學進步之間關聯的概念性議題。"
+    },
+    {
+      "id": "18cd5cc386b040e0",
+      "title": "Measures of graph robustness",
+      "url": "https://www.johndcook.com/blog/2026/11/28/graph-robustness/",
+      "source": "John D. Cook",
+      "source_url": "https://www.johndcook.com/blog",
+      "published": "2026-11-28T18:22:51.000Z",
+      "summary_en": "This article explores the various mathematical definitions and metrics used to quantify network robustness. It focuses on how removing specific subsets of nodes affects the fragmentation and structural integrity of a graph.",
+      "summary_zh": "這篇文章探討了用於量化網路強健性的多種數學定義與指標。內容重點在於分析移除特定節點子集後，圖結構如何發生碎片化及其完整性受到的影響。",
+      "keywords": [
+        "graph theory",
+        "network robustness",
+        "graph fragmentation",
+        "node removal",
+        "mathematics"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article explains the theoretical concepts and definitions used to measure how networks respond to node removal.",
+      "pacer_reason_zh": "本文解釋了用於衡量網路在節點移除後反應的理論概念與定義。"
+    },
+    {
+      "id": "48b8323273a8bff4",
+      "title": "Sets of equiangular lines",
+      "url": "https://www.johndcook.com/blog/2026/11/28/equiangular-lines/",
+      "source": "John D. Cook",
+      "source_url": "https://www.johndcook.com/blog",
+      "published": "2026-11-28T16:20:51.000Z",
+      "summary_en": "This article explores the geometric problem of determining the maximum number of equiangular lines that can pass through the origin in n-dimensional space. It discusses the bounds for such sets and illustrates the concept using coordinate axes and examples in the plane.",
+      "summary_zh": "本文探討了在 n 維空間中，通過原點的等角線集合的最大數量問題。文章討論了此類集合的邊界，並通過座標軸和平面上的例子來說明這一幾何概念。",
+      "keywords": [
+        "equiangular lines",
+        "geometry",
+        "linear algebra",
+        "n-dimensional space",
+        "mathematics"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article explains a mathematical concept and its theoretical bounds rather than providing a tutorial or experimental data.",
+      "pacer_reason_zh": "本文旨在解釋數學概念及其理論邊界，而非提供教學指南或實驗數據。"
+    },
+    {
+      "id": "3fc047faf57d6c5f",
+      "title": "Theatre Review: Angels in America Part Two - Perestroika ★★★★★",
+      "url": "https://shkspr.mobi/blog/2026/11/theatre-review-angels-in-america-part-two-perestroika/",
+      "source": "Terence Eden’s Blog",
+      "source_url": "https://shkspr.mobi/blog",
+      "published": "2026-11-28T12:34:08.000Z",
+      "summary_en": "This review praises an amateur production of 'Angels in America: Perestroika,' highlighting the director's ambitious vision and the cast's strong performances. The critic notes the inventive sound design and the production's ability to remain engaging throughout its lengthy three-and-a-half-hour runtime.",
+      "summary_zh": "這篇劇評高度讚揚了業餘劇團對《天使在美國：第二部——倍受驚嚇》的詮釋，肯定了導演的宏大願景與演員的精湛演技。評論指出該劇極具創意的音效設計，以及長達三個半小時的演出全程毫無冷場、引人入勝。",
+      "keywords": [
+        "Angels in America",
+        "Theatre Review",
+        "Perestroika",
+        "Amateur Theatre",
+        "Performance"
+      ],
+      "pacer": "E",
+      "pacer_reason_en": "The content acts as a critique and performance evaluation, providing an assessment of a specific artistic event.",
+      "pacer_reason_zh": "此內容為針對特定藝術活動的評論與評價，屬於對演出成果的評析。"
+    },
+    {
+      "id": "14fb6f4329f4debe",
+      "title": "Pluralistic: Stop hitting yourself (28 Nov 2026)",
+      "url": "https://pluralistic.net/2026/11/28/power-player/",
+      "source": "Pluralistic: Daily links from Cory Doctorow",
+      "source_url": "https://pluralistic.net/",
+      "published": "2026-11-28T13:15:44.000Z",
+      "summary_en": "Cory Doctorow analyzes how conservative ideology often denies the existence of systemic power, framing socioeconomic outcomes solely as individual choices. He argues that this 'power-blindness' is a tool used to justify inequality and avoid addressing structural societal issues.",
+      "summary_zh": "科利·多克托羅（Cory Doctorow）分析了保守主義意識形態如何否認系統性權力的存在，將社會經濟結果僅歸因於個人選擇。他認為這種「對權力的忽視」是合理化不平等並逃避處理結構性社會問題的手段。",
+      "keywords": [
+        "保守主義",
+        "系統性權力",
+        "經濟不平等",
+        "Cory Doctorow",
+        "意識形態"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article is a conceptual critique that explores the philosophical underpinnings and ideological motivations behind conservative political discourse.",
+      "pacer_reason_zh": "本文屬於概念性評論，探討了保守主義政治論述背後的哲學基礎與意識形態動機。"
+    },
+    {
+      "id": "dd05f6b63cb65485",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-11-28T17:45:40.000Z",
+      "summary_en": "Modern LLMs are increasingly capable of generating high-quality, code-defined visual designs like SVGs. This approach allows for precise, iterative edits that are often superior to the results produced by traditional text-to-image models.",
+      "summary_zh": "現代大型語言模型在生成 SVG 等代碼定義的視覺設計方面表現日益出色。這種方法允許使用者進行精確的迭代編輯，效果往往優於傳統的文字轉圖像模型。",
+      "keywords": [
+        "LLM",
+        "SVG",
+        "AI design",
+        "visual reasoning",
+        "Gemini 4 Neon"
+      ],
+      "pacer": "P",
+      "pacer_reason_en": "The article demonstrates a practical, step-by-step workflow for using LLMs to create and refine code-driven graphic designs.",
+      "pacer_reason_zh": "文章展示了使用大型語言模型創建與優化代碼驅動之平面設計的實作步驟流程。"
+    },
+    {
+      "id": "01fcebd386af17fb",
+      "title": "datasette-charts-pie 0.1a0",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-11-28T06:28:23.000Z",
+      "summary_en": "Simon Willison has released datasette-charts-pie 0.1a0, a new plugin for Datasette that adds support for pie, donut, sunburst, and rose charts. This release serves as an example of extending the datasette-charts ecosystem with new visualization types.",
+      "summary_zh": "Simon Willison 發布了 datasette-charts-pie 0.1a0，這是 Datasette 的一個新外掛，增加了對圓餅圖、甜甜圈圖、旭日圖和玫瑰圖的支援。此版本展示了如何擴展 datasette-charts 生態系統並添加新的圖表類型。",
+      "keywords": [
+        "Datasette",
+        "Data Visualization",
+        "Open Source",
+        "Software Release",
+        "Plugins"
+      ],
+      "pacer": "P",
+      "pacer_reason_en": "The post announces a software release and provides live demonstrations of its functionality, acting as a guide to the new plugin's capabilities.",
+      "pacer_reason_zh": "這篇文章宣布了軟體發布並提供其功能的實時演示，作為新外掛功能的引導指南。"
+    },
+    {
+      "id": "6fad819125387f17",
+      "title": "Just pick the smarter model",
+      "url": "https://seangoedecke.com/just-pick-the-smarter-model/",
+      "source": "seangoedecke.com RSS feed",
+      "source_url": "https://seangoedecke.com",
+      "published": "2026-12-01T00:00:00.000Z",
+      "summary_en": "This article argues for the practical benefits of choosing the most capable AI model available rather than over-optimizing for cost or latency. It suggests that selecting the smarter model reduces complexity and long-term development overhead.",
+      "summary_zh": "本文主張選擇最強大的 AI 模型，而非過度優化成本或延遲。作者建議，直接使用更聰明的模型能降低系統複雜度並減少長期的開發開銷。",
+      "keywords": [
+        "AI models",
+        "LLM",
+        "model selection",
+        "artificial intelligence",
+        "tech strategy"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article presents a conceptual argument regarding architectural strategy and decision-making for AI implementation.",
+      "pacer_reason_zh": "本文針對 AI 實作的架構策略與決策邏輯提出了概念性的論點。"
+    },
     {
       "id": "5d5499486e817e35",
       "title": "Protect Your Web Forms Against Spam Bots",
