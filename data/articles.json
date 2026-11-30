@@ -1,6 +1,206 @@
 {
-  "last_updated": "2026-11-29T02:43:19.379Z",
+  "last_updated": "2026-11-30T03:00:17.126Z",
   "articles": [
+    {
+      "id": "4e427910414f9a6b",
+      "title": "Dario Amodei",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/11/29/dario-amodei.html",
+      "source": "the singularity is nearer",
+      "source_url": "https://geohot.github.io//blog/",
+      "published": "2026-11-28T21:00:00.000Z",
+      "summary_en": "Dario Amodei argues that AI risks are best mitigated by preventing centralized power and fostering a pluralistic society. He emphasizes a long-term, optimistic outlook, suggesting that the widespread proliferation of intelligence will ultimately lead to unprecedented civilizational growth.",
+      "summary_zh": "Dario Amodei 認為 AI 風險的最佳緩解方式是防止權力過度集中並推動多元社會。他強調應保持長期的樂觀態度，認為智慧的廣泛普及最終將帶領文明邁向前所未有的高度。",
+      "keywords": [
+        "AI",
+        "Dario Amodei",
+        "plurality",
+        "existential risk",
+        "civilization"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The content focuses on the philosophical and conceptual implications of AI development and the nature of societal risks.",
+      "pacer_reason_zh": "內容側重於人工智慧發展的哲學與概念性影響，以及社會風險的本質探討。"
+    },
+    {
+      "id": "4c644040741922b7",
+      "title": "Laserweb: Decoding and Playing 4K UHD Blu-ray Discs in your browser",
+      "url": "https://jayd.ml/2026/11/29/laserweb-playing-4k-uhd-in-browser.html",
+      "source": "Jayden’s Blog",
+      "source_url": "https://jayd.ml/",
+      "published": "2026-11-29T08:55:00.000Z",
+      "summary_en": "Laserweb is a browser-based proof of concept that enables the playback of Blu-ray and 4K UHD discs directly in a web browser. By leveraging WebAssembly, WebCodecs, and a server-side daemon for SCSI command tunneling, the project achieves hardware-accelerated streaming without re-encoding.",
+      "summary_zh": "Laserweb 是一個瀏覽器播放技術的概念驗證，旨在直接於網頁瀏覽器中播放 Blu-ray 及 4K UHD 光碟。透過結合 WebAssembly、WebCodecs 以及負責 SCSI 指令傳輸的後端 daemon，該專案實現了無須轉碼的硬體加速影片播放。",
+      "keywords": [
+        "Laserweb",
+        "Blu-ray",
+        "WebAssembly",
+        "WebCodecs",
+        "DRM"
+      ],
+      "pacer": "E",
+      "pacer_reason_en": "The article functions as a project showcase and a proof-of-concept experiment demonstrating the practical viability of browser-based optical disc playback.",
+      "pacer_reason_zh": "本文屬於專案展示與實驗性質的概念驗證（Proof of Concept），驗證了透過瀏覽器播放光碟技術的可行性。"
+    },
+    {
+      "id": "ff931ec803d2809d",
+      "title": "Extending the Riemann Hypothesis",
+      "url": "https://www.johndcook.com/blog/2026/11/29/extending-the-riemann-hypothesis/",
+      "source": "John D. Cook",
+      "source_url": "https://www.johndcook.com/blog",
+      "published": "2026-11-30T01:57:03.000Z",
+      "summary_en": "This post clarifies the Riemann Hypothesis by distinguishing between the trivial zeros and the non-trivial zeros within the critical strip. It explores the mathematical properties of the zeta function and discusses extensions of the hypothesis.",
+      "summary_zh": "本文釐清了黎曼猜想的定義，區分了臨界帶內的平凡零點與非平凡零點。文章進一步探討了黎曼ζ函數的數學性質及其相關推廣。",
+      "keywords": [
+        "Riemann Hypothesis",
+        "Zeta function",
+        "Mathematics",
+        "Number theory",
+        "Critical strip"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article explains a complex mathematical theory and clarifies common misconceptions regarding the definition of the Riemann Hypothesis.",
+      "pacer_reason_zh": "本文解釋了一個複雜的數學理論，並釐清了關於黎曼猜想定義的常見誤解。"
+    },
+    {
+      "id": "4fbf7c7b1ed1d0e8",
+      "title": "Block designs as matrices",
+      "url": "https://www.johndcook.com/blog/2026/11/29/block-designs-as-matrices/",
+      "source": "John D. Cook",
+      "source_url": "https://www.johndcook.com/blog",
+      "published": "2026-11-29T19:42:08.000Z",
+      "summary_en": "This post explores the mathematical representation of block designs as matrices and introduces the concept of quantum block designs. The author bridges traditional combinatorial design theory with quantum applications by referencing foundational research in non-commutative design theory.",
+      "summary_zh": "這篇文章探討了將區組設計（block designs）表示為矩陣的數學方法，並介紹了量子區組設計的概念。作者透過引用非交換設計理論的基礎研究，連結了傳統組合設計理論與量子應用。",
+      "keywords": [
+        "block designs",
+        "matrices",
+        "quantum designs",
+        "combinatorics",
+        "non-commutative design"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article provides an introduction and conceptual explanation of mathematical block designs and their relation to quantum theory.",
+      "pacer_reason_zh": "該文章提供了數學區組設計及其與量子理論關係的概念性介紹與解釋。"
+    },
+    {
+      "id": "669e1fd1f1e48ab6",
+      "title": "Bob’s Company",
+      "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+      "source": "Armin Ronacher's Thoughts and Writings",
+      "source_url": "https://lucumr.pocoo.org/",
+      "published": "2026-11-28T00:00:00.000Z",
+      "summary_en": "This article explores the narrative of a legacy software business owner who is replacing his engineering staff with AI-generated code. While the owner feels revitalized, the piece warns that the same AI capabilities that facilitate this shift also lower the barriers to entry, threatening to make his niche business obsolete.",
+      "summary_zh": "本文講述了一位傳統軟體公司創辦人將工程師團隊裁撤並改用 AI 生成程式碼的故事。儘管創辦人重拾開發熱情，但文章警示同樣的 AI 技術正降低產業門檻，使其獨佔的利基市場面臨被競爭者取代的風險。",
+      "keywords": [
+        "AI",
+        "Software Engineering",
+        "Business Strategy",
+        "Automation",
+        "Niche Market"
+      ],
+      "pacer": "A",
+      "pacer_reason_en": "The article uses the specific story of Bob as an analogy to illustrate the broader economic shift and risks associated with replacing human engineers with AI.",
+      "pacer_reason_zh": "本文透過 Bob 的具體案例作為類比，探討以 AI 取代工程師所引發的廣泛經濟轉變與潛在風險。"
+    },
+    {
+      "id": "ab646388dcf25508",
+      "title": "If it floats...",
+      "url": "https://blog.coredump.cx/p/if-it-floats",
+      "source": "lcamtuf’s thing",
+      "source_url": "https://blog.coredump.cx/",
+      "published": "2026-11-29T23:28:54.000Z",
+      "summary_en": "This post critiques the conventional fascination with the IEEE 754 floating-point standard. It explicitly sets aside the usual praise for the standard's design to focus on alternative perspectives.",
+      "summary_zh": "這篇文章對 IEEE 754 浮點數標準常見的讚美提出了反思。作者表示將跳過這些常見的推崇，轉而探討其他相關觀點。",
+      "keywords": [
+        "IEEE 754",
+        "floating-point",
+        "computing",
+        "standards",
+        "lcamtuf"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The post provides a conceptual take on a technical standard by questioning the typical narrative surrounding it.",
+      "pacer_reason_zh": "文章針對技術標準提供了概念性的反思，挑戰了圍繞該主題的常見敘事。"
+    },
+    {
+      "id": "cbc812af99fb7b67",
+      "title": "Your family should have a shared two-factor authentication code",
+      "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+      "source": "Terence Eden’s Blog",
+      "source_url": "https://shkspr.mobi/blog",
+      "published": "2026-11-29T12:34:18.000Z",
+      "summary_en": "This post highlights the growing threat of 'friend-in-need' or 'family emergency' scams where attackers impersonate relatives to steal money. The author suggests establishing a shared, secret two-factor authentication code within families to verify identities during suspicious requests.",
+      "summary_zh": "這篇文章介紹了針對親友的詐騙手法，歹徒常假冒家人謊稱手機故障或急需用錢。作者建議家庭成員應約定一組私下的雙重驗證代碼，以便在收到可疑訊息時確認對方身份。",
+      "keywords": [
+        "scam",
+        "security",
+        "two-factor authentication",
+        "identity verification",
+        "fraud prevention"
+      ],
+      "pacer": "P",
+      "pacer_reason_en": "The article provides a actionable step-by-step security recommendation for families to protect themselves against social engineering scams.",
+      "pacer_reason_zh": "文章提供了一項具體且可執行的安全建議，引導家庭成員透過設定通關密語來預防社交工程詐騙。"
+    },
+    {
+      "id": "e7e8cb3d14ff0aaf",
+      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-11-29T23:58:09.000Z",
+      "summary_en": "Simon Willison discusses the evolving role of software engineers in the age of AI coding agents. He argues that while the manual task of writing code is becoming automated, the core engineering responsibilities—such as architectural decision-making, security, and performance—remain critical for building reliable software.",
+      "summary_zh": "Simon Willison 在節目中探討了 AI 程式編寫代理普及後，軟體工程師角色的轉變。他認為，儘管編寫程式碼的機械性工作已逐漸自動化，但架構決策、系統安全性與效能評估等核心工程能力，對於開發優質軟體仍然不可或缺。",
+      "keywords": [
+        "software engineering",
+        "coding agents",
+        "AI",
+        "Simon Willison",
+        "future of work"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The content explores the conceptual shift in the software engineering profession due to the emergence of AI coding agents.",
+      "pacer_reason_zh": "內容探討了因 AI 編碼代理的出現，導致軟體工程職業本質上的概念性轉變。"
+    },
+    {
+      "id": "17b57b272351bf3b",
+      "title": "sqlite-utils 4.2.2",
+      "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-11-29T22:28:22.000Z",
+      "summary_en": "Simon Willison has released sqlite-utils version 4.2.2, which functions as a significant bugfix update. The release includes contributions from a wide group of developers to improve the utility's stability.",
+      "summary_zh": "Simon Willison 發布了 sqlite-utils 4.2.2 版本，這是一個包含多項錯誤修復的重要更新。此版本整合了來自多位開發者的貢獻，旨在提升該工具的穩定性。",
+      "keywords": [
+        "sqlite-utils",
+        "software update",
+        "bugfix",
+        "open source",
+        "database"
+      ],
+      "pacer": "R",
+      "pacer_reason_en": "This post serves as a release note/reference for a software update, documenting version changes and contributors.",
+      "pacer_reason_zh": "此文章作為軟體更新的發布說明與參考資料，記錄了版本更動與貢獻者名單。"
+    },
+    {
+      "id": "4daaf12faf959d53",
+      "title": "datasette-charts 0.5a0",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-11-28T02:50:55.000Z",
+      "summary_en": "Simon Willison has released version 0.5a0 of datasette-charts, introducing three new visualization types: calendar heatmaps, box plots, and active-over-time counts. These additions allow for more complex data analysis and visual representation directly within the Datasette ecosystem.",
+      "summary_zh": "Simon Willison 發布了 datasette-charts 0.5a0 版本，新增了三種圖表類型：日曆熱點圖、盒鬚圖與時間跨度統計。這些新功能讓用戶能直接在 Datasette 生態系統中進行更深入的資料分析與視覺化。",
+      "keywords": [
+        "datasette",
+        "data-visualization",
+        "web-development",
+        "python",
+        "open-source"
+      ],
+      "pacer": "R",
+      "pacer_reason_en": "The content acts as a software release announcement and update log, providing information on new features and links to documentation/demos.",
+      "pacer_reason_zh": "內容為軟體版本更新公告與日誌，提供了新功能的詳細資訊以及相關文件與展示連結。"
+    },
     {
       "id": "bba987f969e20478",
       "title": "How to easily measure temperature with a Raspberry Pi",

@@ -4,8 +4,98 @@
     <title>Daily Digest</title>
     <link>https://YOUR_USERNAME.github.io/daily-digest</link>
     <description>Curated tech blog summaries, inspired by Andrej Karpathy's reading list</description>
-    <lastBuildDate>Sun, 29 Nov 2026 02:43:19 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 03:00:17 GMT</lastBuildDate>
     
+    <item>
+      <title>Dario Amodei</title>
+      <link>https://geohot.github.io//blog/jekyll/update/2026/11/29/dario-amodei.html</link>
+      <guid>https://geohot.github.io//blog/jekyll/update/2026/11/29/dario-amodei.html</guid>
+      <pubDate>Sat, 28 Nov 2026 21:00:00 GMT</pubDate>
+      <source url="https://geohot.github.io//blog/">the singularity is nearer</source>
+      <description>Dario Amodei argues that AI risks are best mitigated by preventing centralized power and fostering a pluralistic society. He emphasizes a long-term, optimistic outlook, suggesting that the widespread proliferation of intelligence will ultimately lead to unprecedented civilizational growth.</description>
+    </item>
+
+    <item>
+      <title>Laserweb: Decoding and Playing 4K UHD Blu-ray Discs in your browser</title>
+      <link>https://jayd.ml/2026/11/29/laserweb-playing-4k-uhd-in-browser.html</link>
+      <guid>https://jayd.ml/2026/11/29/laserweb-playing-4k-uhd-in-browser.html</guid>
+      <pubDate>Sun, 29 Nov 2026 08:55:00 GMT</pubDate>
+      <source url="https://jayd.ml/">Jayden’s Blog</source>
+      <description>Laserweb is a browser-based proof of concept that enables the playback of Blu-ray and 4K UHD discs directly in a web browser. By leveraging WebAssembly, WebCodecs, and a server-side daemon for SCSI command tunneling, the project achieves hardware-accelerated streaming without re-encoding.</description>
+    </item>
+
+    <item>
+      <title>Extending the Riemann Hypothesis</title>
+      <link>https://www.johndcook.com/blog/2026/11/29/extending-the-riemann-hypothesis/</link>
+      <guid>https://www.johndcook.com/blog/2026/11/29/extending-the-riemann-hypothesis/</guid>
+      <pubDate>Mon, 30 Nov 2026 01:57:03 GMT</pubDate>
+      <source url="https://www.johndcook.com/blog">John D. Cook</source>
+      <description>This post clarifies the Riemann Hypothesis by distinguishing between the trivial zeros and the non-trivial zeros within the critical strip. It explores the mathematical properties of the zeta function and discusses extensions of the hypothesis.</description>
+    </item>
+
+    <item>
+      <title>Block designs as matrices</title>
+      <link>https://www.johndcook.com/blog/2026/11/29/block-designs-as-matrices/</link>
+      <guid>https://www.johndcook.com/blog/2026/11/29/block-designs-as-matrices/</guid>
+      <pubDate>Sun, 29 Nov 2026 19:42:08 GMT</pubDate>
+      <source url="https://www.johndcook.com/blog">John D. Cook</source>
+      <description>This post explores the mathematical representation of block designs as matrices and introduces the concept of quantum block designs. The author bridges traditional combinatorial design theory with quantum applications by referencing foundational research in non-commutative design theory.</description>
+    </item>
+
+    <item>
+      <title>Bob’s Company</title>
+      <link>https://lucumr.pocoo.org/2026/11/28/bob/</link>
+      <guid>https://lucumr.pocoo.org/2026/11/28/bob/</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <source url="https://lucumr.pocoo.org/">Armin Ronacher's Thoughts and Writings</source>
+      <description>This article explores the narrative of a legacy software business owner who is replacing his engineering staff with AI-generated code. While the owner feels revitalized, the piece warns that the same AI capabilities that facilitate this shift also lower the barriers to entry, threatening to make his niche business obsolete.</description>
+    </item>
+
+    <item>
+      <title>If it floats...</title>
+      <link>https://blog.coredump.cx/p/if-it-floats</link>
+      <guid>https://blog.coredump.cx/p/if-it-floats</guid>
+      <pubDate>Sun, 29 Nov 2026 23:28:54 GMT</pubDate>
+      <source url="https://blog.coredump.cx/">lcamtuf’s thing</source>
+      <description>This post critiques the conventional fascination with the IEEE 754 floating-point standard. It explicitly sets aside the usual praise for the standard's design to focus on alternative perspectives.</description>
+    </item>
+
+    <item>
+      <title>Your family should have a shared two-factor authentication code</title>
+      <link>https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/</link>
+      <guid>https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/</guid>
+      <pubDate>Sun, 29 Nov 2026 12:34:18 GMT</pubDate>
+      <source url="https://shkspr.mobi/blog">Terence Eden’s Blog</source>
+      <description>This post highlights the growing threat of 'friend-in-need' or 'family emergency' scams where attackers impersonate relatives to steal money. The author suggests establishing a shared, secret two-factor authentication code within families to verify identities during suspicious requests.</description>
+    </item>
+
+    <item>
+      <title>Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison</title>
+      <link>https://simonwillison.net/2026/Nov/29/lennys-podcast/</link>
+      <guid>https://simonwillison.net/2026/Nov/29/lennys-podcast/</guid>
+      <pubDate>Sun, 29 Nov 2026 23:58:09 GMT</pubDate>
+      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
+      <description>Simon Willison discusses the evolving role of software engineers in the age of AI coding agents. He argues that while the manual task of writing code is becoming automated, the core engineering responsibilities—such as architectural decision-making, security, and performance—remain critical for building reliable software.</description>
+    </item>
+
+    <item>
+      <title>sqlite-utils 4.2.2</title>
+      <link>https://simonwillison.net/2026/Nov/29/sqlite-utils/</link>
+      <guid>https://simonwillison.net/2026/Nov/29/sqlite-utils/</guid>
+      <pubDate>Sun, 29 Nov 2026 22:28:22 GMT</pubDate>
+      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
+      <description>Simon Willison has released sqlite-utils version 4.2.2, which functions as a significant bugfix update. The release includes contributions from a wide group of developers to improve the utility's stability.</description>
+    </item>
+
+    <item>
+      <title>datasette-charts 0.5a0</title>
+      <link>https://simonwillison.net/2026/Nov/28/datasette-charts/</link>
+      <guid>https://simonwillison.net/2026/Nov/28/datasette-charts/</guid>
+      <pubDate>Sat, 28 Nov 2026 02:50:55 GMT</pubDate>
+      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
+      <description>Simon Willison has released version 0.5a0 of datasette-charts, introducing three new visualization types: calendar heatmaps, box plots, and active-over-time counts. These additions allow for more complex data analysis and visual representation directly within the Datasette ecosystem.</description>
+    </item>
+
     <item>
       <title>How to easily measure temperature with a Raspberry Pi</title>
       <link>https://berthub.eu/articles/posts/measuring-temperature-raspberry-pi/</link>
@@ -814,96 +904,6 @@
       <pubDate>Sat, 21 Nov 2026 03:35:05 GMT</pubDate>
       <source url="https://www.johndcook.com/blog">John D. Cook</source>
       <description>This post discusses recent claims regarding proofs for the Generalized Riemann Hypothesis (GRH), which extends the classic Riemann Hypothesis. It briefly explains the mathematical significance of the Riemann zeta function and its zeros within the critical strip.</description>
-    </item>
-
-    <item>
-      <title>Breaking: Anthropic stock is crashing, and AI stocks have lost over 50% in 5 months.</title>
-      <link>https://garymarcus.substack.com/p/breaking-anthropic-stock-is-crashing</link>
-      <guid>https://garymarcus.substack.com/p/breaking-anthropic-stock-is-crashing</guid>
-      <pubDate>Fri, 20 Nov 2026 14:20:06 GMT</pubDate>
-      <source url="https://garymarcus.substack.com/">Marcus on AI</source>
-      <description>Anthropic's stock is experiencing a significant decline, facing further losses at the opening bell. This trend is part of a broader downturn in the AI sector, which has seen values drop by over 50% in the last five months.</description>
-    </item>
-
-    <item>
-      <title>Breaking: It doesn’t look Anthropic’s IPO is going to save the tech industry</title>
-      <link>https://garymarcus.substack.com/p/breaking-it-doesnt-look-anthropics</link>
-      <guid>https://garymarcus.substack.com/p/breaking-it-doesnt-look-anthropics</guid>
-      <pubDate>Thu, 19 Nov 2026 20:36:26 GMT</pubDate>
-      <source url="https://garymarcus.substack.com/">Marcus on AI</source>
-      <description>The article discusses the recent stock market volatility and skepticism regarding whether a potential IPO from Anthropic can act as a catalyst for the broader tech industry. It suggests that macroeconomic pressures may outweigh the impact of individual company market debuts.</description>
-    </item>
-
-    <item>
-      <title>Relicensing to CC BY-SA and making it visible in Schema metadata</title>
-      <link>https://shkspr.mobi/blog/2026/11/relicensing-to-cc-by-sa-and-making-it-visible-in-schema-metadata/</link>
-      <guid>https://shkspr.mobi/blog/2026/11/relicensing-to-cc-by-sa-and-making-it-visible-in-schema-metadata/</guid>
-      <pubDate>Sat, 21 Nov 2026 12:34:40 GMT</pubDate>
-      <source url="https://shkspr.mobi/blog">Terence Eden’s Blog</source>
-      <description>This post explains how to explicitly declare a blog post's copyright license for both human readers and machines. It focuses on using HTML metadata, specifically the 'rel' attribute and Schema markup, to ensure machine-readability of CC BY-SA licenses.</description>
-    </item>
-
-    <item>
-      <title>Muru</title>
-      <link>https://simonwillison.net/2026/Nov/21/muru/</link>
-      <guid>https://simonwillison.net/2026/Nov/21/muru/</guid>
-      <pubDate>Sat, 21 Nov 2026 23:56:28 GMT</pubDate>
-      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
-      <description>Muru is a new AI-assisted Rust server designed by Graham Dumpleton to optimize the deployment of ASGI and WSGI Python applications. This blog post compiles a detailed series of articles documenting the project's development process and architectural design choices.</description>
-    </item>
-
-    <item>
-      <title>llm-gemini 0.38.1</title>
-      <link>https://simonwillison.net/2026/Nov/20/llm-gemini/</link>
-      <guid>https://simonwillison.net/2026/Nov/20/llm-gemini/</guid>
-      <pubDate>Fri, 20 Nov 2026 03:01:57 GMT</pubDate>
-      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
-      <description>Simon Willison released version 0.38.1 of the llm-gemini plugin, adding support for the 'xhigh' reasoning level for Gemini 4 Hydrogen and Neon models. The update highlights how the new setting significantly increases token usage and output quality, as demonstrated in an updated model comparison grid.</description>
-    </item>
-
-    <item>
-      <title>To code well, avoid blunders</title>
-      <link>https://seangoedecke.com/to-code-well-avoid-blunders/</link>
-      <guid>https://seangoedecke.com/to-code-well-avoid-blunders/</guid>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://seangoedecke.com">seangoedecke.com RSS feed</source>
-      <description>This article explores best practices for software development, focusing on identifying and avoiding common technical pitfalls. It provides actionable advice to improve code quality and long-term maintainability.</description>
-    </item>
-
-    <item>
-      <title>Diablo II</title>
-      <link>https://www.filfre.net/2026/11/diablo-ii/</link>
-      <guid>https://www.filfre.net/2026/11/diablo-ii/</guid>
-      <pubDate>Fri, 20 Nov 2026 17:03:57 GMT</pubDate>
-      <source url="https://www.filfre.net/">The Digital Antiquarian</source>
-      <description>This article explores the design philosophy of Diablo II, highlighting its progression systems and the balance between complex sub-goals and straightforward, accessible gameplay. It examines how the game maintains player engagement through rewarding loops.</description>
-    </item>
-
-    <item>
-      <title>Re: Riemann</title>
-      <link>https://borretti.me/article/re-riemann</link>
-      <guid>https://borretti.me/article/re-riemann</guid>
-      <pubDate>Fri, 20 Nov 2026 13:00:00 GMT</pubDate>
-      <source url="https://borretti.me/">Fernando Borretti</source>
-      <description>This piece references Nietzsche's philosophical concept of man as a bridge. It explores the idea of human existence as a transitory state of becoming rather than a final destination.</description>
-    </item>
-
-    <item>
-      <title>Another failed attempt to get the icon for the icon for the .. parent folder</title>
-      <link>https://devblogs.microsoft.com/oldnewthing/20261120-00/?p=112883/</link>
-      <guid>https://devblogs.microsoft.com/oldnewthing/20261120-00/?p=112883/</guid>
-      <pubDate>Fri, 20 Nov 2026 15:00:00 GMT</pubDate>
-      <source url="https://devblogs.microsoft.com/oldnewthing/">The Old New Thing</source>
-      <description>This post discusses a technical challenge regarding the retrieval of folder icons in Windows. It specifically highlights the difficulties and failures encountered when attempting to resolve icons for parent directory references.</description>
-    </item>
-
-    <item>
-      <title>Why do I get inconsistent results when I ask for the icon for the .. parent folder?</title>
-      <link>https://devblogs.microsoft.com/oldnewthing/20261119-00/?p=112879/</link>
-      <guid>https://devblogs.microsoft.com/oldnewthing/20261119-00/?p=112879/</guid>
-      <pubDate>Thu, 19 Nov 2026 15:00:00 GMT</pubDate>
-      <source url="https://devblogs.microsoft.com/oldnewthing/">The Old New Thing</source>
-      <description>This post explains that the inconsistent behavior when retrieving the icon for a parent folder (..) depends on the specific context and properties of the parent folder itself. It highlights that the system's response is contingent on the directory's configuration.</description>
     </item>
   </channel>
 </rss>
