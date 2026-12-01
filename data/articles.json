@@ -1,6 +1,326 @@
 {
-  "last_updated": "2026-11-30T03:00:17.126Z",
+  "last_updated": "2026-12-01T10:15:58.011Z",
   "articles": [
+    {
+      "id": "476e6a27de2d4d10",
+      "title": "Why almost every real founder is bad at promoting their product",
+      "url": "https://anildash.com/2026/11/30/real-founders-bad-at-promoting-their-product/",
+      "source": "Anil Dash",
+      "source_url": "https://anildash.com/",
+      "published": "2026-11-30T00:00:00.000Z",
+      "summary_en": "Anil Dash explains why passionate founders often struggle to promote their products: they focus on technical specifications and internal excitement rather than what matters to ordinary users. He argues that most of these product claims are irrelevant to outsiders who are not already obsessed with the specific domain.",
+      "summary_zh": "Anil Dash 指出充滿熱情的創業家常難以推廣產品，因為他們過度專注於技術細節與自我滿足，而非一般用戶的真實需求。他強調，這些技術導向的宣傳對非領域內的用戶而言往往缺乏吸引力且無關痛癢。",
+      "keywords": [
+        "founders",
+        "product marketing",
+        "entrepreneurship",
+        "user experience",
+        "communication"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article provides a conceptual explanation of why founders fail at marketing by identifying common, ineffective communication patterns.",
+      "pacer_reason_zh": "本文透過分析創業家在行銷溝通上的盲點，提供了一種觀念性的解釋，剖析為何其推廣手法往往無效。"
+    },
+    {
+      "id": "ec0aa8213e74c3e3",
+      "title": "Weekly Update 532: The HIBP CLI, MZK9-GH0, AI Breach Disclosure Analysis",
+      "url": "https://www.troyhunt.com/weekly-update-532/",
+      "source": "Troy Hunt",
+      "source_url": "https://www.troyhunt.com/",
+      "published": "2026-11-30T04:14:45.000Z",
+      "summary_en": "Troy Hunt reviews an AI-generated analysis of his own email communications, noting its impressive readability. The post also highlights updates on the HIBP CLI and specific security breach disclosures.",
+      "summary_zh": "Troy Hunt 評論了一篇由 AI 撰寫的關於他個人電子郵件的分析，並對其出色的可讀性表示讚賞。同時，文中也更新了 HIBP CLI 的進展及相關的數據外洩揭露事項。",
+      "keywords": [
+        "Troy Hunt",
+        "HIBP",
+        "AI",
+        "Cybersecurity",
+        "Data Breach"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The content is primarily a commentary and reflection on personal experiences and observations regarding AI-generated content.",
+      "pacer_reason_zh": "內容主要是針對個人經驗以及 AI 生成內容的觀察與評論。"
+    },
+    {
+      "id": "dc8f683cf73ff810",
+      "title": "DNA identificatie met het Y-chromosoom",
+      "url": "https://berthub.eu/articles/posts/dna-identificatie-y-chromosoom/",
+      "source": "Bert Hubert's writings",
+      "source_url": "https://berthub.eu/articles/",
+      "published": "2026-11-30T12:35:00.000Z",
+      "summary_en": "The author reflects on being cited as a DNA expert in a national news article regarding human DNA databases. He clarifies his background, noting his expertise is primarily in bacterial DNA, and mentions his past efforts to write a book on forensic DNA usage.",
+      "summary_zh": "作者分享了他近期被荷蘭新聞媒體引述為「DNA 專家」的經歷，並對此進行了澄清。他說明自己的專業背景主要集中在細菌 DNA 研究，同時也提及了過去曾嘗試撰寫關於法醫 DNA 應用書籍的經歷。",
+      "keywords": [
+        "DNA",
+        "forensisch",
+        "expertise",
+        "wetenschap",
+        "Y-chromosoom"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The content is a personal commentary and conceptual reflection on the author's expertise and the context of public DNA discussions.",
+      "pacer_reason_zh": "內容屬於作者對自身專業背景的個人見解與概念性反思，以及對公眾 DNA 議題討論的背景說明。"
+    },
+    {
+      "id": "cde348d6b586e0d4",
+      "title": "Refurb weekend: Silicon Graphics Fuel ... times two",
+      "url": "https://oldvcr.blogspot.com/2026/11/refurb-weekend-silicon-graphics-fuel.html",
+      "source": "Old Vintage Computing Research",
+      "source_url": "https://oldvcr.blogspot.com/",
+      "published": "2026-11-30T04:20:45.428Z",
+      "summary_en": "This article details a refurbishment project for two Silicon Graphics Fuel workstations, aiming to replace a failing power supply with a modern ATX alternative using a custom interposer board. The author explores the machine's historical context, technical compromises, and the practical challenges of maintaining these vintage MIPS-based systems.",
+      "summary_zh": "本文詳細介紹了兩台 Silicon Graphics Fuel 工作站的翻新計畫，目標是透過自製轉接板將故障的電源供應器替換為現代的 ATX 電源。作者探討了該機型的歷史背景、技術折衷，以及維護這些基於 MIPS 架構的古董電腦所面臨的實際挑戰。",
+      "keywords": [
+        "Silicon Graphics",
+        "Fuel",
+        "Vintage Computing",
+        "Retro Hardware",
+        "Power Supply"
+      ],
+      "pacer": "P",
+      "pacer_reason_en": "The article describes a specific technical project involving a power supply conversion and hardware repair process.",
+      "pacer_reason_zh": "本文描述了一個涉及電源轉換與硬體維修過程的特定技術專案。"
+    },
+    {
+      "id": "35c937c87e264e0f",
+      "title": "Little Blog Updates",
+      "url": "https://blog.jim-nielsen.com/2026/lil-blog-updates/",
+      "source": "Jim Nielsen’s Blog",
+      "source_url": "https://blog.jim-nielsen.com/",
+      "published": "2026-11-30T19:00:00.000Z",
+      "summary_en": "The author details recent updates to their personal blog, focusing on simplifying the site's information architecture by moving navigation and utilities to the homepage. They also discuss refinements to their theme picker and the implementation of new view transitions to improve user experience.",
+      "summary_zh": "作者詳細介紹了個人部落格的近期更新，重點在於透過將導航與工具移至首頁來簡化網站的資訊架構。此外，作者也討論了主題選擇器的優化以及導入新的頁面轉換效果，以提升使用者體驗。",
+      "keywords": [
+        "blogging",
+        "web design",
+        "information architecture",
+        "UI/UX",
+        "web development"
+      ],
+      "pacer": "P",
+      "pacer_reason_en": "The post functions as a first-person account of development choices, design iterations, and specific technical implementation steps for blog features.",
+      "pacer_reason_zh": "本文以第一人稱敘述開發過程中的設計選擇、迭代過程以及部落格功能的技術實現步驟。"
+    },
+    {
+      "id": "bc3bfb78cc471dff",
+      "title": "Get in losers, we’re building AI",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/12/01/get-in-losers-were-building-ai.html",
+      "source": "the singularity is nearer",
+      "source_url": "https://geohot.github.io//blog/",
+      "published": "2026-11-30T21:00:00.000Z",
+      "summary_en": "The author argues that AI safety risks stem from human misuse rather than autonomous behavior, advocating for widespread access to AI capabilities to maintain a competitive balance. They propose transparency through mandatory training disclosures and suggest removing GPU export controls to ensure long-term strategic and technological dominance.",
+      "summary_zh": "作者認為 AI 安全風險源於人類濫用而非技術失控，主張推廣 AI 能力以維持競爭平衡。文章建議透過強制公開訓練數據來提升透明度，並提倡廢除 GPU 出口管制，以確保在長期戰略與技術上的領先地位。",
+      "keywords": [
+        "AI Safety",
+        "GPU Exports",
+        "Democratization",
+        "AI Policy",
+        "Geopolitics"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article focuses on the author's conceptual framework regarding AI safety, human misuse, and geopolitical strategy.",
+      "pacer_reason_zh": "文章主要探討作者對於 AI 安全、人類濫用風險及地緣政治策略的概念性看法。"
+    },
+    {
+      "id": "01e28322f70070fe",
+      "title": "AI is Now Smarter than Me",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+      "source": "the singularity is nearer",
+      "source_url": "https://geohot.github.io//blog/",
+      "published": "2026-11-29T21:00:00.000Z",
+      "summary_en": "The author reflects on recent AI advancements, noting that models like Astra 6.2 and Gemini Neon are now outperforming them in specialized programming and kernel optimization. They argue that these developments signal a shift in AI capabilities, prompting greater concerns regarding AI safety, data efficiency, and the potential for a decisive, disruptive technological advantage.",
+      "summary_zh": "作者探討了近期 AI 的重大進步，指出 Astra 6.2 和 Gemini Neon 等模型在專業編程與核心優化能力上已超越人類。這些發展促使作者重新審視 AI 安全性、數據效率以及潛在的技術壟斷風險，並對 AI 未來可能帶來的巨大變革表示憂心。",
+      "keywords": [
+        "AI advancement",
+        "programming",
+        "tinygrad",
+        "AI safety",
+        "optimization"
+      ],
+      "pacer": "E",
+      "pacer_reason_en": "The article uses specific performance benchmarks and case examples of AI models to support the author's claim that AI capabilities are currently exceeding human skill.",
+      "pacer_reason_zh": "本文利用具體的性能基準測試與 AI 模型表現案例，支持作者關於 AI 能力目前已超越人類技術水準的論點。"
+    },
+    {
+      "id": "5f2abccbb8a5649c",
+      "title": "Notes on Alignment",
+      "url": "https://borretti.me/article/notes-on-alignment",
+      "source": "Fernando Borretti",
+      "source_url": "https://borretti.me/",
+      "published": "2026-11-30T13:00:00.000Z",
+      "summary_en": "This article explores the fundamental definitions and nuances of AI alignment. It examines the technical and philosophical challenges inherent in ensuring artificial intelligence systems act in accordance with human intent.",
+      "summary_zh": "本文探討了人工智慧對齊（AI alignment）的基本定義與細微差別。文章深入分析了確保人工智慧系統行為符合人類意圖時，所面臨的技術與哲學挑戰。",
+      "keywords": [
+        "AI alignment",
+        "artificial intelligence",
+        "safety",
+        "intent",
+        "philosophy"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article focuses on explaining the conceptual definitions and theoretical frameworks surrounding AI alignment.",
+      "pacer_reason_zh": "本文旨在闡述人工智慧對齊的概念性定義與理論框架。"
+    },
+    {
+      "id": "3443d7c629cd92f5",
+      "title": "The Great Unlock",
+      "url": "https://feed.tedium.co/link/15204/17544024/technology-business-models-consumer-pushback",
+      "source": "Tedium: The Dull Side of the Internet.",
+      "source_url": "https://tedium.co/",
+      "published": "2026-12-01T04:06:03.000Z",
+      "summary_en": "This article explores how legislative changes like the EU's Digital Markets Act and the rise of reverse engineering tools are empowering consumers to reclaim control from big tech. It suggests that the current era mirrors the late 1990s, where users gained the ability to bypass restrictive business models and force platforms to prioritize data portability and interoperability.",
+      "summary_zh": "本文探討了歐盟《數位市場法案》等立法變革以及逆向工程工具的興起，如何賦予消費者對抗科技巨頭的力量。文章指出，當前科技環境正重現 1990 年代末期的氛圍，使用者透過打破封閉的商業模式，重新爭取數據可攜性與平台互通的主導權。",
+      "keywords": [
+        "Digital Markets Act",
+        "Data Portability",
+        "Big Tech",
+        "Reverse Engineering",
+        "Consumer Rights"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article provides a conceptual overview of the shifting power dynamics between consumers and big tech platforms, explaining the trend toward data portability.",
+      "pacer_reason_zh": "本文對消費者與科技巨頭之間權力關係的轉變進行了概念性概述，並解釋了數據可攜性趨勢背後的邏輯。"
+    },
+    {
+      "id": "b0fec2c6f14a6860",
+      "title": "The Contributor Pledge",
+      "url": "https://nesbitt.io/2026/11/30/the-contributor-pledge.html",
+      "source": "Andrew Nesbitt",
+      "source_url": "https://nesbitt.io/",
+      "published": "2026-11-30T11:00:00.000Z",
+      "summary_en": "The Contributor Pledge is a new initiative designed to foster respectful open source collaboration by asking contributors to commit to guidelines regarding maintainers' time and effort. Inspired by the Open Source Pledge and the 24 Pull Requests project, it provides a public platform for individuals to sign a set of commitments for sustainable community engagement.",
+      "summary_zh": "「貢獻者誓約」(The Contributor Pledge) 是一項旨在促進開源社群尊重與合作的倡議，鼓勵貢獻者承諾尊重專案維護者的時間與心力。該計畫受到「開源誓約」與「24 Pull Requests」活動的啟發，提供一個公開平台讓開發者簽署八項行為準則，以推動更永續的開源協作環境。",
+      "keywords": [
+        "open source",
+        "contributor pledge",
+        "community",
+        "software stewardship",
+        "collaboration"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article explains the concept and motivations behind a new initiative (The Contributor Pledge), defining what it is and why it exists.",
+      "pacer_reason_zh": "本文解釋了「貢獻者誓約」這一新倡議的概念與背後動機，闡述了其目的及重要性。"
+    },
+    {
+      "id": "80bc706e03aefdee",
+      "title": "Notes from November 2026",
+      "url": "https://evanhahn.com/notes-from-november-2026/",
+      "source": "Evan Hahn (dot com)",
+      "source_url": "https://evanhahn.com/",
+      "published": "2026-11-30T06:00:00.000Z",
+      "summary_en": "This monthly update covers the author's professional activities at Ghost, updates to open-source projects, and personal reflections on gaming and tech. It also highlights several thought-provoking articles regarding the impact of AI, industry labor trends, and digital archival practices.",
+      "summary_zh": "這篇月度回顧涵蓋了作者在 Ghost 的工作進展、開源專案更新，以及對遊戲和科技的個人觀點。文中亦匯集並探討了關於 AI 影響、產業勞工趨勢及數位典藏實踐等多篇發人深省的連結文章。",
+      "keywords": [
+        "tech-update",
+        "open-source",
+        "AI-critique",
+        "digital-archiving",
+        "web-development"
+      ],
+      "pacer": "R",
+      "pacer_reason_en": "The post functions primarily as a curated collection of personal updates, project links, and reading recommendations.",
+      "pacer_reason_zh": "這篇文章的主要功能是彙整個人的工作更新、專案連結以及閱讀推薦清單。"
+    },
+    {
+      "id": "44ee36d3aab6f3bb",
+      "title": "Version control is not the same as version numbers",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20261130-05/?p=112904/",
+      "source": "The Old New Thing",
+      "source_url": "https://devblogs.microsoft.com/oldnewthing/",
+      "published": "2026-11-30T15:00:05.000Z",
+      "summary_en": "This post clarifies the distinction between version control and version numbers. It explains that version control pertains to managing code development, while version numbers relate to release management.",
+      "summary_zh": "本文釐清了版本控制與版本號碼之間的區別。它解釋了版本控制屬於程式碼開發的管理問題，而版本號碼則屬於發布管理的範疇。",
+      "keywords": [
+        "version control",
+        "version numbers",
+        "software engineering",
+        "release management",
+        "development"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article provides a conceptual definition to clarify the confusion between two related but distinct software development terms.",
+      "pacer_reason_zh": "這篇文章提供了概念性的定義，旨在釐清兩個相關但截然不同的軟體開發術語之間的混淆。"
+    },
+    {
+      "id": "9fda794e9567a004",
+      "title": "Concert Review: in the dark PULSE under Cutty Sark ★★★★★",
+      "url": "https://shkspr.mobi/blog/2026/11/concert-review-in-the-dark-pulse-under-cutty-sark/",
+      "source": "Terence Eden’s Blog",
+      "source_url": "https://shkspr.mobi/blog",
+      "published": "2026-11-30T12:34:22.000Z",
+      "summary_en": "Terence Eden reviews the immersive sonic performance 'PULSE' held under the Cutty Sark. He praises the experience for exceeding expectations, highlighting how performers and instruments move around the audience in total darkness to create a truly enveloping sensory experience.",
+      "summary_zh": "Terence Eden 評論了在卡蒂薩克號（Cutty Sark）下舉辦的沉浸式聲音表演「PULSE」。他稱讚該演出超出了預期，並強調表演者與樂器在黑暗中環繞觀眾移動，創造了極致的感官體驗。",
+      "keywords": [
+        "PULSE",
+        "Cutty Sark",
+        "Immersive Theatre",
+        "Sonic Experience",
+        "Concert Review"
+      ],
+      "pacer": "A",
+      "pacer_reason_en": "The review compares the performance to previous experiences like 'Dans Le Noir' to illustrate why this show is superior in its delivery of immersion.",
+      "pacer_reason_zh": "該評論將此次演出與「Dans Le Noir」等過往經驗進行比較，藉此說明為何該表演在呈現沉浸感方面更為出色。"
+    },
+    {
+      "id": "9f8702f0efd4163b",
+      "title": "Pluralistic: Personal computing (30 Nov 2026)",
+      "url": "https://pluralistic.net/2026/11/30/rainbows-end/",
+      "source": "Pluralistic: Daily links from Cory Doctorow",
+      "source_url": "https://pluralistic.net/",
+      "published": "2026-11-30T12:19:31.000Z",
+      "summary_en": "This post from Cory Doctorow's Pluralistic blog features a curated collection of daily links and a heartfelt personal tribute to late science fiction author Vernor Vinge. It highlights Vinge's visionary novel 'Rainbows End' and shares a formative piece of advice the author gave Doctorow early in his career.",
+      "summary_zh": "這篇來自 Cory Doctorow 的 Pluralistic 部落格文章匯集了每日連結，並對已故科幻作家 Vernor Vinge 進行了誠摯的致敬。文中特別推崇 Vinge 的遠見之作《Rainbows End》，並分享了這位作家在 Doctorow 職業生涯早期給予他的寶貴建議。",
+      "keywords": [
+        "Cory Doctorow",
+        "Vernor Vinge",
+        "Rainbows End",
+        "Personal computing",
+        "Science fiction"
+      ],
+      "pacer": "R",
+      "pacer_reason_en": "The article functions primarily as a curated reference list or digest of various links, combined with a personal biographical anecdote.",
+      "pacer_reason_zh": "本文主要作為精選連結的參考清單或摘要，並結合了個人的傳記軼事。"
+    },
+    {
+      "id": "58cacbea92d686c3",
+      "title": "Week Progress",
+      "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-11-30T19:57:27.000Z",
+      "summary_en": "Simon Willison developed a simple web tool to visualize his weekly progress as a percentage. This helps him track his time usage against the specific weekly reset cycle of his Anthropic Claude subscription.",
+      "summary_zh": "Simon Willison 開發了一個簡單的網頁工具，以百分比形式視覺化每週進度。這能幫助他將時間使用狀況與 Anthropic Claude 訂閱每週重置的週期進行對比。",
+      "keywords": [
+        "Simon Willison",
+        "Claude",
+        "productivity",
+        "web tools",
+        "API limits"
+      ],
+      "pacer": "P",
+      "pacer_reason_en": "The post describes a specific utility tool created to solve a personal workflow problem.",
+      "pacer_reason_zh": "該文章介紹了一款為了解決個人工作流程問題而開發的實用小工具。"
+    },
+    {
+      "id": "405f09dc0fb68f9a",
+      "title": "You have to be disagreeable to use AI well",
+      "url": "https://seangoedecke.com/you-have-to-be-disagreeable-to-use-AI-well/",
+      "source": "seangoedecke.com RSS feed",
+      "source_url": "https://seangoedecke.com",
+      "published": "2026-12-01T00:00:00.000Z",
+      "summary_en": "The article argues that effective AI usage requires a 'disagreeable' mindset, where users actively challenge and refine the model's outputs rather than passively accepting them. It suggests that critical engagement and intellectual friction are necessary to leverage AI for high-quality results.",
+      "summary_zh": "本文認為，要有效地使用人工智慧，使用者需要具備「不隨和」的心態，主動質疑並修正模型的輸出，而非被動接受。作者主張批判性的投入與智力上的摩擦，是利用 AI 產出高品質成果的必要條件。",
+      "keywords": [
+        "AI",
+        "productivity",
+        "critical thinking",
+        "prompt engineering",
+        "human-computer interaction"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article focuses on a conceptual framework for how users should approach AI interactions to achieve better outcomes.",
+      "pacer_reason_zh": "本文側重於探討使用者應如何構建與 AI 互動的思維框架，以達成更佳的成果，屬於觀念性內容。"
+    },
     {
       "id": "4e427910414f9a6b",
       "title": "Dario Amodei",
