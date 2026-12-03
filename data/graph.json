@@ -1,6 +1,230 @@
 {
   "nodes": [
     {
+      "id": "bf134ca391828ea7",
+      "title": "What does Windows “posix-style delete” mean, and how do I get it?",
+      "source": "The Old New Thing",
+      "source_url": "https://devblogs.microsoft.com/oldnewthing/",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20261203-00/?p=112918/",
+      "pacer": "C",
+      "keywords": [
+        "Windows",
+        "POSIX",
+        "file system",
+        "delete",
+        "operating systems"
+      ],
+      "published": "2026-12-03T15:00:00.000Z"
+    },
+    {
+      "id": "65c25b8327148ee1",
+      "title": "The rehabilitation of a curve",
+      "source": "John D. Cook",
+      "source_url": "https://www.johndcook.com/blog",
+      "url": "https://www.johndcook.com/blog/2026/12/03/the-rehabilitation-of-a-curve/",
+      "pacer": "C",
+      "keywords": [
+        "Cryptography",
+        "Curve P-384",
+        "NSA",
+        "Encryption",
+        "Post-quantum"
+      ],
+      "published": "2026-12-03T13:01:50.000Z"
+    },
+    {
+      "id": "4040de0161e70cfa",
+      "title": "The Internet of Letterboxes - ZG-102ZM review ★★★☆☆",
+      "source": "Terence Eden’s Blog",
+      "source_url": "https://shkspr.mobi/blog",
+      "url": "https://shkspr.mobi/blog/2026/12/the-internet-of-letterboxes-zg-102zm-review/",
+      "pacer": "E",
+      "keywords": [
+        "Zigbee",
+        "HomeAssistant",
+        "IoT",
+        "review",
+        "vibration sensor"
+      ],
+      "published": "2026-12-03T12:34:08.000Z"
+    },
+    {
+      "id": "481f61071b9bf490",
+      "title": "Pluralistic: A year in illustration (2026 edition) (03 Dec 2026)",
+      "source": "Pluralistic: Daily links from Cory Doctorow",
+      "source_url": "https://pluralistic.net/",
+      "url": "https://pluralistic.net/2026/12/03/eating-the-elephant/",
+      "pacer": "C",
+      "keywords": [
+        "Cory Doctorow",
+        "Pluralistic",
+        "Illustration",
+        "Collage",
+        "Creative process"
+      ],
+      "published": "2026-12-03T12:00:59.000Z"
+    },
+    {
+      "id": "99b3938ee6eafa4f",
+      "title": "Regular primes",
+      "source": "John D. Cook",
+      "source_url": "https://www.johndcook.com/blog",
+      "url": "https://www.johndcook.com/blog/2026/12/03/regular-primes/",
+      "pacer": "C",
+      "keywords": [
+        "Bernoulli numbers",
+        "Fermat's last theorem",
+        "Regular primes",
+        "Number theory",
+        "Mathematics"
+      ],
+      "published": "2026-12-03T11:29:40.000Z"
+    },
+    {
+      "id": "3c4c847f0e29fd89",
+      "title": "PURL and VERS in Practice",
+      "source": "Andrew Nesbitt",
+      "source_url": "https://nesbitt.io/",
+      "url": "https://nesbitt.io/2026/12/03/purl-and-vers-in-practice.html",
+      "pacer": "E",
+      "keywords": [
+        "PURL",
+        "VERS",
+        "Software Supply Chain",
+        "SBOM",
+        "Package Management"
+      ],
+      "published": "2026-12-03T11:00:00.000Z"
+    },
+    {
+      "id": "992686e9c7cda3b9",
+      "title": "Quoting Matthew Prince",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+      "pacer": "C",
+      "keywords": [
+        "encryption",
+        "post-quantum",
+        "cybersecurity",
+        "Cloudflare",
+        "AI-security"
+      ],
+      "published": "2026-12-03T05:06:41.000Z"
+    },
+    {
+      "id": "05c2796c2b01895a",
+      "title": "Privacy horse trading",
+      "source": "John D. Cook",
+      "source_url": "https://www.johndcook.com/blog",
+      "url": "https://www.johndcook.com/blog/2026/12/02/privacy-horse-trading/",
+      "pacer": "C",
+      "keywords": [
+        "privacy",
+        "PHI",
+        "data protection",
+        "context",
+        "trade-offs"
+      ],
+      "published": "2026-12-03T02:48:07.000Z"
+    },
+    {
+      "id": "03c286de2d76537c",
+      "title": "The invariant subspace problem",
+      "source": "John D. Cook",
+      "source_url": "https://www.johndcook.com/blog",
+      "url": "https://www.johndcook.com/blog/2026/12/02/the-invariant-subspace-problem/",
+      "pacer": "C",
+      "keywords": [
+        "Functional analysis",
+        "Invariant subspace problem",
+        "Banach spaces",
+        "Mathematics",
+        "Operator theory"
+      ],
+      "published": "2026-12-03T02:19:56.000Z"
+    },
+    {
+      "id": "70f15eaf69d2d8ff",
+      "title": "Datasette Charts: Datasette Advent Day 2",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+      "pacer": "P",
+      "keywords": [
+        "Datasette",
+        "Data Visualization",
+        "Plugins",
+        "iNaturalist",
+        "Web Development"
+      ],
+      "published": "2026-12-02T23:59:03.000Z"
+    },
+    {
+      "id": "1ded8e688d1cf8f0",
+      "title": "Stable element ids in blog article lists",
+      "source": "Entropic Thoughts",
+      "source_url": "https://entropicthoughts.com/",
+      "url": "https://entropicthoughts.com/stable-element-ids-in-article-list",
+      "pacer": "P",
+      "keywords": [
+        "Org-mode",
+        "Blog",
+        "Refactoring",
+        "Web Development",
+        "Stable IDs"
+      ],
+      "published": "2026-12-02T23:00:00.000Z"
+    },
+    {
+      "id": "248b3e0464ee5840",
+      "title": "Prepper Cryptography",
+      "source": "John D. Cook",
+      "source_url": "https://www.johndcook.com/blog",
+      "url": "https://www.johndcook.com/blog/2026/12/02/prepper-cryptography/",
+      "pacer": "C",
+      "keywords": [
+        "Cryptography",
+        "NSA",
+        "Post-quantum",
+        "Mathematics",
+        "Cybersecurity"
+      ],
+      "published": "2026-12-02T21:39:07.000Z"
+    },
+    {
+      "id": "e08fbd48b04ee7ac",
+      "title": "datasette 1.0a47",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "url": "https://simonwillison.net/2026/Dec/2/datasette/",
+      "pacer": "R",
+      "keywords": [
+        "datasette",
+        "data-visualization",
+        "ui-design",
+        "software-release",
+        "sqlite"
+      ],
+      "published": "2026-12-02T20:09:05.000Z"
+    },
+    {
+      "id": "09371aa900006e47",
+      "title": "Anthropic & OpenAI should release their secret internal models",
+      "source": "Dwarkesh Podcast",
+      "source_url": "https://www.dwarkesh.com/",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "pacer": "C",
+      "keywords": [
+        "Anthropic",
+        "OpenAI",
+        "AI transparency",
+        "model release",
+        "AI safety"
+      ],
+      "published": "2026-12-02T19:23:03.000Z"
+    },
+    {
       "id": "f292bba85ea8274b",
       "title": "A(I)rt-Directed Blog Posts",
       "source": "Jim Nielsen’s Blog",
@@ -31,6 +255,22 @@
         "data breach"
       ],
       "published": "2026-12-02T15:17:48.000Z"
+    },
+    {
+      "id": "a231d5b7d318cf41",
+      "title": "The dialog manager doesn’t remember the resource ID, but that doesn’t stop you from leaving your own breadcrumbs",
+      "source": "The Old New Thing",
+      "source_url": "https://devblogs.microsoft.com/oldnewthing/",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20261202-00/?p=112913/",
+      "pacer": "P",
+      "keywords": [
+        "Windows API",
+        "Dialog Manager",
+        "Resource ID",
+        "Programming",
+        "Development"
+      ],
+      "published": "2026-12-02T15:00:00.000Z"
     },
     {
       "id": "3c9e3430193a03df",
@@ -129,68 +369,20 @@
       "published": "2026-12-01T23:08:10.000Z"
     },
     {
-      "id": "3e0f5d5d0d5d64ac",
-      "title": "ty 1.0",
-      "source": "Simon Willison's Weblog",
-      "source_url": "http://simonwillison.net/",
-      "url": "https://simonwillison.net/2026/Dec/1/ty/",
-      "pacer": "E",
-      "keywords": [
-        "ty",
-        "python",
-        "astral",
-        "type checker",
-        "openai"
-      ],
-      "published": "2026-12-01T21:53:09.000Z"
-    },
-    {
-      "id": "4f23a24025ba47db",
-      "title": "AT Protocol: The Spaces Public Beta is Now Live",
-      "source": "Simon Willison's Weblog",
-      "source_url": "http://simonwillison.net/",
-      "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+      "id": "f63ea58512f0006c",
+      "title": "Why is Windows Explorer displaying a message about a software conflict with Roblox?",
+      "source": "The Old New Thing",
+      "source_url": "https://devblogs.microsoft.com/oldnewthing/",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20261201-00/?p=112909/",
       "pacer": "C",
       "keywords": [
-        "AT Protocol",
-        "Bluesky",
-        "Spaces",
-        "Social network",
-        "Data privacy"
+        "Windows Explorer",
+        "Roblox",
+        "Software Conflict",
+        "Process Injection",
+        "Debugging"
       ],
-      "published": "2026-12-01T20:48:54.000Z"
-    },
-    {
-      "id": "78487123dae8bd79",
-      "title": "Quoting Josh Dunsterville",
-      "source": "Simon Willison's Weblog",
-      "source_url": "http://simonwillison.net/",
-      "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
-      "pacer": "C",
-      "keywords": [
-        "Grok",
-        "Cursor",
-        "xAI",
-        "branding",
-        "AI"
-      ],
-      "published": "2026-12-01T16:10:18.000Z"
-    },
-    {
-      "id": "5df499f98d667e8a",
-      "title": "Chipping away at the Extended Riemann Hypothesis",
-      "source": "John D. Cook",
-      "source_url": "https://www.johndcook.com/blog",
-      "url": "https://www.johndcook.com/blog/2026/12/01/quasi-erh/",
-      "pacer": "C",
-      "keywords": [
-        "Riemann Hypothesis",
-        "ERH",
-        "Number theory",
-        "Mathematics",
-        "Number field"
-      ],
-      "published": "2026-12-01T13:50:34.000Z"
+      "published": "2026-12-01T15:00:00.000Z"
     },
     {
       "id": "b5b01fbd068f8d9b",
@@ -465,22 +657,6 @@
       "published": "2026-11-30T04:14:45.000Z"
     },
     {
-      "id": "ff931ec803d2809d",
-      "title": "Extending the Riemann Hypothesis",
-      "source": "John D. Cook",
-      "source_url": "https://www.johndcook.com/blog",
-      "url": "https://www.johndcook.com/blog/2026/11/29/extending-the-riemann-hypothesis/",
-      "pacer": "C",
-      "keywords": [
-        "Riemann Hypothesis",
-        "Zeta function",
-        "Mathematics",
-        "Number theory",
-        "Critical strip"
-      ],
-      "published": "2026-11-30T01:57:03.000Z"
-    },
-    {
       "id": "476e6a27de2d4d10",
       "title": "Why almost every real founder is bad at promoting their product",
       "source": "Anil Dash",
@@ -529,22 +705,6 @@
       "published": "2026-11-29T21:00:00.000Z"
     },
     {
-      "id": "4fbf7c7b1ed1d0e8",
-      "title": "Block designs as matrices",
-      "source": "John D. Cook",
-      "source_url": "https://www.johndcook.com/blog",
-      "url": "https://www.johndcook.com/blog/2026/11/29/block-designs-as-matrices/",
-      "pacer": "C",
-      "keywords": [
-        "block designs",
-        "matrices",
-        "quantum designs",
-        "combinatorics",
-        "non-commutative design"
-      ],
-      "published": "2026-11-29T19:42:08.000Z"
-    },
-    {
       "id": "cbc812af99fb7b67",
       "title": "Your family should have a shared two-factor authentication code",
       "source": "Terence Eden’s Blog",
@@ -577,22 +737,6 @@
       "published": "2026-11-29T08:55:00.000Z"
     },
     {
-      "id": "490f56bc7e51de84",
-      "title": "An elementary refutation of ETH",
-      "source": "John D. Cook",
-      "source_url": "https://www.johndcook.com/blog",
-      "url": "https://www.johndcook.com/blog/2026/11/28/elementary-refutation-of-eth/",
-      "pacer": "E",
-      "keywords": [
-        "ETH",
-        "Exponential Time Hypothesis",
-        "Computational Complexity",
-        "Proof",
-        "John D. Cook"
-      ],
-      "published": "2026-11-28T22:48:04.000Z"
-    },
-    {
       "id": "4e427910414f9a6b",
       "title": "Dario Amodei",
       "source": "the singularity is nearer",
@@ -607,22 +751,6 @@
         "civilization"
       ],
       "published": "2026-11-28T21:00:00.000Z"
-    },
-    {
-      "id": "9677cf1c8462c0ef",
-      "title": "Cryptography in the Age of AI",
-      "source": "John D. Cook",
-      "source_url": "https://www.johndcook.com/blog",
-      "url": "https://www.johndcook.com/blog/2026/11/28/cryptography-and-ai/",
-      "pacer": "C",
-      "keywords": [
-        "Cryptography",
-        "AI",
-        "Mathematics",
-        "Security",
-        "AI-assisted proof"
-      ],
-      "published": "2026-11-28T20:07:12.000Z"
     },
     {
       "id": "383b6d1640104579",
@@ -671,22 +799,6 @@
         "no-solder"
       ],
       "published": "2026-11-28T12:50:00.000Z"
-    },
-    {
-      "id": "3fc047faf57d6c5f",
-      "title": "Theatre Review: Angels in America Part Two - Perestroika ★★★★★",
-      "source": "Terence Eden’s Blog",
-      "source_url": "https://shkspr.mobi/blog",
-      "url": "https://shkspr.mobi/blog/2026/11/theatre-review-angels-in-america-part-two-perestroika/",
-      "pacer": "E",
-      "keywords": [
-        "Angels in America",
-        "Theatre Review",
-        "Perestroika",
-        "Amateur Theatre",
-        "Performance"
-      ],
-      "published": "2026-11-28T12:34:08.000Z"
     },
     {
       "id": "f83da7c4622ea279",
@@ -897,38 +1009,6 @@
       "published": "2026-11-27T00:00:00.000Z"
     },
     {
-      "id": "82957b23e46f1fc0",
-      "title": "What happens when you put a non-agile object in the CoreApplication Properties?",
-      "source": "The Old New Thing",
-      "source_url": "https://devblogs.microsoft.com/oldnewthing/",
-      "url": "https://devblogs.microsoft.com/oldnewthing/20261126-00/?p=112899/",
-      "pacer": "C",
-      "keywords": [
-        "CoreApplication",
-        "Windows API",
-        "non-agile",
-        "programming",
-        "properties"
-      ],
-      "published": "2026-11-26T15:00:00.000Z"
-    },
-    {
-      "id": "a49a96de2e47c010",
-      "title": "Pluralistic: Charles Koch is a cult leader (26 Nov 2026)",
-      "source": "Pluralistic: Daily links from Cory Doctorow",
-      "source_url": "https://pluralistic.net/",
-      "url": "https://pluralistic.net/2026/11/26/science-of-liberty/",
-      "pacer": "A",
-      "keywords": [
-        "Charles Koch",
-        "Corporate Strategy",
-        "Enshittification",
-        "Capitalism",
-        "Cory Doctorow"
-      ],
-      "published": "2026-11-26T12:31:19.000Z"
-    },
-    {
       "id": "97586f40cd93cb1e",
       "title": "Underrated reasons to be thankful VI",
       "source": "DYNOMIGHT",
@@ -975,22 +1055,6 @@
         "Software design"
       ],
       "published": "2026-11-25T19:00:00.000Z"
-    },
-    {
-      "id": "ef1f231c5a7150c9",
-      "title": "Why did it seem that the entries in the CoreApplication Properties expired when the source application shut down?",
-      "source": "The Old New Thing",
-      "source_url": "https://devblogs.microsoft.com/oldnewthing/",
-      "url": "https://devblogs.microsoft.com/oldnewthing/20261125-00/?p=112895/",
-      "pacer": "C",
-      "keywords": [
-        "CoreApplication",
-        "Properties",
-        "Windows API",
-        "Programming",
-        "Lifetime"
-      ],
-      "published": "2026-11-25T15:00:00.000Z"
     },
     {
       "id": "22fb251bcf5a2d12",
@@ -1103,22 +1167,6 @@
         "intellectual rigor"
       ],
       "published": "2026-11-24T17:18:25.000Z"
-    },
-    {
-      "id": "366932795ae88109",
-      "title": "What happens to entries in the CoreApplication Properties when the source apartment shuts down?",
-      "source": "The Old New Thing",
-      "source_url": "https://devblogs.microsoft.com/oldnewthing/",
-      "url": "https://devblogs.microsoft.com/oldnewthing/20261124-00/?p=112889/",
-      "pacer": "C",
-      "keywords": [
-        "CoreApplication",
-        "Apartment",
-        "Windows",
-        "Programming",
-        "Development"
-      ],
-      "published": "2026-11-24T15:00:00.000Z"
     },
     {
       "id": "38a9fe5fefe639cb",
@@ -1327,22 +1375,6 @@
         "cybersecurity"
       ],
       "published": "2026-11-21T13:04:03.000Z"
-    },
-    {
-      "id": "3fe88e3f73d8744a",
-      "title": "This Week in Package Management: 21 November 2026",
-      "source": "Andrew Nesbitt",
-      "source_url": "https://nesbitt.io/",
-      "url": "https://nesbitt.io/2026/11/21/this-week-in-package-management.html",
-      "pacer": "R",
-      "keywords": [
-        "package management",
-        "security vulnerability",
-        "CVE",
-        "software updates",
-        "RubyGems"
-      ],
-      "published": "2026-11-21T10:00:00.000Z"
     },
     {
       "id": "5896797fd3159e6e",
@@ -2113,22 +2145,6 @@
       "published": "2026-11-10T00:00:00.000Z"
     },
     {
-      "id": "9e7cca9c9d66f48a",
-      "title": "Claude Code token cost explorer",
-      "source": "Entropic Thoughts",
-      "source_url": "https://entropicthoughts.com/",
-      "url": "https://entropicthoughts.com/claude-code-token-cost-explorer",
-      "pacer": "P",
-      "keywords": [
-        "Claude Code",
-        "Token Usage",
-        "AI Agents",
-        "Cost Optimization",
-        "Developer Tools"
-      ],
-      "published": "2026-11-09T23:00:00.000Z"
-    },
-    {
       "id": "b0125a77b8572523",
       "title": "Yak-Shaving Overload",
       "source": "Tedium: The Dull Side of the Internet.",
@@ -2303,22 +2319,6 @@
         "API"
       ],
       "published": "2026-11-06T00:00:00.000Z"
-    },
-    {
-      "id": "47970ec7c8c0ce63",
-      "title": "The benchmark where AIs have to lie to win",
-      "source": "Dwarkesh Podcast",
-      "source_url": "https://www.dwarkesh.com/",
-      "url": "https://www.dwarkesh.com/p/clocktower",
-      "pacer": "E",
-      "keywords": [
-        "AI benchmark",
-        "deception",
-        "AI safety",
-        "conspiracy",
-        "alignment"
-      ],
-      "published": "2026-11-05T21:05:50.000Z"
     },
     {
       "id": "3608ed6c487b7a81",
@@ -5158,12 +5158,12 @@
   ],
   "links": [
     {
-      "source": "5df499f98d667e8a",
-      "target": "ff931ec803d2809d",
+      "source": "65c25b8327148ee1",
+      "target": "248b3e0464ee5840",
       "shared_keywords": [
-        "Riemann Hypothesis",
-        "Mathematics",
-        "Number theory"
+        "Cryptography",
+        "NSA",
+        "Post-quantum"
       ],
       "strength": 0.6
     },

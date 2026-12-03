@@ -1,6 +1,326 @@
 {
-  "last_updated": "2026-12-02T17:05:12.365Z",
+  "last_updated": "2026-12-03T21:14:12.920Z",
   "articles": [
+    {
+      "id": "09371aa900006e47",
+      "title": "Anthropic & OpenAI should release their secret internal models",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "source": "Dwarkesh Podcast",
+      "source_url": "https://www.dwarkesh.com/",
+      "published": "2026-12-02T19:23:03.000Z",
+      "summary_en": "The article calls for increased transparency from leading AI labs like Anthropic and OpenAI by demanding the release of their internal models. It uses the rhetoric of historical political challenges to pressure leadership to open their development processes to the public.",
+      "summary_zh": "本文呼籲 Anthropic 和 OpenAI 等領先的 AI 實驗室提高透明度，並要求公開其內部模型。文中借用歷史性的政治修辭，向企業領導層施壓，要求其公開開發過程。",
+      "keywords": [
+        "Anthropic",
+        "OpenAI",
+        "AI transparency",
+        "model release",
+        "AI safety"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The content focuses on the conceptual argument for transparency and accountability in AI development rather than providing data or tutorials.",
+      "pacer_reason_zh": "本文內容聚焦於 AI 開發透明度與責任制的概念性論點，而非提供數據或操作教學。"
+    },
+    {
+      "id": "1ded8e688d1cf8f0",
+      "title": "Stable element ids in blog article lists",
+      "url": "https://entropicthoughts.com/stable-element-ids-in-article-list",
+      "source": "Entropic Thoughts",
+      "source_url": "https://entropicthoughts.com/",
+      "published": "2026-12-02T23:00:00.000Z",
+      "summary_en": "The author refactored a function used to generate their blog's tag-based article listing. By implementing stable custom IDs for both tags and individual articles within the site's Org-mode syntax tree, they improved site navigation and structure.",
+      "summary_zh": "作者重構了用於生成部落格標籤文章列表的函數。通過在網站的 Org-mode 語法樹中為標籤和單篇文章實現穩定的自定義 ID，改善了網站的導航與結構。",
+      "keywords": [
+        "Org-mode",
+        "Blog",
+        "Refactoring",
+        "Web Development",
+        "Stable IDs"
+      ],
+      "pacer": "P",
+      "pacer_reason_en": "The article focuses on a specific technical implementation and provides a code snippet to solve a programming problem.",
+      "pacer_reason_zh": "本文側重於特定的技術實現，並提供了用於解決編程問題的程式碼片段。"
+    },
+    {
+      "id": "3c4c847f0e29fd89",
+      "title": "PURL and VERS in Practice",
+      "url": "https://nesbitt.io/2026/12/03/purl-and-vers-in-practice.html",
+      "source": "Andrew Nesbitt",
+      "source_url": "https://nesbitt.io/",
+      "published": "2026-12-03T11:00:00.000Z",
+      "summary_en": "The author discusses the practical challenges of maintaining Package URL (PURL) and VERS specifications across Ruby and Go ecosystems. He highlights how inconsistencies between package types, evolving specifications, and silent failures in data parsing create significant technical debt for developers.",
+      "summary_zh": "作者分享了在 Ruby 和 Go 生態系統中維護 PURL 和 VERS 規格的實務挑戰。他強調了不同套件類型之間的規則差異、規格的持續變動，以及資料解析時出現的靜默錯誤如何造成開發上的困難。",
+      "keywords": [
+        "PURL",
+        "VERS",
+        "Software Supply Chain",
+        "SBOM",
+        "Package Management"
+      ],
+      "pacer": "E",
+      "pacer_reason_en": "The article uses the author's real-world experience and specific debugging scenarios as a case study to highlight flaws and challenges in current industry specifications.",
+      "pacer_reason_zh": "文章以作者維護套件的實務經驗與特定的除錯案例作為個案研究，強調了現行產業規格中的缺陷與挑戰。"
+    },
+    {
+      "id": "65c25b8327148ee1",
+      "title": "The rehabilitation of a curve",
+      "url": "https://www.johndcook.com/blog/2026/12/03/the-rehabilitation-of-a-curve/",
+      "source": "John D. Cook",
+      "source_url": "https://www.johndcook.com/blog",
+      "published": "2026-12-03T13:01:50.000Z",
+      "summary_en": "The article explores the technical history and significance of the Curve P-384 in cryptography. It explains why this specific curve is recommended by the NSA for post-quantum encryption standards.",
+      "summary_zh": "本文探討了加密技術中 P-384 曲線的技術歷史與重要性。文中解釋了為何美國國家安全局（NSA）建議在後量子加密標準中使用該特定曲線。",
+      "keywords": [
+        "Cryptography",
+        "Curve P-384",
+        "NSA",
+        "Encryption",
+        "Post-quantum"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article provides context and an explanation of a technical standard, focusing on the 'what' and 'why' behind its usage.",
+      "pacer_reason_zh": "本文提供了技術標準的背景與解釋，重點在於說明其用途與背後的概念。"
+    },
+    {
+      "id": "99b3938ee6eafa4f",
+      "title": "Regular primes",
+      "url": "https://www.johndcook.com/blog/2026/12/03/regular-primes/",
+      "source": "John D. Cook",
+      "source_url": "https://www.johndcook.com/blog",
+      "published": "2026-12-03T11:29:40.000Z",
+      "summary_en": "This article explores the mathematical connection between Bernoulli numbers and Fermat's Last Theorem, specifically focusing on the concept of regular primes. It bridges calculus-based Taylor series with advanced number theory.",
+      "summary_zh": "本文探討了伯努利數與費馬最後定理之間的數學關聯，特別聚焦於「正則質數」的概念。內容連結了微積分中的泰勒級數與進階數論。",
+      "keywords": [
+        "Bernoulli numbers",
+        "Fermat's last theorem",
+        "Regular primes",
+        "Number theory",
+        "Mathematics"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The post provides a conceptual explanation of how specific mathematical sequences relate to foundational number theory theorems.",
+      "pacer_reason_zh": "文章針對特定的數學數列如何與基礎數論定理產生關聯，提供了概念性的解釋。"
+    },
+    {
+      "id": "05c2796c2b01895a",
+      "title": "Privacy horse trading",
+      "url": "https://www.johndcook.com/blog/2026/12/02/privacy-horse-trading/",
+      "source": "John D. Cook",
+      "source_url": "https://www.johndcook.com/blog",
+      "published": "2026-12-03T02:48:07.000Z",
+      "summary_en": "The article discusses the concept of privacy 'horse trading,' explaining that data privacy is not an isolated attribute but a result of trade-offs. It highlights that determining if a specific data field constitutes Protected Health Information (PHI) depends on the context of the entire dataset.",
+      "summary_zh": "本文探討了隱私領域中的「馬拉松式交易」（horse trading）概念，指出數據隱私並非孤立屬性，而是權衡後的結果。文章強調，判斷特定數據欄位是否屬於受保護健康資訊（PHI），必須考量整個資料集的背景脈絡。",
+      "keywords": [
+        "privacy",
+        "PHI",
+        "data protection",
+        "context",
+        "trade-offs"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article provides a conceptual framework for understanding how privacy classifications are determined based on context rather than isolated attributes.",
+      "pacer_reason_zh": "文章提供了一個概念性框架，解釋了隱私分類是如何根據環境脈絡而非孤立屬性來決定的。"
+    },
+    {
+      "id": "03c286de2d76537c",
+      "title": "The invariant subspace problem",
+      "url": "https://www.johndcook.com/blog/2026/12/02/the-invariant-subspace-problem/",
+      "source": "John D. Cook",
+      "source_url": "https://www.johndcook.com/blog",
+      "published": "2026-12-03T02:19:56.000Z",
+      "summary_en": "This article discusses the invariant subspace problem in functional analysis, a long-standing open question regarding operators on Banach spaces. It reflects on the author's academic background and provides a brief introduction to the complexity of this mathematical challenge.",
+      "summary_zh": "本文探討了泛函分析中著名的「不變子空間問題」，這是針對巴拿赫空間運算元的一個長期未解之謎。作者結合個人學術背景，簡要介紹了該數學難題的複雜性與核心概念。",
+      "keywords": [
+        "Functional analysis",
+        "Invariant subspace problem",
+        "Banach spaces",
+        "Mathematics",
+        "Operator theory"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The post provides a conceptual overview and historical context of a specific problem in mathematical theory.",
+      "pacer_reason_zh": "本文針對特定數學理論問題提供了概念性的概述與背景介紹。"
+    },
+    {
+      "id": "248b3e0464ee5840",
+      "title": "Prepper Cryptography",
+      "url": "https://www.johndcook.com/blog/2026/12/02/prepper-cryptography/",
+      "source": "John D. Cook",
+      "source_url": "https://www.johndcook.com/blog",
+      "published": "2026-12-02T21:39:07.000Z",
+      "summary_en": "The author suggests that the NSA's push for post-quantum cryptography is likely driven by potential breakthroughs in classical cryptanalysis rather than the immediate threat of quantum computers. This perspective encourages prioritizing security upgrades to defend against evolving mathematical risks.",
+      "summary_zh": "作者認為，美國國家安全局（NSA）推動後量子密碼學的原因，可能並非量子電腦即將問世，而是擔憂傳統電腦在密碼破解數學上取得突破。此觀點強調應儘早升級加密技術，以應對潛在的數學分析風險。",
+      "keywords": [
+        "Cryptography",
+        "NSA",
+        "Post-quantum",
+        "Mathematics",
+        "Cybersecurity"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article explains a conceptual shift in the motivation behind current cryptographic security recommendations.",
+      "pacer_reason_zh": "本文解釋了目前密碼安全建議背後動機的觀念轉變。"
+    },
+    {
+      "id": "bf134ca391828ea7",
+      "title": "What does Windows “posix-style delete” mean, and how do I get it?",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20261203-00/?p=112918/",
+      "source": "The Old New Thing",
+      "source_url": "https://devblogs.microsoft.com/oldnewthing/",
+      "published": "2026-12-03T15:00:00.000Z",
+      "summary_en": "This post explains the concept of 'POSIX-style delete' in the Windows environment, which refers to the ability to delete a file that is still open by another process. It clarifies the technical behavior of file deletion in Windows compared to POSIX systems.",
+      "summary_zh": "本文解釋了 Windows 環境中「POSIX 風格刪除」的概念，即允許刪除已被其他程序開啟的文件。文章說明了 Windows 與 POSIX 系統在文件刪除行為上的技術差異。",
+      "keywords": [
+        "Windows",
+        "POSIX",
+        "file system",
+        "delete",
+        "operating systems"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article explains a technical concept and the underlying behavior of an operating system function.",
+      "pacer_reason_zh": "本文解釋了一個技術概念以及作業系統功能的底層運作方式。"
+    },
+    {
+      "id": "a231d5b7d318cf41",
+      "title": "The dialog manager doesn’t remember the resource ID, but that doesn’t stop you from leaving your own breadcrumbs",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20261202-00/?p=112913/",
+      "source": "The Old New Thing",
+      "source_url": "https://devblogs.microsoft.com/oldnewthing/",
+      "published": "2026-12-02T15:00:00.000Z",
+      "summary_en": "This post explains a workaround for the Windows dialog manager's lack of resource ID persistence. It suggests developers can store necessary information within a hidden control to maintain state.",
+      "summary_zh": "本文介紹了解決 Windows 對話框管理器無法保留資源 ID 問題的變通方法。開發人員可以透過將資訊儲存在隱藏控制項中來維持所需的狀態。",
+      "keywords": [
+        "Windows API",
+        "Dialog Manager",
+        "Resource ID",
+        "Programming",
+        "Development"
+      ],
+      "pacer": "P",
+      "pacer_reason_en": "The article provides a specific technical technique or workaround for a common programming problem.",
+      "pacer_reason_zh": "本文針對常見的程式設計問題提供了具體的技術解決方案或變通技巧。"
+    },
+    {
+      "id": "f63ea58512f0006c",
+      "title": "Why is Windows Explorer displaying a message about a software conflict with Roblox?",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20261201-00/?p=112909/",
+      "source": "The Old New Thing",
+      "source_url": "https://devblogs.microsoft.com/oldnewthing/",
+      "published": "2026-12-01T15:00:00.000Z",
+      "summary_en": "This post explains the technical reason why Windows Explorer may display a software conflict error involving Roblox. It highlights the issue of injected processes incorrectly deflecting blame onto the host system.",
+      "summary_zh": "這篇文章解釋了為何 Windows 檔案總管可能會顯示與 Roblox 相關的軟體衝突錯誤。文中指出了注入處理序在發生問題時，錯誤地將責任推卸給主系統的技術成因。",
+      "keywords": [
+        "Windows Explorer",
+        "Roblox",
+        "Software Conflict",
+        "Process Injection",
+        "Debugging"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article explains the 'why' behind a specific technical behavior involving process injection and error reporting.",
+      "pacer_reason_zh": "本文解釋了涉及處理序注入與錯誤報告之特定技術行為背後的「為什麼」。"
+    },
+    {
+      "id": "4040de0161e70cfa",
+      "title": "The Internet of Letterboxes - ZG-102ZM review ★★★☆☆",
+      "url": "https://shkspr.mobi/blog/2026/12/the-internet-of-letterboxes-zg-102zm-review/",
+      "source": "Terence Eden’s Blog",
+      "source_url": "https://shkspr.mobi/blog",
+      "published": "2026-12-03T12:34:08.000Z",
+      "summary_en": "This review evaluates the Hobeian ZG-102ZM, an ultra-affordable Zigbee vibration sensor designed for letterboxes. The author tests its compatibility with HomeAssistant, highlighting its compact size and low cost.",
+      "summary_zh": "本文評測了一款價格極為親民的 Hobeian ZG-102ZM Zigbee 震動感應器，適合安裝於信箱監控包裹遞送。作者分享了該裝置與 HomeAssistant 的整合經驗及其小巧的設計特點。",
+      "keywords": [
+        "Zigbee",
+        "HomeAssistant",
+        "IoT",
+        "review",
+        "vibration sensor"
+      ],
+      "pacer": "E",
+      "pacer_reason_en": "The article functions as a hands-on review and product evaluation based on the author's real-world testing of a specific hardware device.",
+      "pacer_reason_zh": "本文屬於實測評測，透過作者對特定硬體裝置的實際使用體驗來提供產品分析。"
+    },
+    {
+      "id": "481f61071b9bf490",
+      "title": "Pluralistic: A year in illustration (2026 edition) (03 Dec 2026)",
+      "url": "https://pluralistic.net/2026/12/03/eating-the-elephant/",
+      "source": "Pluralistic: Daily links from Cory Doctorow",
+      "source_url": "https://pluralistic.net/",
+      "published": "2026-12-03T12:00:59.000Z",
+      "summary_en": "Cory Doctorow reflects on his 2026 creative journey of illustrating his blog posts through collages. Despite lacking natural visual acuity, he details how he moved beyond stock photography to curate a personal visual identity for his writing.",
+      "summary_zh": "Cory Doctorow 回顧了他在 2026 年為其部落格文章創作拼貼插圖的歷程。儘管他自認缺乏視覺天賦，但他講述了自己如何超越傳統圖庫素材，為其文字內容建立獨特的視覺風格。",
+      "keywords": [
+        "Cory Doctorow",
+        "Pluralistic",
+        "Illustration",
+        "Collage",
+        "Creative process"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article is a conceptual reflection on the author's personal creative process and his development of a specific medium to complement his writing.",
+      "pacer_reason_zh": "本文是關於作者個人創作過程的反思，探討他如何發展出一種特定的媒體形式來輔助其文字內容，屬於概念性敘述。"
+    },
+    {
+      "id": "992686e9c7cda3b9",
+      "title": "Quoting Matthew Prince",
+      "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-03T05:06:41.000Z",
+      "summary_en": "Cloudflare CEO Matthew Prince and several major tech companies have issued an urgent call to transition existing encrypted systems to post-quantum and post-AI standards. The statement highlights the critical importance of addressing emerging technological threats to cybersecurity.",
+      "summary_zh": "Cloudflare執行長Matthew Prince與多家大型科技公司共同發布聯合聲明，呼籲必須緊急將現有的加密系統轉型為後量子及後AI安全標準。該聲明強調了因應新興科技安全威脅的緊迫性與重要性。",
+      "keywords": [
+        "encryption",
+        "post-quantum",
+        "cybersecurity",
+        "Cloudflare",
+        "AI-security"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The content serves to explain the urgency of a shift in security paradigms, focusing on the conceptual need for new cryptographic standards.",
+      "pacer_reason_zh": "內容旨在解釋安全典範轉移的迫切性，重點在於說明升級加密標準的理論需求。"
+    },
+    {
+      "id": "70f15eaf69d2d8ff",
+      "title": "Datasette Charts: Datasette Advent Day 2",
+      "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-02T23:59:03.000Z",
+      "summary_en": "This post introduces 'Datasette Charts,' a new plugin that automatically suggests data visualizations based on dataset structure. The author demonstrates its capabilities through a video tutorial exploring iNaturalist wildlife data using various chart types.",
+      "summary_zh": "本文介紹了名為 Datasette Charts 的新外掛程式，它能根據數據結構自動建議合適的視覺化圖表。作者透過教學影片示範如何運用該工具，將 iNaturalist 的野生動物觀測數據轉化為地圖、折線圖及熱力圖等呈現方式。",
+      "keywords": [
+        "Datasette",
+        "Data Visualization",
+        "Plugins",
+        "iNaturalist",
+        "Web Development"
+      ],
+      "pacer": "P",
+      "pacer_reason_en": "The article serves as a demonstration and guide for using a specific software plugin through a video walkthrough.",
+      "pacer_reason_zh": "該文章透過影片導覽，示範並指導使用者如何操作特定的軟體外掛程式。"
+    },
+    {
+      "id": "e08fbd48b04ee7ac",
+      "title": "datasette 1.0a47",
+      "url": "https://simonwillison.net/2026/Dec/2/datasette/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-02T20:09:05.000Z",
+      "summary_en": "Datasette 1.0a47 introduces significant UI improvements, including draggable column reordering and persistent table view preferences via localStorage. It also enhances how related rows are displayed by allowing users to configure custom label templates directly through the interface.",
+      "summary_zh": "Datasette 1.0a47 帶來了顯著的 UI 改進，包括可拖曳的欄位排序以及透過 localStorage 保存表格檢視偏好。此外，新版本還允許用戶透過介面設定自定義標籤模板，優化了關聯資料的顯示方式。",
+      "keywords": [
+        "datasette",
+        "data-visualization",
+        "ui-design",
+        "software-release",
+        "sqlite"
+      ],
+      "pacer": "R",
+      "pacer_reason_en": "This article serves as a release note detailing specific features and updates to a software tool.",
+      "pacer_reason_zh": "本文屬於軟體發布說明，詳細列出了特定功能的更新與改進。"
+    },
     {
       "id": "f292bba85ea8274b",
       "title": "A(I)rt-Directed Blog Posts",

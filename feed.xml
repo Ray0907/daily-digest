@@ -4,8 +4,152 @@
     <title>Daily Digest</title>
     <link>https://YOUR_USERNAME.github.io/daily-digest</link>
     <description>Curated tech blog summaries, inspired by Andrej Karpathy's reading list</description>
-    <lastBuildDate>Wed, 02 Dec 2026 17:05:12 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 21:14:13 GMT</lastBuildDate>
     
+    <item>
+      <title>Anthropic &amp; OpenAI should release their secret internal models</title>
+      <link>https://www.dwarkesh.com/p/no-internal-external-gap</link>
+      <guid>https://www.dwarkesh.com/p/no-internal-external-gap</guid>
+      <pubDate>Wed, 02 Dec 2026 19:23:03 GMT</pubDate>
+      <source url="https://www.dwarkesh.com/">Dwarkesh Podcast</source>
+      <description>The article calls for increased transparency from leading AI labs like Anthropic and OpenAI by demanding the release of their internal models. It uses the rhetoric of historical political challenges to pressure leadership to open their development processes to the public.</description>
+    </item>
+
+    <item>
+      <title>Stable element ids in blog article lists</title>
+      <link>https://entropicthoughts.com/stable-element-ids-in-article-list</link>
+      <guid>https://entropicthoughts.com/stable-element-ids-in-article-list</guid>
+      <pubDate>Wed, 02 Dec 2026 23:00:00 GMT</pubDate>
+      <source url="https://entropicthoughts.com/">Entropic Thoughts</source>
+      <description>The author refactored a function used to generate their blog's tag-based article listing. By implementing stable custom IDs for both tags and individual articles within the site's Org-mode syntax tree, they improved site navigation and structure.</description>
+    </item>
+
+    <item>
+      <title>PURL and VERS in Practice</title>
+      <link>https://nesbitt.io/2026/12/03/purl-and-vers-in-practice.html</link>
+      <guid>https://nesbitt.io/2026/12/03/purl-and-vers-in-practice.html</guid>
+      <pubDate>Thu, 03 Dec 2026 11:00:00 GMT</pubDate>
+      <source url="https://nesbitt.io/">Andrew Nesbitt</source>
+      <description>The author discusses the practical challenges of maintaining Package URL (PURL) and VERS specifications across Ruby and Go ecosystems. He highlights how inconsistencies between package types, evolving specifications, and silent failures in data parsing create significant technical debt for developers.</description>
+    </item>
+
+    <item>
+      <title>The rehabilitation of a curve</title>
+      <link>https://www.johndcook.com/blog/2026/12/03/the-rehabilitation-of-a-curve/</link>
+      <guid>https://www.johndcook.com/blog/2026/12/03/the-rehabilitation-of-a-curve/</guid>
+      <pubDate>Thu, 03 Dec 2026 13:01:50 GMT</pubDate>
+      <source url="https://www.johndcook.com/blog">John D. Cook</source>
+      <description>The article explores the technical history and significance of the Curve P-384 in cryptography. It explains why this specific curve is recommended by the NSA for post-quantum encryption standards.</description>
+    </item>
+
+    <item>
+      <title>Regular primes</title>
+      <link>https://www.johndcook.com/blog/2026/12/03/regular-primes/</link>
+      <guid>https://www.johndcook.com/blog/2026/12/03/regular-primes/</guid>
+      <pubDate>Thu, 03 Dec 2026 11:29:40 GMT</pubDate>
+      <source url="https://www.johndcook.com/blog">John D. Cook</source>
+      <description>This article explores the mathematical connection between Bernoulli numbers and Fermat's Last Theorem, specifically focusing on the concept of regular primes. It bridges calculus-based Taylor series with advanced number theory.</description>
+    </item>
+
+    <item>
+      <title>Privacy horse trading</title>
+      <link>https://www.johndcook.com/blog/2026/12/02/privacy-horse-trading/</link>
+      <guid>https://www.johndcook.com/blog/2026/12/02/privacy-horse-trading/</guid>
+      <pubDate>Thu, 03 Dec 2026 02:48:07 GMT</pubDate>
+      <source url="https://www.johndcook.com/blog">John D. Cook</source>
+      <description>The article discusses the concept of privacy 'horse trading,' explaining that data privacy is not an isolated attribute but a result of trade-offs. It highlights that determining if a specific data field constitutes Protected Health Information (PHI) depends on the context of the entire dataset.</description>
+    </item>
+
+    <item>
+      <title>The invariant subspace problem</title>
+      <link>https://www.johndcook.com/blog/2026/12/02/the-invariant-subspace-problem/</link>
+      <guid>https://www.johndcook.com/blog/2026/12/02/the-invariant-subspace-problem/</guid>
+      <pubDate>Thu, 03 Dec 2026 02:19:56 GMT</pubDate>
+      <source url="https://www.johndcook.com/blog">John D. Cook</source>
+      <description>This article discusses the invariant subspace problem in functional analysis, a long-standing open question regarding operators on Banach spaces. It reflects on the author's academic background and provides a brief introduction to the complexity of this mathematical challenge.</description>
+    </item>
+
+    <item>
+      <title>Prepper Cryptography</title>
+      <link>https://www.johndcook.com/blog/2026/12/02/prepper-cryptography/</link>
+      <guid>https://www.johndcook.com/blog/2026/12/02/prepper-cryptography/</guid>
+      <pubDate>Wed, 02 Dec 2026 21:39:07 GMT</pubDate>
+      <source url="https://www.johndcook.com/blog">John D. Cook</source>
+      <description>The author suggests that the NSA's push for post-quantum cryptography is likely driven by potential breakthroughs in classical cryptanalysis rather than the immediate threat of quantum computers. This perspective encourages prioritizing security upgrades to defend against evolving mathematical risks.</description>
+    </item>
+
+    <item>
+      <title>What does Windows “posix-style delete” mean, and how do I get it?</title>
+      <link>https://devblogs.microsoft.com/oldnewthing/20261203-00/?p=112918/</link>
+      <guid>https://devblogs.microsoft.com/oldnewthing/20261203-00/?p=112918/</guid>
+      <pubDate>Thu, 03 Dec 2026 15:00:00 GMT</pubDate>
+      <source url="https://devblogs.microsoft.com/oldnewthing/">The Old New Thing</source>
+      <description>This post explains the concept of 'POSIX-style delete' in the Windows environment, which refers to the ability to delete a file that is still open by another process. It clarifies the technical behavior of file deletion in Windows compared to POSIX systems.</description>
+    </item>
+
+    <item>
+      <title>The dialog manager doesn’t remember the resource ID, but that doesn’t stop you from leaving your own breadcrumbs</title>
+      <link>https://devblogs.microsoft.com/oldnewthing/20261202-00/?p=112913/</link>
+      <guid>https://devblogs.microsoft.com/oldnewthing/20261202-00/?p=112913/</guid>
+      <pubDate>Wed, 02 Dec 2026 15:00:00 GMT</pubDate>
+      <source url="https://devblogs.microsoft.com/oldnewthing/">The Old New Thing</source>
+      <description>This post explains a workaround for the Windows dialog manager's lack of resource ID persistence. It suggests developers can store necessary information within a hidden control to maintain state.</description>
+    </item>
+
+    <item>
+      <title>Why is Windows Explorer displaying a message about a software conflict with Roblox?</title>
+      <link>https://devblogs.microsoft.com/oldnewthing/20261201-00/?p=112909/</link>
+      <guid>https://devblogs.microsoft.com/oldnewthing/20261201-00/?p=112909/</guid>
+      <pubDate>Tue, 01 Dec 2026 15:00:00 GMT</pubDate>
+      <source url="https://devblogs.microsoft.com/oldnewthing/">The Old New Thing</source>
+      <description>This post explains the technical reason why Windows Explorer may display a software conflict error involving Roblox. It highlights the issue of injected processes incorrectly deflecting blame onto the host system.</description>
+    </item>
+
+    <item>
+      <title>The Internet of Letterboxes - ZG-102ZM review ★★★☆☆</title>
+      <link>https://shkspr.mobi/blog/2026/12/the-internet-of-letterboxes-zg-102zm-review/</link>
+      <guid>https://shkspr.mobi/blog/2026/12/the-internet-of-letterboxes-zg-102zm-review/</guid>
+      <pubDate>Thu, 03 Dec 2026 12:34:08 GMT</pubDate>
+      <source url="https://shkspr.mobi/blog">Terence Eden’s Blog</source>
+      <description>This review evaluates the Hobeian ZG-102ZM, an ultra-affordable Zigbee vibration sensor designed for letterboxes. The author tests its compatibility with HomeAssistant, highlighting its compact size and low cost.</description>
+    </item>
+
+    <item>
+      <title>Pluralistic: A year in illustration (2026 edition) (03 Dec 2026)</title>
+      <link>https://pluralistic.net/2026/12/03/eating-the-elephant/</link>
+      <guid>https://pluralistic.net/2026/12/03/eating-the-elephant/</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:59 GMT</pubDate>
+      <source url="https://pluralistic.net/">Pluralistic: Daily links from Cory Doctorow</source>
+      <description>Cory Doctorow reflects on his 2026 creative journey of illustrating his blog posts through collages. Despite lacking natural visual acuity, he details how he moved beyond stock photography to curate a personal visual identity for his writing.</description>
+    </item>
+
+    <item>
+      <title>Quoting Matthew Prince</title>
+      <link>https://simonwillison.net/2026/Dec/3/matthew-prince/</link>
+      <guid>https://simonwillison.net/2026/Dec/3/matthew-prince/</guid>
+      <pubDate>Thu, 03 Dec 2026 05:06:41 GMT</pubDate>
+      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
+      <description>Cloudflare CEO Matthew Prince and several major tech companies have issued an urgent call to transition existing encrypted systems to post-quantum and post-AI standards. The statement highlights the critical importance of addressing emerging technological threats to cybersecurity.</description>
+    </item>
+
+    <item>
+      <title>Datasette Charts: Datasette Advent Day 2</title>
+      <link>https://simonwillison.net/2026/Dec/2/datasette-charts/</link>
+      <guid>https://simonwillison.net/2026/Dec/2/datasette-charts/</guid>
+      <pubDate>Wed, 02 Dec 2026 23:59:03 GMT</pubDate>
+      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
+      <description>This post introduces 'Datasette Charts,' a new plugin that automatically suggests data visualizations based on dataset structure. The author demonstrates its capabilities through a video tutorial exploring iNaturalist wildlife data using various chart types.</description>
+    </item>
+
+    <item>
+      <title>datasette 1.0a47</title>
+      <link>https://simonwillison.net/2026/Dec/2/datasette/</link>
+      <guid>https://simonwillison.net/2026/Dec/2/datasette/</guid>
+      <pubDate>Wed, 02 Dec 2026 20:09:05 GMT</pubDate>
+      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
+      <description>Datasette 1.0a47 introduces significant UI improvements, including draggable column reordering and persistent table view preferences via localStorage. It also enhances how related rows are displayed by allowing users to configure custom label templates directly through the interface.</description>
+    </item>
+
     <item>
       <title>A(I)rt-Directed Blog Posts</title>
       <link>https://blog.jim-nielsen.com/2026/art-directed-blog-posts/</link>
@@ -760,150 +904,6 @@
       <pubDate>Wed, 25 Nov 2026 10:00:00 GMT</pubDate>
       <source url="https://nesbitt.io/">Andrew Nesbitt</source>
       <description>This digest covers recent developments in version control, highlighting architecture updates for Enroute's Git server and Google's open-sourcing of the ABFS filesystem for Android. These advancements focus on scaling infrastructure to handle hundreds of thousands of repositories and significantly accelerating build and checkout times.</description>
-    </item>
-
-    <item>
-      <title>Covering a body with eight smaller copies of itself</title>
-      <link>https://www.johndcook.com/blog/2026/11/25/hadwiger-covering/</link>
-      <guid>https://www.johndcook.com/blog/2026/11/25/hadwiger-covering/</guid>
-      <pubDate>Wed, 25 Nov 2026 14:51:58 GMT</pubDate>
-      <source url="https://www.johndcook.com/blog">John D. Cook</source>
-      <description>This article explores the geometric possibility of covering a three-dimensional body, such as a cube or a ball, using a finite number of smaller copies of itself. It discusses the specific example of covering a cube with eight smaller cubes and touches upon the more complex challenge of covering spheres.</description>
-    </item>
-
-    <item>
-      <title>Polynomials and Planets</title>
-      <link>https://www.johndcook.com/blog/2026/11/25/polynomials-and-planets/</link>
-      <guid>https://www.johndcook.com/blog/2026/11/25/polynomials-and-planets/</guid>
-      <pubDate>Wed, 25 Nov 2026 13:44:21 GMT</pubDate>
-      <source url="https://www.johndcook.com/blog">John D. Cook</source>
-      <description>This article explores the relationship between planetary oblateness, such as Earth's equatorial bulge, and its impact on satellite orbits. It references the fictional planet Mesklin from Hal Clement's science fiction literature to illustrate these gravitational concepts.</description>
-    </item>
-
-    <item>
-      <title>Book Review: Slow Gods by Claire North ★★★★⯪</title>
-      <link>https://shkspr.mobi/blog/2026/11/book-review-slow-gods-by-claire-north/</link>
-      <guid>https://shkspr.mobi/blog/2026/11/book-review-slow-gods-by-claire-north/</guid>
-      <pubDate>Wed, 25 Nov 2026 12:34:34 GMT</pubDate>
-      <source url="https://shkspr.mobi/blog">Terence Eden’s Blog</source>
-      <description>This review explores Claire North's expansive space opera 'Slow Gods,' praising its ability to reinvent classic science fiction tropes. The author notes the book's complex narrative structure and its skillful integration of influences from the broader sci-fi genre.</description>
-    </item>
-
-    <item>
-      <title>Pluralistic: New York vs auto-enshittification (25 Nov 2026)</title>
-      <link>https://pluralistic.net/2026/11/25/empire-state-strikes-back/</link>
-      <guid>https://pluralistic.net/2026/11/25/empire-state-strikes-back/</guid>
-      <pubDate>Wed, 25 Nov 2026 13:42:12 GMT</pubDate>
-      <source url="https://pluralistic.net/">Pluralistic: Daily links from Cory Doctorow</source>
-      <description>New York is set to ban automotive companies from charging subscription fees for software features that utilize pre-installed hardware. Cory Doctorow argues that such legislation is a necessary response to the DMCA's anti-circumvention laws, which currently prevent third-party competition from bypassing these 'enshittified' subscription models.</description>
-    </item>
-
-    <item>
-      <title>Quoting Scott Aaronson</title>
-      <link>https://simonwillison.net/2026/Nov/25/scott-aaronson/</link>
-      <guid>https://simonwillison.net/2026/Nov/25/scott-aaronson/</guid>
-      <pubDate>Wed, 25 Nov 2026 23:26:32 GMT</pubDate>
-      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
-      <description>This post highlights Scott Aaronson's perspective on the transformative impact of LLMs on mathematics. He compares the advancement in our understanding of mathematical truth to the historical breakthroughs of the microscope and telescope.</description>
-    </item>
-
-    <item>
-      <title>Ansible Fails waiting for privilege escalation on Ubuntu 26</title>
-      <link>https://www.jeffgeerling.com/blog/2026/ansible-fails-become-ubuntu2604/</link>
-      <guid>https://www.jeffgeerling.com/blog/2026/ansible-fails-become-ubuntu2604/</guid>
-      <pubDate>Wed, 25 Nov 2026 21:43:00 GMT</pubDate>
-      <source url="https://www.jeffgeerling.com/">Jeff Geerling</source>
-      <description>Jeff Geerling highlights a compatibility issue between Ansible and Ubuntu 26's new Rust-based sudo utility. The transition causes timeouts during privilege escalation when using password-protected sudo.</description>
-    </item>
-
-    <item>
-      <title>Everything I know about writing</title>
-      <link>https://www.experimental-history.com/p/everything-i-know-about-writing</link>
-      <guid>https://www.experimental-history.com/p/everything-i-know-about-writing</guid>
-      <pubDate>Tue, 24 Nov 2026 17:18:25 GMT</pubDate>
-      <source url="https://www.experimental-history.com/">Experimental History</source>
-      <description>This article explores the craft of writing through the lens of intellectual rigor and clarity. It argues that effective writing is a process of disciplined thinking and serves as a tool for structuring complex ideas rather than just recording them.</description>
-    </item>
-
-    <item>
-      <title>Comments and emails</title>
-      <link>https://herman.bearblog.dev/comments-and-emails/</link>
-      <guid>https://herman.bearblog.dev/comments-and-emails/</guid>
-      <pubDate>Tue, 24 Nov 2026 07:16:00 GMT</pubDate>
-      <source url="https://herman.bearblog.dev/">Herman's blog</source>
-      <description>The author explains why the Bear blogging platform intentionally avoids built-in comment sections or contact forms, citing security and harassment concerns. By requiring direct email communication, the platform leverages existing spam filters and adds just enough friction to discourage impulsive, anonymous abuse.</description>
-    </item>
-
-    <item>
-      <title>Blogger broke the lightbox</title>
-      <link>https://oldvcr.blogspot.com/2026/11/blogger-broke-lightbox.html</link>
-      <guid>https://oldvcr.blogspot.com/2026/11/blogger-broke-lightbox.html</guid>
-      <pubDate>Tue, 24 Nov 2026 21:27:04 GMT</pubDate>
-      <source url="https://oldvcr.blogspot.com/">Old Vintage Computing Research</source>
-      <description>The author reports a global technical issue with the Blogger image lightbox feature, which appears to be broken due to a faulty deployment. They provide temporary workarounds, such as opening images in new tabs or using the mobile version of the site.</description>
-    </item>
-
-    <item>
-      <title>Responding to objections to recursive self-improvement</title>
-      <link>https://www.dwarkesh.com/p/rsiobjections</link>
-      <guid>https://www.dwarkesh.com/p/rsiobjections</guid>
-      <pubDate>Tue, 24 Nov 2026 21:45:30 GMT</pubDate>
-      <source url="https://www.dwarkesh.com/">Dwarkesh Podcast</source>
-      <description>This discussion addresses the primary arguments against the feasibility and trajectory of recursive self-improvement in AI systems. The content bridges the gap between skeptical viewpoints and current theoretical models of superintelligence.</description>
-    </item>
-
-    <item>
-      <title>Do-it-yourself meta-analysis</title>
-      <link>https://entropicthoughts.com/diy-meta-analysis</link>
-      <guid>https://entropicthoughts.com/diy-meta-analysis</guid>
-      <pubDate>Mon, 23 Nov 2026 23:00:00 GMT</pubDate>
-      <source url="https://entropicthoughts.com/">Entropic Thoughts</source>
-      <description>This article examines why large-scale meta-analyses fail to detect significant effects of vitamin D supplementation despite individual studies suggesting benefits. The author posits that existing trials may lack statistical power because many are conducted in populations already receiving fortified vitamin D, and investigates this by isolating data from participants with low baseline levels.</description>
-    </item>
-
-    <item>
-      <title>Advent of Microarchitecture 2026</title>
-      <link>http://xania.org/202611/advent-of-what?utm_source=feed&amp;utm_medium=rss</link>
-      <guid>http://xania.org/202611/advent-of-what?utm_source=feed&amp;utm_medium=rss</guid>
-      <pubDate>Tue, 24 Nov 2026 20:00:00 GMT</pubDate>
-      <source url="http://xania.org/?utm_source=feed&amp;utm_medium=rss">Matt Godbolt’s blog</source>
-      <description>Matt Godbolt announces 'Advent of Microarchitecture 2026', a new video series focused on low-effort, ad-libbed content. Due to time constraints, he is streamlining production by recording directly to camera and utilizing automation, rather than his previous intensive compiler optimization series.</description>
-    </item>
-
-    <item>
-      <title>Taking a password joke seriously</title>
-      <link>https://www.johndcook.com/blog/2026/11/24/password-joke/</link>
-      <guid>https://www.johndcook.com/blog/2026/11/24/password-joke/</guid>
-      <pubDate>Tue, 24 Nov 2026 15:16:48 GMT</pubDate>
-      <source url="https://www.johndcook.com/blog">John D. Cook</source>
-      <description>The article discusses the impracticality of complex password requirements by referencing a humorous social media post listing absurd character criteria. The author explores the technical implications of implementing such constraints, highlighting the absurdity of security demands that go beyond typical user capabilities.</description>
-    </item>
-
-    <item>
-      <title>Memorable 12-digit primes</title>
-      <link>https://www.johndcook.com/blog/2026/11/24/memorable-12-digit-primes/</link>
-      <guid>https://www.johndcook.com/blog/2026/11/24/memorable-12-digit-primes/</guid>
-      <pubDate>Tue, 24 Nov 2026 14:13:51 GMT</pubDate>
-      <source url="https://www.johndcook.com/blog">John D. Cook</source>
-      <description>This article explores methods for selecting 12-digit prime numbers that are easy to memorize. It builds upon previous work using Python to identify primes, providing practical examples of sequences that are cognitively easier to recall.</description>
-    </item>
-
-    <item>
-      <title>Abolish Lock Poisoning</title>
-      <link>https://lucumr.pocoo.org/2026/11/25/poisoning/</link>
-      <guid>https://lucumr.pocoo.org/2026/11/25/poisoning/</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://lucumr.pocoo.org/">Armin Ronacher's Thoughts and Writings</source>
-      <description>The author argues that Rust's 'mutex poisoning' feature is counterproductive, as it is rarely handled correctly and often leads to worse application behavior than simply ignoring the state or aborting. He advocates for changing the language defaults to non-poisoning locks, noting that real-world evidence of successful recovery from lock poisoning is virtually non-existent.</description>
-    </item>
-
-    <item>
-      <title>What happens to entries in the CoreApplication Properties when the source apartment shuts down?</title>
-      <link>https://devblogs.microsoft.com/oldnewthing/20261124-00/?p=112889/</link>
-      <guid>https://devblogs.microsoft.com/oldnewthing/20261124-00/?p=112889/</guid>
-      <pubDate>Tue, 24 Nov 2026 15:00:00 GMT</pubDate>
-      <source url="https://devblogs.microsoft.com/oldnewthing/">The Old New Thing</source>
-      <description>This post clarifies the behavior of CoreApplication Properties during an apartment shutdown. It explains that entries remain intact unless the apartment being closed is the final one.</description>
     </item>
   </channel>
 </rss>
