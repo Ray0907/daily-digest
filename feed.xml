@@ -4,8 +4,71 @@
     <title>Daily Digest</title>
     <link>https://YOUR_USERNAME.github.io/daily-digest</link>
     <description>Curated tech blog summaries, inspired by Andrej Karpathy's reading list</description>
-    <lastBuildDate>Thu, 03 Dec 2026 21:14:13 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 10:51:22 GMT</lastBuildDate>
     
+    <item>
+      <title>The LessWrong House Style</title>
+      <link>https://borretti.me/article/the-lesswrong-house-style</link>
+      <guid>https://borretti.me/article/the-lesswrong-house-style</guid>
+      <pubDate>Thu, 03 Dec 2026 13:00:00 GMT</pubDate>
+      <source url="https://borretti.me/">Fernando Borretti</source>
+      <description>This post outlines the stylistic guidelines and intellectual norms associated with the LessWrong community. It details the expectations for clarity, truth-seeking, and specific formatting conventions used by its contributors.</description>
+    </item>
+
+    <item>
+      <title>Jensen Huang’s timeline may be falling apart</title>
+      <link>https://garymarcus.substack.com/p/jensen-huangs-timeline-may-be-falling</link>
+      <guid>https://garymarcus.substack.com/p/jensen-huangs-timeline-may-be-falling</guid>
+      <pubDate>Thu, 03 Dec 2026 17:07:36 GMT</pubDate>
+      <source url="https://garymarcus.substack.com/">Marcus on AI</source>
+      <description>Nvidia CEO Jensen Huang is currently facing intense scrutiny and direct questioning from both parties during a US Senate hearing. Senator Elizabeth Warren opened the session with a sharp confrontation, labeling the executive a liar.</description>
+    </item>
+
+    <item>
+      <title>Something appears to be rotten in the state of Nvidia</title>
+      <link>https://garymarcus.substack.com/p/something-appears-to-be-rotten-in</link>
+      <guid>https://garymarcus.substack.com/p/something-appears-to-be-rotten-in</guid>
+      <pubDate>Wed, 02 Dec 2026 16:44:23 GMT</pubDate>
+      <source url="https://garymarcus.substack.com/">Marcus on AI</source>
+      <description>The article discusses the ambiguity surrounding Nvidia's recent developments, suggesting a lack of transparency in the company's current state. It argues that stakeholders are unlikely to receive a complete or honest picture of the situation in the near future.</description>
+    </item>
+
+    <item>
+      <title>Generative AI’s “Total Addressable Profitable Market” remains low</title>
+      <link>https://garymarcus.substack.com/p/generative-ais-total-addressable</link>
+      <guid>https://garymarcus.substack.com/p/generative-ais-total-addressable</guid>
+      <pubDate>Tue, 01 Dec 2026 21:21:41 GMT</pubDate>
+      <source url="https://garymarcus.substack.com/">Marcus on AI</source>
+      <description>The article argues that despite the recent recovery in tech stocks, the actual profitability of generative AI remains limited. It suggests that high costs and uncertain monetization paths are keeping the 'Total Addressable Profitable Market' for AI lower than investor expectations.</description>
+    </item>
+
+    <item>
+      <title>Creating tables and data entry in Datasette (Datasette Advent Day 3)</title>
+      <link>https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/</link>
+      <guid>https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/</guid>
+      <pubDate>Thu, 03 Dec 2026 23:59:21 GMT</pubDate>
+      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
+      <description>This guide demonstrates how to create tables, manage data entry, and define relationships within Datasette. It also highlights the new 'label column' feature and provides a practical command for launching the application with necessary administrative permissions.</description>
+    </item>
+
+    <item>
+      <title>datasette-graphql 3.1a0</title>
+      <link>https://simonwillison.net/2026/Dec/3/datasette-graphql/</link>
+      <guid>https://simonwillison.net/2026/Dec/3/datasette-graphql/</guid>
+      <pubDate>Thu, 03 Dec 2026 19:04:57 GMT</pubDate>
+      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
+      <description>The datasette-graphql 3.1a0 release introduces support for authenticated GraphQL queries based on the current actor and upgrades the bundled GraphiQL library to 4.1.2. These updates improve compatibility with base URLs, including within Datasette Lite, enabling easier sharing of interactive live query demos.</description>
+    </item>
+
+    <item>
+      <title>AI mathematics does not rely on brute force</title>
+      <link>https://seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/</link>
+      <guid>https://seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://seangoedecke.com">seangoedecke.com RSS feed</source>
+      <description>This article challenges the notion that artificial intelligence relies solely on computational brute force to solve mathematical problems. It suggests that AI can utilize logical structures and mathematical intuition to achieve results more efficiently.</description>
+    </item>
+
     <item>
       <title>Anthropic &amp; OpenAI should release their secret internal models</title>
       <link>https://www.dwarkesh.com/p/no-internal-external-gap</link>
@@ -841,69 +904,6 @@
       <pubDate>Thu, 26 Nov 2026 06:08:25 GMT</pubDate>
       <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
       <description>sqlite3_rsync is a tool that allows for remote synchronization of SQLite databases over SSH without requiring a full local copy. It works by exchanging cryptographic hashes to transmit only the changed pages, saving significant disk space and bandwidth during backups.</description>
-    </item>
-
-    <item>
-      <title>The New York Times warns photographers not to update Photoshop over AI features</title>
-      <link>https://simonwillison.net/2026/Nov/26/hn-50651685/</link>
-      <guid>https://simonwillison.net/2026/Nov/26/hn-50651685/</guid>
-      <pubDate>Thu, 26 Nov 2026 05:08:46 GMT</pubDate>
-      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
-      <description>The author shares a personal experience with a New York Times photographer to highlight the strict ethical standards of photojournalism. The piece underscores why professional news outlets avoid AI-driven editing tools to maintain the authenticity of their imagery.</description>
-    </item>
-
-    <item>
-      <title>datasette-charts 0.3a0</title>
-      <link>https://simonwillison.net/2026/Nov/25/datasette-charts/</link>
-      <guid>https://simonwillison.net/2026/Nov/25/datasette-charts/</guid>
-      <pubDate>Wed, 25 Nov 2026 18:16:50 GMT</pubDate>
-      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
-      <description>Simon Willison has released version 0.3a0 of datasette-charts, introducing support for chart annotations. Users can now enhance their visualizations with custom lines, shaded areas, and text labels to highlight specific data points.</description>
-    </item>
-
-    <item>
-      <title>datasette-charts 0.2a1</title>
-      <link>https://simonwillison.net/2026/Nov/24/datasette-charts-2/</link>
-      <guid>https://simonwillison.net/2026/Nov/24/datasette-charts-2/</guid>
-      <pubDate>Tue, 24 Nov 2026 06:07:19 GMT</pubDate>
-      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
-      <description>Simon Willison has released version 0.2a1 of datasette-charts, introducing several user interface enhancements. Key changes include improved chart display logic, updated layout positioning, and the addition of direct TSV and CSV copy buttons.</description>
-    </item>
-
-    <item>
-      <title>Who gets to decide if something is written by AI?</title>
-      <link>https://seangoedecke.com/who-gets-to-decide-if-something-is-written-by-ai/</link>
-      <guid>https://seangoedecke.com/who-gets-to-decide-if-something-is-written-by-ai/</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://seangoedecke.com">seangoedecke.com RSS feed</source>
-      <description>This article explores the ethical and practical challenges of determining authorship in the age of generative AI. It examines who holds the authority to label content as AI-generated and the implications for human creativity and accountability.</description>
-    </item>
-
-    <item>
-      <title>Has Jevons paradox broken down?</title>
-      <link>https://martinalderson.com/posts/has-jevons-paradox-broken-down/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=feed</link>
-      <guid>https://martinalderson.com/posts/has-jevons-paradox-broken-down/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=feed</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://martinalderson.com/">Martin Alderson</source>
-      <description>This article explores the plateau in token consumption despite falling prices, analyzing internal data from Ramp. It questions whether organizational changes and efficiency improvements are effectively offsetting the natural growth in AI usage.</description>
-    </item>
-
-    <item>
-      <title>Have You Tried Using Your Agent?</title>
-      <link>https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/</link>
-      <guid>https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/</guid>
-      <pubDate>Wed, 25 Nov 2026 19:00:00 GMT</pubDate>
-      <source url="https://blog.jim-nielsen.com/">Jim Nielsen’s Blog</source>
-      <description>The author expresses concern that the software industry is prioritizing 'Agent Experience' (AX) over human accessibility, leading to digital environments designed for machines rather than people. This shift risks alienating individuals who cannot or do not wish to use AI agents, potentially creating new forms of digital exclusion.</description>
-    </item>
-
-    <item>
-      <title>This Week in Source Control: 25 November 2026</title>
-      <link>https://nesbitt.io/2026/11/25/this-week-in-source-control.html</link>
-      <guid>https://nesbitt.io/2026/11/25/this-week-in-source-control.html</guid>
-      <pubDate>Wed, 25 Nov 2026 10:00:00 GMT</pubDate>
-      <source url="https://nesbitt.io/">Andrew Nesbitt</source>
-      <description>This digest covers recent developments in version control, highlighting architecture updates for Enroute's Git server and Google's open-sourcing of the ABFS filesystem for Android. These advancements focus on scaling infrastructure to handle hundreds of thousands of repositories and significantly accelerating build and checkout times.</description>
     </item>
   </channel>
 </rss>

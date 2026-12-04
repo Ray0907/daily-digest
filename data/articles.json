@@ -1,6 +1,146 @@
 {
-  "last_updated": "2026-12-03T21:14:12.920Z",
+  "last_updated": "2026-12-04T10:51:22.800Z",
   "articles": [
+    {
+      "id": "f63ed96a5c6b9c61",
+      "title": "The LessWrong House Style",
+      "url": "https://borretti.me/article/the-lesswrong-house-style",
+      "source": "Fernando Borretti",
+      "source_url": "https://borretti.me/",
+      "published": "2026-12-03T13:00:00.000Z",
+      "summary_en": "This post outlines the stylistic guidelines and intellectual norms associated with the LessWrong community. It details the expectations for clarity, truth-seeking, and specific formatting conventions used by its contributors.",
+      "summary_zh": "本文概述了 LessWrong 社群所推崇的寫作風格與知識規範。文中詳細說明了針對內容清晰度、追求真理的態度，以及貢獻者應遵循的特定格式慣例。",
+      "keywords": [
+        "LessWrong",
+        "writing style",
+        "epistemology",
+        "communication",
+        "norms"
+      ],
+      "pacer": "R",
+      "pacer_reason_en": "The article functions as a reference guide or a manual for community members to understand stylistic expectations.",
+      "pacer_reason_zh": "本文作為參考指南或手冊，旨在協助社群成員理解寫作風格的要求。"
+    },
+    {
+      "id": "966dc54030769c5d",
+      "title": "Jensen Huang’s timeline may be falling apart",
+      "url": "https://garymarcus.substack.com/p/jensen-huangs-timeline-may-be-falling",
+      "source": "Marcus on AI",
+      "source_url": "https://garymarcus.substack.com/",
+      "published": "2026-12-03T17:07:36.000Z",
+      "summary_en": "Nvidia CEO Jensen Huang is currently facing intense scrutiny and direct questioning from both parties during a US Senate hearing. Senator Elizabeth Warren opened the session with a sharp confrontation, labeling the executive a liar.",
+      "summary_zh": "NVIDIA 執行長黃仁勳目前正在美國參議院出席聽證會，並面臨來自兩黨的嚴格質詢。參議員伊莉莎白·華倫在開場時便採取強硬態度，直接指控其為騙子。",
+      "keywords": [
+        "Jensen Huang",
+        "Nvidia",
+        "US Senate",
+        "AI Regulation",
+        "Corporate Accountability"
+      ],
+      "pacer": "E",
+      "pacer_reason_en": "The content reports on a specific, real-world event and testimony, serving as an account of current happenings.",
+      "pacer_reason_zh": "內容報導了一項具體的現實世界事件與證詞，屬於對當前時事的紀錄。"
+    },
+    {
+      "id": "4e6919e6e1281dd9",
+      "title": "Something appears to be rotten in the state of Nvidia",
+      "url": "https://garymarcus.substack.com/p/something-appears-to-be-rotten-in",
+      "source": "Marcus on AI",
+      "source_url": "https://garymarcus.substack.com/",
+      "published": "2026-12-02T16:44:23.000Z",
+      "summary_en": "The article discusses the ambiguity surrounding Nvidia's recent developments, suggesting a lack of transparency in the company's current state. It argues that stakeholders are unlikely to receive a complete or honest picture of the situation in the near future.",
+      "summary_zh": "本文探討了關於輝達（Nvidia）近期發展的不透明感，指出目前難以釐清真實情況。作者認為大眾在短時間內恐怕無法得知事情的全貌。",
+      "keywords": [
+        "Nvidia",
+        "AI",
+        "transparency",
+        "market analysis",
+        "tech industry"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The content provides a conceptual critique and analysis of corporate transparency within the AI industry.",
+      "pacer_reason_zh": "本文內容屬於對人工智慧產業中企業透明度的概念性評論與分析。"
+    },
+    {
+      "id": "af04529b15ff0356",
+      "title": "Generative AI’s “Total Addressable Profitable Market” remains low",
+      "url": "https://garymarcus.substack.com/p/generative-ais-total-addressable",
+      "source": "Marcus on AI",
+      "source_url": "https://garymarcus.substack.com/",
+      "published": "2026-12-01T21:21:41.000Z",
+      "summary_en": "The article argues that despite the recent recovery in tech stocks, the actual profitability of generative AI remains limited. It suggests that high costs and uncertain monetization paths are keeping the 'Total Addressable Profitable Market' for AI lower than investor expectations.",
+      "summary_zh": "本文指出，儘管科技股近期有所回升，但生成式 AI 的實際獲利能力仍然有限。作者認為，高昂的成本與不明朗的獲利模式，使得 AI 的「總潛在獲利市場」低於市場投資人的預期。",
+      "keywords": [
+        "Generative AI",
+        "Tech Stocks",
+        "Profitability",
+        "Market Analysis",
+        "TAM"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article provides an analysis of the conceptual disconnect between current stock market valuations and the actual economic profitability of generative AI.",
+      "pacer_reason_zh": "本文分析了當前股市估值與生成式 AI 實際經濟獲利能力之間的概念性落差。"
+    },
+    {
+      "id": "be1b86c481c302c6",
+      "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+      "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-03T23:59:21.000Z",
+      "summary_en": "This guide demonstrates how to create tables, manage data entry, and define relationships within Datasette. It also highlights the new 'label column' feature and provides a practical command for launching the application with necessary administrative permissions.",
+      "summary_zh": "本指南示範了如何在 Datasette 中建立資料表、管理資料輸入以及設定資料關聯。同時介紹了新增的「標籤欄位」功能，並提供了一組指令，讓使用者能快速啟動並取得必要的管理權限來操作資料庫。",
+      "keywords": [
+        "Datasette",
+        "SQL",
+        "database",
+        "data management",
+        "tutorial"
+      ],
+      "pacer": "P",
+      "pacer_reason_en": "The content is a tutorial providing step-by-step instructions on how to perform table creation and data entry tasks in Datasette.",
+      "pacer_reason_zh": "本文屬於教學性質，提供操作步驟指導使用者如何在 Datasette 中進行資料表建立與資料輸入。"
+    },
+    {
+      "id": "6244588b32d4dc9c",
+      "title": "datasette-graphql 3.1a0",
+      "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-03T19:04:57.000Z",
+      "summary_en": "The datasette-graphql 3.1a0 release introduces support for authenticated GraphQL queries based on the current actor and upgrades the bundled GraphiQL library to 4.1.2. These updates improve compatibility with base URLs, including within Datasette Lite, enabling easier sharing of interactive live query demos.",
+      "summary_zh": "datasette-graphql 3.1a0 版本新增了基於當前使用者身份執行 GraphQL 查詢的功能，並將 GraphiQL 升級至 4.1.2。這些改進增強了與 base_url 的兼容性（包括在 Datasette Lite 中），讓開發者能更方便地分享互動式的即時查詢範例。",
+      "keywords": [
+        "datasette",
+        "graphql",
+        "graphiql",
+        "plugin",
+        "release"
+      ],
+      "pacer": "R",
+      "pacer_reason_en": "The article is a software release announcement detailing specific features, version updates, and technical constraints of a plugin.",
+      "pacer_reason_zh": "本文為軟體發佈公告，詳細說明了插件的特定功能、版本更新以及相關技術限制。"
+    },
+    {
+      "id": "b3ff4e792e59e6a2",
+      "title": "AI mathematics does not rely on brute force",
+      "url": "https://seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/",
+      "source": "seangoedecke.com RSS feed",
+      "source_url": "https://seangoedecke.com",
+      "published": "2026-12-04T00:00:00.000Z",
+      "summary_en": "This article challenges the notion that artificial intelligence relies solely on computational brute force to solve mathematical problems. It suggests that AI can utilize logical structures and mathematical intuition to achieve results more efficiently.",
+      "summary_zh": "本文探討人工智慧在解決數學問題時，並非單純依賴算力強攻（暴力破解）。文章指出 AI 具備運用邏輯結構與數學直覺來達成目標的潛力。",
+      "keywords": [
+        "AI",
+        "Mathematics",
+        "Computation",
+        "Logic",
+        "Artificial Intelligence"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article discusses the theoretical foundations of how AI interacts with mathematical concepts rather than providing a guide or raw data.",
+      "pacer_reason_zh": "文章討論 AI 與數學概念互動的理論基礎，而非提供操作指南或原始數據。"
+    },
     {
       "id": "09371aa900006e47",
       "title": "Anthropic & OpenAI should release their secret internal models",
