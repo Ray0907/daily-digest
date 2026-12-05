@@ -1,6 +1,226 @@
 {
-  "last_updated": "2026-12-04T10:51:22.800Z",
+  "last_updated": "2026-12-05T03:11:25.637Z",
   "articles": [
+    {
+      "id": "393403310630ee22",
+      "title": "I Have Post-Quantum Depression",
+      "url": "https://blog.miguelgrinberg.com/post/i-have-post-quantum-depression",
+      "source": "Miguel Grinberg's Blog",
+      "source_url": "https://blog.miguelgrinberg.com/feed",
+      "published": "2026-12-04T12:07:37.000Z",
+      "summary_en": "The author critiques the current tech industry hype surrounding post-quantum cryptography and encryption security. The post argues that companies like Anthropic are manipulating narratives to influence public perception and market speculation.",
+      "summary_zh": "作者批評目前科技界對於後量子密碼學與加密安全性的過度炒作。文章認為像 Anthropic 這樣的公司正在操控輿論，以影響大眾觀點與市場投機。",
+      "keywords": [
+        "cryptography",
+        "encryption",
+        "Anthropic",
+        "tech hype",
+        "post-quantum"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article provides a critical conceptual explanation and commentary on industry narratives rather than a tutorial or data-heavy experiment.",
+      "pacer_reason_zh": "這篇文章針對產業敘事提供了批判性的概念解釋與評論，而非教學指南或數據實驗。"
+    },
+    {
+      "id": "c9df8b9552bf0f63",
+      "title": "Icewind Dale",
+      "url": "https://www.filfre.net/2026/12/icewind-dale/",
+      "source": "The Digital Antiquarian",
+      "source_url": "https://www.filfre.net/",
+      "published": "2026-12-04T16:54:37.000Z",
+      "summary_en": "This article explores the history and development of the Infinity Engine games, specifically focusing on the overwhelming nature of titles like Baldur’s Gate II. It touches upon how complex game design impacts player experience and attention.",
+      "summary_zh": "本文探討了 Infinity Engine 系列遊戲的歷史與開發過程，特別著重於《柏德之門 II》等作品因遊戲內容過於龐大而帶來的挑戰。文章反思了遊戲設計的複雜性如何影響玩家的體驗與專注力。",
+      "keywords": [
+        "Infinity Engine",
+        "Baldur's Gate",
+        "Game Design",
+        "Gaming History",
+        "Digital Antiquarian"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article provides historical context and conceptual reflection on the design philosophies of classic RPG games.",
+      "pacer_reason_zh": "文章提供了經典 RPG 遊戲設計理念的歷史背景與概念性反思。"
+    },
+    {
+      "id": "26edf30278d560a7",
+      "title": "Why Did Big Pharmaceutical Companies Abandon Antibiotics?",
+      "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
+      "source": "Construction Physics",
+      "source_url": "https://www.construction-physics.com/",
+      "published": "2026-12-04T13:02:09.000Z",
+      "summary_en": "This article examines the economic and industrial factors that led large pharmaceutical companies to exit the antibiotic development market. It explores why these essential medical innovations became increasingly difficult to sustain within current business models.",
+      "summary_zh": "本文探討了導致大型製藥公司退出抗生素開發市場的經濟與產業因素。文章分析了為何這些關鍵的醫療創新在當前的商業模式下變得難以持續。",
+      "keywords": [
+        "antibiotics",
+        "pharmaceutical industry",
+        "drug development",
+        "healthcare economics",
+        "medical innovation"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article focuses on explaining the underlying reasons and theories behind a historical industrial trend.",
+      "pacer_reason_zh": "本文重點在於解釋歷史產業趨勢背後的深層原因與理論。"
+    },
+    {
+      "id": "88d7e0802a0cadfb",
+      "title": "Visualizing post-quantum key sizes",
+      "url": "https://www.johndcook.com/blog/2026/12/04/visualizing-post-quantum-key-sizes/",
+      "source": "John D. Cook",
+      "source_url": "https://www.johndcook.com/blog",
+      "published": "2026-12-04T15:44:07.000Z",
+      "summary_en": "This post provides a visual comparison of current cryptographic key sizes versus post-quantum alternatives by encoding them into QR codes. It highlights the significant increase in size requirements for post-quantum algorithms like ML-KEM-768 compared to traditional methods.",
+      "summary_zh": "這篇文章透過將加密金鑰轉換為 QR Code，直觀地比較了當前加密金鑰與後量子加密金鑰的大小差異。文中強調了像 ML-KEM-768 這樣的後量子演算法在金鑰長度需求上比傳統方法大幅增加。",
+      "keywords": [
+        "post-quantum cryptography",
+        "ML-KEM",
+        "cryptography",
+        "QR codes",
+        "key size"
+      ],
+      "pacer": "E",
+      "pacer_reason_en": "The post provides a practical demonstration and visual comparison based on actual cryptographic data and key generation.",
+      "pacer_reason_zh": "該文章提供了基於實際加密數據與金鑰生成的實作演示與視覺化比較。"
+    },
+    {
+      "id": "15d81f0f7ba031e5",
+      "title": "Conjugacy class sizes",
+      "url": "https://www.johndcook.com/blog/2026/12/04/markel-s3/",
+      "source": "John D. Cook",
+      "source_url": "https://www.johndcook.com/blog",
+      "published": "2026-12-04T15:08:36.000Z",
+      "summary_en": "This article explores the concept of conjugacy classes in group theory, defining the condition for two elements to be conjugate. It highlights how these classes behave in Abelian groups, where each element belongs to its own unique conjugacy class.",
+      "summary_zh": "本文探討了群論中「共軛類」的概念，並定義了兩個元素互為共軛的條件。文章進一步說明了在阿貝爾群中，每個元素都各自構成一個獨立共軛類的特性。",
+      "keywords": [
+        "Group Theory",
+        "Conjugacy Class",
+        "Abelian Group",
+        "Mathematics",
+        "Abstract Algebra"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article explains mathematical concepts and definitions, fitting the conceptual category.",
+      "pacer_reason_zh": "本文旨在解釋數學概念與定義，符合概念型內容的分類。"
+    },
+    {
+      "id": "9b2fefa00d90ad05",
+      "title": "Fun fact: HTML DOM addEventListener discards duplicates",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20261204-32/?p=112926/",
+      "source": "The Old New Thing",
+      "source_url": "https://devblogs.microsoft.com/oldnewthing/",
+      "published": "2026-12-04T15:00:32.000Z",
+      "summary_en": "This post explains a specific behavior of the HTML DOM's addEventListener method, noting that it automatically discards duplicate event listeners attached to the same target with the same parameters. It briefly touches on the implications of this behavior for developers who might want to register the same listener multiple times.",
+      "summary_zh": "這篇文章介紹了 HTML DOM 的 addEventListener 方法的一個特性，即它會自動捨棄針對同一目標且參數完全相同的重複事件監聽器。文中簡要探討了此行為對開發者在需要多次註冊相同事件時的影響。",
+      "keywords": [
+        "HTML DOM",
+        "addEventListener",
+        "JavaScript",
+        "web development",
+        "event handling"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The post explains a specific functional behavior and the underlying rules of how the DOM API handles event listeners.",
+      "pacer_reason_zh": "該文章解釋了特定的功能行為，以及 DOM API 如何處理事件監聽器的基本規則。"
+    },
+    {
+      "id": "f5893d837b6e5f91",
+      "title": "Gadget Review: Emergency Radio + Solar + Hand Crank = DAB376BT ★★★⯪☆",
+      "url": "https://shkspr.mobi/blog/2026/12/gadget-review-emergency-radio-solar-hand-crank-dab376bt/",
+      "source": "Terence Eden’s Blog",
+      "source_url": "https://shkspr.mobi/blog",
+      "published": "2026-12-04T12:34:11.000Z",
+      "summary_en": "This review evaluates the DAB376BT, an emergency radio equipped with solar charging, a hand crank, and a 5,000 mAh battery. The author assesses the practical utility of its multi-functional features for emergency preparedness.",
+      "summary_zh": "本文評測了具備太陽能板、手搖發電及 5,000 mAh 電池的 DAB376BT 緊急收音機。作者針對其實際應急功能與實用性進行了評估。",
+      "keywords": [
+        "Emergency Radio",
+        "DAB376BT",
+        "Product Review",
+        "Preparedness",
+        "Gadgets"
+      ],
+      "pacer": "E",
+      "pacer_reason_en": "The article functions as an evaluation and performance review of a specific hardware device.",
+      "pacer_reason_zh": "本文針對特定硬體產品進行評估與性能測試，屬於實證類內容。"
+    },
+    {
+      "id": "56ba36c514f5eab3",
+      "title": "Pluralistic: Regulating, fast and slow (04 Dec 2026)",
+      "url": "https://pluralistic.net/2026/12/04/quick-fixes/",
+      "source": "Pluralistic: Daily links from Cory Doctorow",
+      "source_url": "https://pluralistic.net/",
+      "published": "2026-12-04T13:05:24.000Z",
+      "summary_en": "Cory Doctorow examines the decline of corporate discipline, arguing that both regulatory oversight and market competition have weakened. The article posits that modern corporations act with impunity because they have successfully neutralized the external constraints of legal enforcement and market rivalry.",
+      "summary_zh": "柯瑞·多克托羅（Cory Doctorow）探討了企業紀律的衰退，認為監管監督與市場競爭這兩種外部約束力皆已減弱。文章指出，現代企業之所以能恣意妄為，是因為它們已成功抵消了法律制裁與市場競爭帶來的壓力。",
+      "keywords": [
+        "Corporate Accountability",
+        "Regulation",
+        "Market Competition",
+        "Cory Doctorow",
+        "Enshittification"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article provides a conceptual framework for understanding corporate behavior, explaining the theoretical interplay between regulators and market forces.",
+      "pacer_reason_zh": "本文提供了一個理解企業行為的概念框架，解釋了監管機構與市場力量之間相互作用的理論觀點。"
+    },
+    {
+      "id": "c973dd454d97bfb1",
+      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+      "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-04T23:54:46.000Z",
+      "summary_en": "Simon Willison discusses his appearance on the Talk Python podcast, covering topics like Datasette Lite, his thoughts on Python version progression, and upcoming community initiatives. The episode also highlights the Python Software Foundation's annual fundraiser and the PyCon US 2027 call for proposals.",
+      "summary_zh": "Simon Willison 分享了他參與 Talk Python 播客節目的內容，探討了 Datasette Lite、Python 版本演進以及社群相關議題。此外，節目中也推廣了 Python 軟體基金會的年度募款活動及 PyCon US 2027 的徵稿活動。",
+      "keywords": [
+        "Python",
+        "Datasette",
+        "Podcast",
+        "PyCon",
+        "Software Development"
+      ],
+      "pacer": "R",
+      "pacer_reason_en": "The post serves as a reference or announcement linking to a podcast episode and various community resources.",
+      "pacer_reason_zh": "該文章作為一篇公告或參考資源，連結至播客節目及其相關的社群資訊。"
+    },
+    {
+      "id": "bd25c335c971292a",
+      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+      "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-04T23:34:10.000Z",
+      "summary_en": "This post introduces Datasette Lite, a tool that runs the Datasette Python application directly in the browser using WebAssembly and Pyodide. It provides a video demonstration and showcases a practical example using squirrel census data to highlight browser-based data exploration.",
+      "summary_zh": "這篇文章介紹了 Datasette Lite，這是一個利用 WebAssembly 與 Pyodide 技術，讓 Datasette Python 應用程式能直接在瀏覽器中執行的工具。文中提供了影片導覽，並展示如何透過松鼠普查數據進行瀏覽器端的資料分析。",
+      "keywords": [
+        "Datasette",
+        "WebAssembly",
+        "Pyodide",
+        "Data Analysis",
+        "Datasette Lite"
+      ],
+      "pacer": "P",
+      "pacer_reason_en": "The post provides a practical introduction and resource links to a specific tool, focusing on its functional application and utility.",
+      "pacer_reason_zh": "該文章針對特定工具提供了實用的介紹與資源連結，重點在於說明其實際應用與功能。"
+    },
+    {
+      "id": "3b30c8abc8c2eb38",
+      "title": "November sponsors-only newsletter",
+      "url": "https://simonwillison.net/2026/Dec/4/november/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-04T18:48:52.000Z",
+      "summary_en": "Simon Willison has released his November sponsors-only newsletter, covering topics ranging from LLM inflection points and engineering impacts to specific model releases. The post provides access instructions for sponsors and highlights recent discussions on coding agents and AI developments.",
+      "summary_zh": "Simon Willison 發布了十一月份的贊助者專屬電子報，內容涵蓋大型語言模型（LLM）的轉折點、對工程領域的影響以及最新的模型發布資訊。文章提供了贊助者的閱讀途徑，並回顧了近期關於編碼代理與人工智慧開發的討論。",
+      "keywords": [
+        "newsletter",
+        "LLM",
+        "AI",
+        "sponsors",
+        "Simon Willison"
+      ],
+      "pacer": "R",
+      "pacer_reason_en": "The content serves primarily as a reference and announcement list pointing to gated content and newsletter updates.",
+      "pacer_reason_zh": "該內容主要作為參考與公告列表，指向限制存取的內容及電子報更新資訊。"
+    },
     {
       "id": "f63ed96a5c6b9c61",
       "title": "The LessWrong House Style",

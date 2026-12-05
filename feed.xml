@@ -4,8 +4,107 @@
     <title>Daily Digest</title>
     <link>https://YOUR_USERNAME.github.io/daily-digest</link>
     <description>Curated tech blog summaries, inspired by Andrej Karpathy's reading list</description>
-    <lastBuildDate>Fri, 04 Dec 2026 10:51:22 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 03:11:25 GMT</lastBuildDate>
     
+    <item>
+      <title>I Have Post-Quantum Depression</title>
+      <link>https://blog.miguelgrinberg.com/post/i-have-post-quantum-depression</link>
+      <guid>https://blog.miguelgrinberg.com/post/i-have-post-quantum-depression</guid>
+      <pubDate>Fri, 04 Dec 2026 12:07:37 GMT</pubDate>
+      <source url="https://blog.miguelgrinberg.com/feed">Miguel Grinberg's Blog</source>
+      <description>The author critiques the current tech industry hype surrounding post-quantum cryptography and encryption security. The post argues that companies like Anthropic are manipulating narratives to influence public perception and market speculation.</description>
+    </item>
+
+    <item>
+      <title>Icewind Dale</title>
+      <link>https://www.filfre.net/2026/12/icewind-dale/</link>
+      <guid>https://www.filfre.net/2026/12/icewind-dale/</guid>
+      <pubDate>Fri, 04 Dec 2026 16:54:37 GMT</pubDate>
+      <source url="https://www.filfre.net/">The Digital Antiquarian</source>
+      <description>This article explores the history and development of the Infinity Engine games, specifically focusing on the overwhelming nature of titles like Baldur’s Gate II. It touches upon how complex game design impacts player experience and attention.</description>
+    </item>
+
+    <item>
+      <title>Why Did Big Pharmaceutical Companies Abandon Antibiotics?</title>
+      <link>https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies</link>
+      <guid>https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies</guid>
+      <pubDate>Fri, 04 Dec 2026 13:02:09 GMT</pubDate>
+      <source url="https://www.construction-physics.com/">Construction Physics</source>
+      <description>This article examines the economic and industrial factors that led large pharmaceutical companies to exit the antibiotic development market. It explores why these essential medical innovations became increasingly difficult to sustain within current business models.</description>
+    </item>
+
+    <item>
+      <title>Visualizing post-quantum key sizes</title>
+      <link>https://www.johndcook.com/blog/2026/12/04/visualizing-post-quantum-key-sizes/</link>
+      <guid>https://www.johndcook.com/blog/2026/12/04/visualizing-post-quantum-key-sizes/</guid>
+      <pubDate>Fri, 04 Dec 2026 15:44:07 GMT</pubDate>
+      <source url="https://www.johndcook.com/blog">John D. Cook</source>
+      <description>This post provides a visual comparison of current cryptographic key sizes versus post-quantum alternatives by encoding them into QR codes. It highlights the significant increase in size requirements for post-quantum algorithms like ML-KEM-768 compared to traditional methods.</description>
+    </item>
+
+    <item>
+      <title>Conjugacy class sizes</title>
+      <link>https://www.johndcook.com/blog/2026/12/04/markel-s3/</link>
+      <guid>https://www.johndcook.com/blog/2026/12/04/markel-s3/</guid>
+      <pubDate>Fri, 04 Dec 2026 15:08:36 GMT</pubDate>
+      <source url="https://www.johndcook.com/blog">John D. Cook</source>
+      <description>This article explores the concept of conjugacy classes in group theory, defining the condition for two elements to be conjugate. It highlights how these classes behave in Abelian groups, where each element belongs to its own unique conjugacy class.</description>
+    </item>
+
+    <item>
+      <title>Fun fact: HTML DOM addEventListener discards duplicates</title>
+      <link>https://devblogs.microsoft.com/oldnewthing/20261204-32/?p=112926/</link>
+      <guid>https://devblogs.microsoft.com/oldnewthing/20261204-32/?p=112926/</guid>
+      <pubDate>Fri, 04 Dec 2026 15:00:32 GMT</pubDate>
+      <source url="https://devblogs.microsoft.com/oldnewthing/">The Old New Thing</source>
+      <description>This post explains a specific behavior of the HTML DOM's addEventListener method, noting that it automatically discards duplicate event listeners attached to the same target with the same parameters. It briefly touches on the implications of this behavior for developers who might want to register the same listener multiple times.</description>
+    </item>
+
+    <item>
+      <title>Gadget Review: Emergency Radio + Solar + Hand Crank = DAB376BT ★★★⯪☆</title>
+      <link>https://shkspr.mobi/blog/2026/12/gadget-review-emergency-radio-solar-hand-crank-dab376bt/</link>
+      <guid>https://shkspr.mobi/blog/2026/12/gadget-review-emergency-radio-solar-hand-crank-dab376bt/</guid>
+      <pubDate>Fri, 04 Dec 2026 12:34:11 GMT</pubDate>
+      <source url="https://shkspr.mobi/blog">Terence Eden’s Blog</source>
+      <description>This review evaluates the DAB376BT, an emergency radio equipped with solar charging, a hand crank, and a 5,000 mAh battery. The author assesses the practical utility of its multi-functional features for emergency preparedness.</description>
+    </item>
+
+    <item>
+      <title>Pluralistic: Regulating, fast and slow (04 Dec 2026)</title>
+      <link>https://pluralistic.net/2026/12/04/quick-fixes/</link>
+      <guid>https://pluralistic.net/2026/12/04/quick-fixes/</guid>
+      <pubDate>Fri, 04 Dec 2026 13:05:24 GMT</pubDate>
+      <source url="https://pluralistic.net/">Pluralistic: Daily links from Cory Doctorow</source>
+      <description>Cory Doctorow examines the decline of corporate discipline, arguing that both regulatory oversight and market competition have weakened. The article posits that modern corporations act with impunity because they have successfully neutralized the external constraints of legal enforcement and market rivalry.</description>
+    </item>
+
+    <item>
+      <title>Talk Python: Hello Python 3.15, now we can use 3.11</title>
+      <link>https://simonwillison.net/2026/Dec/4/talk-python/</link>
+      <guid>https://simonwillison.net/2026/Dec/4/talk-python/</guid>
+      <pubDate>Fri, 04 Dec 2026 23:54:46 GMT</pubDate>
+      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
+      <description>Simon Willison discusses his appearance on the Talk Python podcast, covering topics like Datasette Lite, his thoughts on Python version progression, and upcoming community initiatives. The episode also highlights the Python Software Foundation's annual fundraiser and the PyCon US 2027 call for proposals.</description>
+    </item>
+
+    <item>
+      <title>Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)</title>
+      <link>https://simonwillison.net/2026/Dec/4/datasette-lite/</link>
+      <guid>https://simonwillison.net/2026/Dec/4/datasette-lite/</guid>
+      <pubDate>Fri, 04 Dec 2026 23:34:10 GMT</pubDate>
+      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
+      <description>This post introduces Datasette Lite, a tool that runs the Datasette Python application directly in the browser using WebAssembly and Pyodide. It provides a video demonstration and showcases a practical example using squirrel census data to highlight browser-based data exploration.</description>
+    </item>
+
+    <item>
+      <title>November sponsors-only newsletter</title>
+      <link>https://simonwillison.net/2026/Dec/4/november/</link>
+      <guid>https://simonwillison.net/2026/Dec/4/november/</guid>
+      <pubDate>Fri, 04 Dec 2026 18:48:52 GMT</pubDate>
+      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
+      <description>Simon Willison has released his November sponsors-only newsletter, covering topics ranging from LLM inflection points and engineering impacts to specific model releases. The post provides access instructions for sponsors and highlights recent discussions on coding agents and AI developments.</description>
+    </item>
+
     <item>
       <title>The LessWrong House Style</title>
       <link>https://borretti.me/article/the-lesswrong-house-style</link>
@@ -805,105 +904,6 @@
       <pubDate>Fri, 27 Nov 2026 13:38:29 GMT</pubDate>
       <source url="https://pluralistic.net/">Pluralistic: Daily links from Cory Doctorow</source>
       <description>The article draws a parallel between modern AI management tools and the historical 'Scientific Management' practices of Frederick Winslow Taylor. It argues that both are sold to employers as a means to exert greater control over workers by optimizing labor through top-down, non-collaborative surveillance.</description>
-    </item>
-
-    <item>
-      <title>datasette-charts 0.4a0</title>
-      <link>https://simonwillison.net/2026/Nov/27/datasette-charts/</link>
-      <guid>https://simonwillison.net/2026/Nov/27/datasette-charts/</guid>
-      <pubDate>Fri, 27 Nov 2026 23:57:17 GMT</pubDate>
-      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
-      <description>Datasette-charts 0.4a0 introduces an improved plugin hook architecture for building custom chart types. The release also includes a new website featuring a dedicated tutorial for plugin authors and a gallery of interactive demos.</description>
-    </item>
-
-    <item>
-      <title>datasette-mcp 0.4</title>
-      <link>https://simonwillison.net/2026/Nov/27/datasette-mcp/</link>
-      <guid>https://simonwillison.net/2026/Nov/27/datasette-mcp/</guid>
-      <pubDate>Fri, 27 Nov 2026 00:26:17 GMT</pubDate>
-      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
-      <description>Datasette-mcp version 0.4 has been released, providing essential compatibility fixes for Datasette 1.0a44. This update ensures the Model Context Protocol integration continues to function correctly with the latest Datasette changes.</description>
-    </item>
-
-    <item>
-      <title>Remotely unplugging a USB device on my Mac, without touching it</title>
-      <link>https://www.jeffgeerling.com/blog/2026/remote-control-usb-hub/</link>
-      <guid>https://www.jeffgeerling.com/blog/2026/remote-control-usb-hub/</guid>
-      <pubDate>Fri, 27 Nov 2026 05:18:00 GMT</pubDate>
-      <source url="https://www.jeffgeerling.com/">Jeff Geerling</source>
-      <description>This post describes a method for remotely power-cycling a USB device connected to a Mac when physical access is unavailable. The author explains the challenge of resetting firmware-flashed devices and introduces a technical solution to toggle USB power through software.</description>
-    </item>
-
-    <item>
-      <title>Las Vegas, Monte Carlo, and Integer Factorization</title>
-      <link>https://www.johndcook.com/blog/2026/11/26/las-vegas-monte-carlo/</link>
-      <guid>https://www.johndcook.com/blog/2026/11/26/las-vegas-monte-carlo/</guid>
-      <pubDate>Thu, 26 Nov 2026 13:14:07 GMT</pubDate>
-      <source url="https://www.johndcook.com/blog">John D. Cook</source>
-      <description>This post explains the fundamental differences between Monte Carlo and Las Vegas algorithms, highlighting their distinct approaches to runtime and error rates. It also explores the historical origins of these naming conventions within the context of computational mathematics.</description>
-    </item>
-
-    <item>
-      <title>What happens when you put a non-agile object in the CoreApplication Properties?</title>
-      <link>https://devblogs.microsoft.com/oldnewthing/20261126-00/?p=112899/</link>
-      <guid>https://devblogs.microsoft.com/oldnewthing/20261126-00/?p=112899/</guid>
-      <pubDate>Thu, 26 Nov 2026 15:00:00 GMT</pubDate>
-      <source url="https://devblogs.microsoft.com/oldnewthing/">The Old New Thing</source>
-      <description>This post explains the behavior of Windows CoreApplication Properties when a non-agile object is stored within them. It clarifies that while the reference to the object eventually expires, the entry itself persists in the property set.</description>
-    </item>
-
-    <item>
-      <title>Why did it seem that the entries in the CoreApplication Properties expired when the source application shut down?</title>
-      <link>https://devblogs.microsoft.com/oldnewthing/20261125-00/?p=112895/</link>
-      <guid>https://devblogs.microsoft.com/oldnewthing/20261125-00/?p=112895/</guid>
-      <pubDate>Wed, 25 Nov 2026 15:00:00 GMT</pubDate>
-      <source url="https://devblogs.microsoft.com/oldnewthing/">The Old New Thing</source>
-      <description>This post clarifies that entries in CoreApplication Properties do not expire when an application shuts down. Instead, the behavior is caused by the lifetime management of the objects stored within those properties.</description>
-    </item>
-
-    <item>
-      <title>Underrated reasons to be thankful VI</title>
-      <link>https://dynomight.net/thanks-6/</link>
-      <guid>https://dynomight.net/thanks-6/</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://dynomight.net/">DYNOMIGHT</source>
-      <description>This article presents a eclectic collection of underrated things to be thankful for, ranging from the reliability of physical safety and the surprisingly complex biological functions of our bodies, to the effectiveness of mundane best practices. It highlights diverse phenomena, from the chemical regulation of Earth's atmosphere to obscure medical hacks and the preservation benefits of basic laundry habits.</description>
-    </item>
-
-    <item>
-      <title>OGP Image Format Support on Major Sites and Apps</title>
-      <link>https://shkspr.mobi/blog/2026/11/ogp-image-format-support-on-major-sites-and-apps/</link>
-      <guid>https://shkspr.mobi/blog/2026/11/ogp-image-format-support-on-major-sites-and-apps/</guid>
-      <pubDate>Thu, 26 Nov 2026 12:34:04 GMT</pubDate>
-      <source url="https://shkspr.mobi/blog">Terence Eden’s Blog</source>
-      <description>The author developed a tool to investigate the inconsistent image format support across various platforms when using Open Graph Protocol link previews. This highlights the ongoing fragmentation and lack of standardized support for modern image formats among major social media sites.</description>
-    </item>
-
-    <item>
-      <title>Pluralistic: Charles Koch is a cult leader (26 Nov 2026)</title>
-      <link>https://pluralistic.net/2026/11/26/science-of-liberty/</link>
-      <guid>https://pluralistic.net/2026/11/26/science-of-liberty/</guid>
-      <pubDate>Thu, 26 Nov 2026 12:31:19 GMT</pubDate>
-      <source url="https://pluralistic.net/">Pluralistic: Daily links from Cory Doctorow</source>
-      <description>This post critiques Charles Koch's business philosophy and political influence, drawing parallels between his 'science of liberty' and cult-like structures. It further contrasts Koch's long-term investment strategy with the short-term 'enshittification' prevalent in modern corporate management.</description>
-    </item>
-
-    <item>
-      <title>Quoting Jack Despain Zhou</title>
-      <link>https://simonwillison.net/2026/Nov/26/jack-despain-zhou/</link>
-      <guid>https://simonwillison.net/2026/Nov/26/jack-despain-zhou/</guid>
-      <pubDate>Thu, 26 Nov 2026 15:09:31 GMT</pubDate>
-      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
-      <description>This post highlights the growing concern over the de-individualization of content due to the pervasive use of generative AI tools like Claude. It critiques how AI-generated text is becoming ubiquitous in professional and creative communications, leading to a loss of unique human voice.</description>
-    </item>
-
-    <item>
-      <title>sqlite3_rsync: Database Remote-Copy Tool For SQLite</title>
-      <link>https://simonwillison.net/2026/Nov/26/sqlite3-rsync/</link>
-      <guid>https://simonwillison.net/2026/Nov/26/sqlite3-rsync/</guid>
-      <pubDate>Thu, 26 Nov 2026 06:08:25 GMT</pubDate>
-      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
-      <description>sqlite3_rsync is a tool that allows for remote synchronization of SQLite databases over SSH without requiring a full local copy. It works by exchanging cryptographic hashes to transmit only the changed pages, saving significant disk space and bandwidth during backups.</description>
     </item>
   </channel>
 </rss>
