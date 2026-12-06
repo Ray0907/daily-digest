@@ -1,6 +1,150 @@
 {
   "nodes": [
     {
+      "id": "457c231f24523e06",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "pacer": "P",
+      "keywords": [
+        "Datasette",
+        "SQLite",
+        "AI",
+        "Data Analysis",
+        "Generative AI"
+      ],
+      "published": "2026-12-05T23:57:34.000Z"
+    },
+    {
+      "id": "28dabc43588392fb",
+      "title": "datasette-llm 0.2a0",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "pacer": "P",
+      "keywords": [
+        "datasette-llm",
+        "datasette",
+        "llm",
+        "generative-ai",
+        "cli"
+      ],
+      "published": "2026-12-05T23:12:52.000Z"
+    },
+    {
+      "id": "eabf53011189aa8c",
+      "title": "Quoting Joint statement from OpenAI and Anthropic",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "pacer": "C",
+      "keywords": [
+        "OpenAI",
+        "Anthropic",
+        "cryptography",
+        "AI security",
+        "post-quantum"
+      ],
+      "published": "2026-12-05T18:13:53.000Z"
+    },
+    {
+      "id": "0e8fe9a08591713c",
+      "title": "Pluralistic: Californians have the legal right to bypass customer service chatbots (05 Dec 2026)",
+      "source": "Pluralistic: Daily links from Cory Doctorow",
+      "source_url": "https://pluralistic.net/",
+      "url": "https://pluralistic.net/2026/12/05/thank-you-come-again/",
+      "pacer": "C",
+      "keywords": [
+        "AI",
+        "customer service",
+        "chatbots",
+        "California law",
+        "Cory Doctorow"
+      ],
+      "published": "2026-12-05T14:24:20.000Z"
+    },
+    {
+      "id": "c72a7de50df75c75",
+      "title": "Cryptography rumors are getting more specific",
+      "source": "John D. Cook",
+      "source_url": "https://www.johndcook.com/blog",
+      "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+      "pacer": "C",
+      "keywords": [
+        "cryptography",
+        "RSA",
+        "ECC",
+        "encryption",
+        "cybersecurity"
+      ],
+      "published": "2026-12-05T13:55:09.000Z"
+    },
+    {
+      "id": "fa94b75058add077",
+      "title": "Reading List 12/05/2026",
+      "source": "Construction Physics",
+      "source_url": "https://www.construction-physics.com/",
+      "url": "https://www.construction-physics.com/p/reading-list-12052026",
+      "pacer": "R",
+      "keywords": [
+        "BAAJA",
+        "demographics",
+        "robotics",
+        "nuclear power",
+        "geopolitics"
+      ],
+      "published": "2026-12-05T13:02:24.000Z"
+    },
+    {
+      "id": "592d944bfcea3b7f",
+      "title": "Book Review: Be Funny or Die - How Comedy Works and Why It Matters by Joel Morris ★★★★☆",
+      "source": "Terence Eden’s Blog",
+      "source_url": "https://shkspr.mobi/blog",
+      "url": "https://shkspr.mobi/blog/2026/12/book-review-be-funny-or-die-how-comedy-works-and-why-it-matters-by-joel-morris/",
+      "pacer": "C",
+      "keywords": [
+        "Book Review",
+        "Comedy",
+        "Joel Morris",
+        "Literary Analysis",
+        "Humor Theory"
+      ],
+      "published": "2026-12-05T12:34:17.000Z"
+    },
+    {
+      "id": "be52e7136d14c2f0",
+      "title": "This Week in Package Management: 5 December 2026",
+      "source": "Andrew Nesbitt",
+      "source_url": "https://nesbitt.io/",
+      "url": "https://nesbitt.io/2026/12/05/this-week-in-package-management.html",
+      "pacer": "R",
+      "keywords": [
+        "package management",
+        "security",
+        "pnpm",
+        "NixOS",
+        "software updates"
+      ],
+      "published": "2026-12-05T10:00:00.000Z"
+    },
+    {
+      "id": "a3f9a00ccdccfb7d",
+      "title": "Quoting Lawrence Lessig",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+      "pacer": "C",
+      "keywords": [
+        "AI",
+        "AI-ethics",
+        "Lawrence-Lessig",
+        "double-standards",
+        "authorship"
+      ],
+      "published": "2026-12-05T06:14:18.000Z"
+    },
+    {
       "id": "c973dd454d97bfb1",
       "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
       "source": "Simon Willison's Weblog",
@@ -15,38 +159,6 @@
         "Software Development"
       ],
       "published": "2026-12-04T23:54:46.000Z"
-    },
-    {
-      "id": "bd25c335c971292a",
-      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
-      "source": "Simon Willison's Weblog",
-      "source_url": "http://simonwillison.net/",
-      "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
-      "pacer": "P",
-      "keywords": [
-        "Datasette",
-        "WebAssembly",
-        "Pyodide",
-        "Data Analysis",
-        "Datasette Lite"
-      ],
-      "published": "2026-12-04T23:34:10.000Z"
-    },
-    {
-      "id": "3b30c8abc8c2eb38",
-      "title": "November sponsors-only newsletter",
-      "source": "Simon Willison's Weblog",
-      "source_url": "http://simonwillison.net/",
-      "url": "https://simonwillison.net/2026/Dec/4/november/",
-      "pacer": "R",
-      "keywords": [
-        "newsletter",
-        "LLM",
-        "AI",
-        "sponsors",
-        "Simon Willison"
-      ],
-      "published": "2026-12-04T18:48:52.000Z"
     },
     {
       "id": "c9df8b9552bf0f63",
@@ -193,38 +305,6 @@
       "published": "2026-12-04T00:00:00.000Z"
     },
     {
-      "id": "be1b86c481c302c6",
-      "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
-      "source": "Simon Willison's Weblog",
-      "source_url": "http://simonwillison.net/",
-      "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
-      "pacer": "P",
-      "keywords": [
-        "Datasette",
-        "SQL",
-        "database",
-        "data management",
-        "tutorial"
-      ],
-      "published": "2026-12-03T23:59:21.000Z"
-    },
-    {
-      "id": "6244588b32d4dc9c",
-      "title": "datasette-graphql 3.1a0",
-      "source": "Simon Willison's Weblog",
-      "source_url": "http://simonwillison.net/",
-      "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
-      "pacer": "R",
-      "keywords": [
-        "datasette",
-        "graphql",
-        "graphiql",
-        "plugin",
-        "release"
-      ],
-      "published": "2026-12-03T19:04:57.000Z"
-    },
-    {
       "id": "966dc54030769c5d",
       "title": "Jensen Huang’s timeline may be falling apart",
       "source": "Marcus on AI",
@@ -351,22 +431,6 @@
         "Package Management"
       ],
       "published": "2026-12-03T11:00:00.000Z"
-    },
-    {
-      "id": "05c2796c2b01895a",
-      "title": "Privacy horse trading",
-      "source": "John D. Cook",
-      "source_url": "https://www.johndcook.com/blog",
-      "url": "https://www.johndcook.com/blog/2026/12/02/privacy-horse-trading/",
-      "pacer": "C",
-      "keywords": [
-        "privacy",
-        "PHI",
-        "data protection",
-        "context",
-        "trade-offs"
-      ],
-      "published": "2026-12-03T02:48:07.000Z"
     },
     {
       "id": "1ded8e688d1cf8f0",
@@ -737,22 +801,6 @@
       "published": "2026-11-30T12:35:00.000Z"
     },
     {
-      "id": "9fda794e9567a004",
-      "title": "Concert Review: in the dark PULSE under Cutty Sark ★★★★★",
-      "source": "Terence Eden’s Blog",
-      "source_url": "https://shkspr.mobi/blog",
-      "url": "https://shkspr.mobi/blog/2026/11/concert-review-in-the-dark-pulse-under-cutty-sark/",
-      "pacer": "A",
-      "keywords": [
-        "PULSE",
-        "Cutty Sark",
-        "Immersive Theatre",
-        "Sonic Experience",
-        "Concert Review"
-      ],
-      "published": "2026-11-30T12:34:22.000Z"
-    },
-    {
       "id": "9f8702f0efd4163b",
       "title": "Pluralistic: Personal computing (30 Nov 2026)",
       "source": "Pluralistic: Daily links from Cory Doctorow",
@@ -927,22 +975,6 @@
         "Boxabl"
       ],
       "published": "2026-11-28T18:16:29.000Z"
-    },
-    {
-      "id": "14fb6f4329f4debe",
-      "title": "Pluralistic: Stop hitting yourself (28 Nov 2026)",
-      "source": "Pluralistic: Daily links from Cory Doctorow",
-      "source_url": "https://pluralistic.net/",
-      "url": "https://pluralistic.net/2026/11/28/power-player/",
-      "pacer": "C",
-      "keywords": [
-        "保守主義",
-        "系統性權力",
-        "經濟不平等",
-        "Cory Doctorow",
-        "意識形態"
-      ],
-      "published": "2026-11-28T13:15:44.000Z"
     },
     {
       "id": "bba987f969e20478",
@@ -1183,22 +1215,6 @@
         "Software design"
       ],
       "published": "2026-11-25T19:00:00.000Z"
-    },
-    {
-      "id": "22fb251bcf5a2d12",
-      "title": "This Week in Source Control: 25 November 2026",
-      "source": "Andrew Nesbitt",
-      "source_url": "https://nesbitt.io/",
-      "url": "https://nesbitt.io/2026/11/25/this-week-in-source-control.html",
-      "pacer": "R",
-      "keywords": [
-        "Git",
-        "Enroute",
-        "ABFS",
-        "Version Control",
-        "Scaling"
-      ],
-      "published": "2026-11-25T10:00:00.000Z"
     },
     {
       "id": "56f933b14d39472a",
@@ -1935,22 +1951,6 @@
         "Mindset"
       ],
       "published": "2026-11-14T16:30:00.000Z"
-    },
-    {
-      "id": "a1b8ca3cea6a8353",
-      "title": "Reading List 11/14/2026",
-      "source": "Construction Physics",
-      "source_url": "https://www.construction-physics.com/",
-      "url": "https://www.construction-physics.com/p/reading-list-11142026",
-      "pacer": "R",
-      "keywords": [
-        "construction",
-        "technology",
-        "aviation",
-        "news-digest",
-        "engineering"
-      ],
-      "published": "2026-11-14T16:09:38.000Z"
     },
     {
       "id": "a462453a14a45aa4",
@@ -5205,6 +5205,16 @@
     }
   ],
   "links": [
+    {
+      "source": "eabf53011189aa8c",
+      "target": "393403310630ee22",
+      "shared_keywords": [
+        "cryptography",
+        "Anthropic",
+        "post-quantum"
+      ],
+      "strength": 0.6
+    },
     {
       "source": "65aee7c4908b5c1c",
       "target": "9f3c74759ee33f7c",
