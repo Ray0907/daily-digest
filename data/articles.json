@@ -1,6 +1,146 @@
 {
-  "last_updated": "2026-12-06T02:50:33.784Z",
+  "last_updated": "2026-12-07T02:56:02.438Z",
   "articles": [
+    {
+      "id": "05040a9d793238a4",
+      "title": "If Europe does not support the ICC, then what good is Europe?",
+      "url": "https://berthub.eu/articles/posts/if-europe-does-not-support-the-icc-then-what-good-is-europe/",
+      "source": "Bert Hubert's writings",
+      "source_url": "https://berthub.eu/articles/",
+      "published": "2026-12-06T10:25:00.000Z",
+      "summary_en": "This article examines the conflict between the United States and the International Criminal Court (ICC) regarding arrest warrants for Israeli officials and actions in Afghanistan. The author questions Europe's commitment to international justice in light of recent US threats and sanctions against the court.",
+      "summary_zh": "本文探討了美國與國際刑事法院（ICC）之間關於以色列官員逮捕令及阿富汗行動調查的衝突。作者質疑在美國對法院實施制裁及威脅的情勢下，歐洲對於捍衛國際正義的立場與價值。",
+      "keywords": [
+        "ICC",
+        "international law",
+        "US foreign policy",
+        "geopolitics",
+        "human rights"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article provides a conceptual analysis and commentary on geopolitical tensions and the role of international institutions.",
+      "pacer_reason_zh": "本文針對地緣政治緊張局勢以及國際機構的角色進行概念性分析與評論。"
+    },
+    {
+      "id": "2aafaa4e2e1cf363",
+      "title": "Final cheap Altera USB Blaster clones follow-up: where did their CPLD bitstream come from?",
+      "url": "https://www.downtowndougbrown.com/2026/12/final-cheap-altera-usb-blaster-clones-follow-up-where-did-their-cpld-bitstream-come-from/",
+      "source": "Downtown Doug Brown",
+      "source_url": "https://www.downtowndougbrown.com/",
+      "published": "2026-12-06T23:35:11.000Z",
+      "summary_en": "The author investigates the origins of CPLD bitstreams in inexpensive Altera USB Blaster clones using LLMs for reverse engineering. This process revealed potential GPL licensing violations within the firmware of these devices.",
+      "summary_zh": "作者利用大型語言模型對廉價 Altera USB Blaster 克隆版的 CPLD 位元流進行逆向工程，探討其來源。過程中發現這些設備的韌體可能存在違反 GPL 授權條款的情形。",
+      "keywords": [
+        "USB Blaster",
+        "reverse engineering",
+        "CPLD",
+        "GPL violation",
+        "LLM"
+      ],
+      "pacer": "E",
+      "pacer_reason_en": "The article details a specific reverse engineering investigation and provides evidence of potential licensing violations.",
+      "pacer_reason_zh": "文章詳述了一項特定的逆向工程調查，並提供了可能違反授權條款的證據。"
+    },
+    {
+      "id": "43c343834791585a",
+      "title": "Six Years of Mathematics",
+      "url": "https://susam.net/msc-maths.html",
+      "source": "Susam Pal",
+      "source_url": "https://susam.net/",
+      "published": "2026-12-06T00:00:00.000Z",
+      "summary_en": "Susam Pal recounts his six-year journey completing a Master's in Mathematics at the Open University, culminating in a dissertation on algebraic graph theory. He shares his personal experience balancing rigorous coursework, including number theory and Galois theory, with discipline and academic perseverance.",
+      "summary_zh": "作者分享了他花費六年時間在英國開放大學取得數學碩士學位的歷程，最終完成了代數圖論的論文。文中回顧了他在數論、伽羅瓦理論等學科上的學習挑戰，並強調了自律與堅持對於達成學業目標的重要性。",
+      "keywords": [
+        "Mathematics",
+        "Open University",
+        "Higher Education",
+        "Algebraic Graph Theory",
+        "Personal Journey"
+      ],
+      "pacer": "E",
+      "pacer_reason_en": "The article serves as a personal case study documenting the effort, timeline, and academic workload required to complete a specific degree program.",
+      "pacer_reason_zh": "本文作為個人的案例研究，記錄了完成特定學位課程所需的時間、努力程度以及學術工作量。"
+    },
+    {
+      "id": "bd5c9adaad6b5b07",
+      "title": "Seeing Red",
+      "url": "https://feed.tedium.co/link/15204/17559294/tedium-red-custom-cms-astro-platform",
+      "source": "Tedium: The Dull Side of the Internet.",
+      "source_url": "https://tedium.co/",
+      "published": "2026-12-06T00:00:00.000Z",
+      "summary_en": "The author details their decision to transition their collection of websites to a custom-built, Astro-based CMS. This shift aims to streamline the management of multiple disparate content sites through a unified, self-developed technical stack.",
+      "summary_zh": "作者詳細說明了將旗下多個網站遷移至自建 Astro 架構內容管理系統 (CMS) 的決定。此舉旨在透過統一且自行開發的技術堆疊，簡化對多個網站內容的管理流程。",
+      "keywords": [
+        "Astro",
+        "CMS",
+        "Web Development",
+        "Tech Stack",
+        "Static Site Generator"
+      ],
+      "pacer": "P",
+      "pacer_reason_en": "The article functions as a project narrative describing the construction and implementation of a custom technical solution.",
+      "pacer_reason_zh": "本文敘述了作者建置與實作自定義技術解決方案的過程，屬於專案開發紀錄。"
+    },
+    {
+      "id": "3c357328cf631185",
+      "title": "Goldilocks and Elliptic Curve Cryptography",
+      "url": "https://www.johndcook.com/blog/2026/12/06/ed448/",
+      "source": "John D. Cook",
+      "source_url": "https://www.johndcook.com/blog",
+      "published": "2026-12-06T13:49:36.000Z",
+      "summary_en": "This article discusses recent developments regarding the security level of elliptic curve cryptography (ECC). It notes a shift in understanding from the conventional n/2 bits of security to a potential n/3 bits, impacting how we assess cryptographic strength.",
+      "summary_zh": "本文探討了橢圓曲線密碼學（ECC）安全強度的最新發展。文中指出，過去普遍認為其安全性為 n/2 位元，但近期有研究表明實際安全性可能僅為 n/3 位元，這影響了我們對加密強度的評估。",
+      "keywords": [
+        "ECC",
+        "Cryptography",
+        "Security",
+        "Encryption",
+        "Mathematics"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article explains the theoretical shift in cryptographic security standards and the underlying concepts of ECC bit security.",
+      "pacer_reason_zh": "本文解釋了密碼學安全標準的理論轉變，以及橢圓曲線密碼學位元安全性的基本概念。"
+    },
+    {
+      "id": "8c643528c73c14d8",
+      "title": "Every Book I Read in the Last Year",
+      "url": "https://shkspr.mobi/blog/2026/12/every-book-i-read-in-the-last-year/",
+      "source": "Terence Eden’s Blog",
+      "source_url": "https://shkspr.mobi/blog",
+      "published": "2026-12-06T12:34:21.000Z",
+      "summary_en": "The author reflects on reading 74 books over the past year, providing a breakdown of their reading habits and preferences. The post includes visual documentation of the book covers and statistical analysis of their reading distribution.",
+      "summary_zh": "作者回顧了過去一年中閱讀的 74 本書，分享了個人閱讀習慣與偏好。文中包含了書籍封面的展示以及閱讀類型的統計數據分析。",
+      "keywords": [
+        "reading",
+        "books",
+        "statistics",
+        "habits",
+        "bookshelf"
+      ],
+      "pacer": "E",
+      "pacer_reason_en": "The post provides statistical data and a summary record of the author's personal reading activities.",
+      "pacer_reason_zh": "該文章提供了關於作者個人閱讀活動的統計數據與紀錄。"
+    },
+    {
+      "id": "3159b97282b2cc36",
+      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-06T21:40:29.000Z",
+      "summary_en": "This post introduces Datasette Apps, a plugin that enables users to create custom HTML and JavaScript applications directly within Datasette. The author demonstrates the functionality by building a custom dashboard for iNaturalist sighting data.",
+      "summary_zh": "這篇文章介紹了 Datasette Apps 外掛程式，讓使用者能夠直接在 Datasette 內建立自訂的 HTML 與 JavaScript 應用程式。作者並透過範例展示了如何為 iNaturalist 的觀察資料建構專屬儀表板。",
+      "keywords": [
+        "Datasette",
+        "HTML",
+        "JavaScript",
+        "data visualization",
+        "plugin"
+      ],
+      "pacer": "P",
+      "pacer_reason_en": "The post functions as a tutorial and demonstration of a specific tool, showing how to build applications using the plugin.",
+      "pacer_reason_zh": "該文章作為特定工具的教學與展示，示範了如何使用該外掛程式來建立應用程式。"
+    },
     {
       "id": "fa94b75058add077",
       "title": "Reading List 12/05/2026",
