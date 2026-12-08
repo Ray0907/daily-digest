@@ -1,6 +1,306 @@
 {
-  "last_updated": "2026-12-07T02:56:02.438Z",
+  "last_updated": "2026-12-08T07:19:54.960Z",
   "articles": [
+    {
+      "id": "e3e8c2d497f6c5fd",
+      "title": "The Tech Stack for My First Book",
+      "url": "https://refactoringenglish.com/blog/tech-stack-first-book/",
+      "source": "Refactoring English",
+      "source_url": "https://refactoringenglish.com/",
+      "published": "2026-12-07T00:00:00.000Z",
+      "summary_en": "The author reflects on their journey of writing a book, initially intending to use simple tools but eventually discovering that standard software was insufficient. This led them to develop a suite of custom technical tools, including a Markdown compiler and specialized build system.",
+      "summary_zh": "作者分享了撰寫第一本書的經歷，原本打算使用簡單的現成工具，卻發現現有軟體難以滿足需求。最終，作者被迫開發了一套包含 Markdown 編譯器和專用構建系統的自訂技術工具鏈。",
+      "keywords": [
+        "book writing",
+        "tech stack",
+        "software development",
+        "markdown",
+        "tooling"
+      ],
+      "pacer": "A",
+      "pacer_reason_en": "The article uses the author's personal project experience as an analogy for the 'over-engineering' phenomenon common among developers.",
+      "pacer_reason_zh": "文章以作者個人的寫作專案作為類比，探討開發者常見的「過度工程化」現象。"
+    },
+    {
+      "id": "422dd61c3e6f2cc4",
+      "title": "Netlitics: Mentions for My Netlify Sites",
+      "url": "https://blog.jim-nielsen.com/2026/netlitics/",
+      "source": "Jim Nielsen’s Blog",
+      "source_url": "https://blog.jim-nielsen.com/",
+      "published": "2026-12-07T19:00:00.000Z",
+      "summary_en": "The author created Netlitics, a web app that provides a 'mentions' style feed for Netlify-hosted sites by leveraging internal analytics APIs. It helps users track traffic spikes and inbound links, offering a simple way to monitor site performance and audience engagement.",
+      "summary_zh": "作者開發了 Netlitics，這是一個能為 Netlify 網站提供「提及」通知的網頁應用程式，透過 Netlify 的分析 API 追蹤流量高峰與連結來源。該工具能幫助使用者更輕鬆地掌握網站動態並觀察讀者互動。",
+      "keywords": [
+        "Netlify",
+        "Analytics",
+        "Web App",
+        "Traffic",
+        "Monitoring"
+      ],
+      "pacer": "P",
+      "pacer_reason_en": "The article describes the author's process of building and deploying a tool, functioning essentially as a case study of a personal utility project.",
+      "pacer_reason_zh": "本文介紹了作者構建與部署個人工具的開發過程，本質上是一個個人專案的實作案例說明。"
+    },
+    {
+      "id": "a463e15af1a75108",
+      "title": "Born Against",
+      "url": "https://borretti.me/article/born-against",
+      "source": "Fernando Borretti",
+      "source_url": "https://borretti.me/",
+      "published": "2026-12-06T13:00:00.000Z",
+      "summary_en": "This essay explores the intersection of fate and human agency, reflecting on our moral obligations to those who came before us. It challenges readers to consider how historical inheritance shapes our current existence and individual choices.",
+      "summary_zh": "這篇文章探討了命運與人類自主權之間的交集，並反思了我們對前人所負有的道德義務。它引導讀者思考歷史傳承如何塑造我們當下的存在與個人選擇。",
+      "keywords": [
+        "fate",
+        "human agency",
+        "philosophy",
+        "legacy",
+        "ethics"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article is a philosophical reflection on abstract concepts like fate and agency rather than a guide or data-driven report.",
+      "pacer_reason_zh": "本文是對命運與自主權等抽象概念的哲學性反思，而非操作指南或數據報告。"
+    },
+    {
+      "id": "9e283df69321e9d3",
+      "title": "In Defence of Lockfiles",
+      "url": "https://nesbitt.io/2026/12/07/in-defence-of-lockfiles.html",
+      "source": "Andrew Nesbitt",
+      "source_url": "https://nesbitt.io/",
+      "published": "2026-12-07T18:00:00.000Z",
+      "summary_en": "The author argues in favor of lockfiles in package management, highlighting their role in ensuring consistent deployments, faster installs, and reliable rollbacks. He addresses concerns about dependency freshness by emphasizing that lockfiles provide critical stability and auditability for modern development workflows.",
+      "summary_zh": "作者力挺套件管理中的鎖定檔（lockfiles），強調其在確保部署一致性、提升安裝速度及可靠回滾方面的關鍵作用。他同時反駁了針對鎖定檔過時的批評，指出鎖定檔為現代開發流程提供了必要的穩定性與稽核能力。",
+      "keywords": [
+        "lockfiles",
+        "package-management",
+        "dependencies",
+        "software-deployment",
+        "devops"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article provides a conceptual argument exploring the value and necessity of lockfiles in software engineering.",
+      "pacer_reason_zh": "本文透過概念性論述，探討軟體工程中鎖定檔的價值與必要性。"
+    },
+    {
+      "id": "a48986ba3598f035",
+      "title": "Goldilocks and Solinas Primes",
+      "url": "https://www.johndcook.com/blog/2026/12/07/goldilocks-solinas/",
+      "source": "John D. Cook",
+      "source_url": "https://www.johndcook.com/blog",
+      "published": "2026-12-07T21:05:48.000Z",
+      "summary_en": "This article discusses the mathematical properties of the 'Goldilocks prime', a specific large prime number used in the Ed448 encryption curve. It explores the connection between the prime's polynomial structure, the golden ratio, and the broader category of Solinas primes used in cryptography.",
+      "summary_zh": "本文探討了「金髮女孩質數」（Goldilocks prime）的數學特性，這是一個應用於 Ed448 加密曲線的特殊大質數。文章分析了該質數的多項式結構、與黃金比例的關聯，以及其在密碼學中作為 Solinas 質數的應用。",
+      "keywords": [
+        "Goldilocks prime",
+        "Ed448",
+        "cryptography",
+        "Solinas primes",
+        "golden ratio"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article explains the mathematical definitions and theoretical underpinnings of specific prime numbers used in cryptography.",
+      "pacer_reason_zh": "文章旨在解釋密碼學中所使用之特定質數的數學定義與理論基礎。"
+    },
+    {
+      "id": "937ba0856f33b86f",
+      "title": "API design note: Avoiding the mutex trap",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20261207-00/?p=112931/",
+      "source": "The Old New Thing",
+      "source_url": "https://devblogs.microsoft.com/oldnewthing/",
+      "published": "2026-12-07T15:00:00.000Z",
+      "summary_en": "This post discusses an API design principle emphasizing that developers should avoid providing critical information to users or systems that cannot act upon it. It serves as a reminder to ensure API outputs are actionable and relevant to the consumer's context.",
+      "summary_zh": "本文探討了一項 API 設計原則，強調開發者應避免將重要資訊提供給無法採取行動的使用者或系統。這提醒開發者確保 API 的輸出內容對使用者而言是可操作且具備相關性的。",
+      "keywords": [
+        "API design",
+        "software architecture",
+        "user experience",
+        "API development",
+        "best practices"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article explains a high-level conceptual principle for effective API interface design.",
+      "pacer_reason_zh": "本文解釋了關於有效 API 介面設計的核心概念原則。"
+    },
+    {
+      "id": "f388b5da9e500541",
+      "title": "Gadget Review: Smart Clock Pro Ultra - Mini WiFi Display ★★★★⯪",
+      "url": "https://shkspr.mobi/blog/2026/12/gadget-review-smart-clock-pro-ultra-mini-wifi-display/",
+      "source": "Terence Eden’s Blog",
+      "source_url": "https://shkspr.mobi/blog",
+      "published": "2026-12-07T12:34:11.000Z",
+      "summary_en": "This review covers an affordable, hackable WiFi-enabled smart clock display purchased from AliExpress for under five pounds. The author explores its hardware features, including USB-C power compatibility, and assesses its potential for customization.",
+      "summary_zh": "這篇評測介紹了一款從 AliExpress 購入、價格低廉且具備 WiFi 連線功能的 USB-C 智慧時鐘顯示器。作者探討了該硬體的規格，並分析其作為低成本電子專案的可玩性與開發潛力。",
+      "keywords": [
+        "smart clock",
+        "gadget review",
+        "wifi display",
+        "hardware hacking",
+        "aliexpress"
+      ],
+      "pacer": "E",
+      "pacer_reason_en": "The article functions as a hands-on review and real-world evaluation of a specific piece of hardware.",
+      "pacer_reason_zh": "本文屬於針對特定硬體的開箱實測與經驗分享，符合實證類別。"
+    },
+    {
+      "id": "e704fac7043402f7",
+      "title": "Pluralistic: Ben Hatke's \"Home/World\" (07 Dec 2026)",
+      "url": "https://pluralistic.net/2026/12/07/phineas-fogged/",
+      "source": "Pluralistic: Daily links from Cory Doctorow",
+      "source_url": "https://pluralistic.net/",
+      "published": "2026-12-07T10:01:18.000Z",
+      "summary_en": "This post highlights Ben Hatke’s new graphic memoir, 'Home/World,' which chronicles his journey circumnavigating the globe by foot, boat, and train. Cory Doctorow praises Hatke's previous work in children's literature, such as the 'Zita the Spacegirl' series, while introducing this transition into adult nonfiction.",
+      "summary_zh": "本篇文章介紹了知名創作者 Ben Hatke 的新作圖像回憶錄《Home/World》，記錄了他徒步、乘船及搭火車環遊世界的旅程。作者 Cory Doctorow 除了推薦這本成人紀實作品，也回顧了 Hatke 在兒童圖像小說領域的經典代表作，如《Zita the Spacegirl》系列。",
+      "keywords": [
+        "Ben Hatke",
+        "Graphic Memoir",
+        "Home/World",
+        "Cory Doctorow",
+        "Literature"
+      ],
+      "pacer": "R",
+      "pacer_reason_en": "The article functions as a curated list of links and recommendations, serving as a reference point for current news and media.",
+      "pacer_reason_zh": "本文彙整了相關連結與推薦資訊，作為提供讀者獲取新知與媒體資源的參考指南。"
+    },
+    {
+      "id": "08a14fab374b4663",
+      "title": "We Are Still Trying to Hire Software Engineers ",
+      "url": "https://idiallo.com/blog/we-are-still-hiring-software-engineers",
+      "source": "Software and Tech stories from an Insider - iDiallo.com",
+      "source_url": "https://idiallo.com/",
+      "published": "2026-12-07T09:00:00.000Z",
+      "summary_en": "The author argues that AI cannot replace the essential human role of software engineers who take responsibility and manage technical risks. Over-reliance on AI by management leads to inefficiency and exhaustion for remaining developers who must compensate for the lack of human talent.",
+      "summary_zh": "作者認為 AI 無法取代軟體工程師的核心價值，因為工程師需要承擔責任並管理技術風險。管理層過度依賴 AI 導致開發團隊效率低落且疲憊不堪，因為現有員工必須填補人力缺口並處理 AI 生成的額外負擔。",
+      "keywords": [
+        "Software Engineering",
+        "AI",
+        "Hiring",
+        "Productivity",
+        "Management"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article presents a conceptual argument about the role of human software engineers versus AI tools in a professional environment.",
+      "pacer_reason_zh": "本文提出了一個關於在專業環境中軟體工程師角色與 AI 工具對比的概念性論點。"
+    },
+    {
+      "id": "3c8e42a7c31f40c7",
+      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "url": "https://simonwillison.net/2026/Dec/7/llm/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-07T23:57:32.000Z",
+      "summary_en": "This post introduces new features in the LLM CLI tool, specifically reasoning token support and the ability to interact with any OpenAI-compatible API endpoint. It also highlights a new interface for managing models within the Datasette ecosystem.",
+      "summary_zh": "本文介紹了 LLM CLI 工具的最新功能，包括對推理標記（reasoning tokens）的支援，以及與任何相容 OpenAI API 的端點進行互動的能力。同時也展示了 Datasette 生態系統中用於管理模型的新介面。",
+      "keywords": [
+        "LLM",
+        "CLI",
+        "Datasette",
+        "OpenAI",
+        "Reasoning"
+      ],
+      "pacer": "P",
+      "pacer_reason_en": "The article demonstrates how to use specific CLI commands and features to interact with AI models and APIs.",
+      "pacer_reason_zh": "文章展示了如何使用特定的 CLI 指令與功能來與 AI 模型及 API 進行互動。"
+    },
+    {
+      "id": "8968235e411dff2d",
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-07T21:46:56.000Z",
+      "summary_en": "Simon Willison shares a new web app he developed using AI assistance to run Cohere's recently released Transcribe 2 speech-to-text models locally. The project, available on GitHub, allows users to perform live audio transcription via microphone or file upload using the full or nano versions of the models.",
+      "summary_zh": "Simon Willison 分享了他利用 AI 輔助開發的網頁應用程式，用於在本機執行 Cohere 新發布的 Transcribe 2 語音轉文字模型。該專案已開源至 GitHub，使用者可透過麥克風錄音或上傳檔案，並選擇使用完整版或輕量版模型進行即時語音轉錄。",
+      "keywords": [
+        "Cohere",
+        "Transcribe 2",
+        "Speech-to-text",
+        "AI",
+        "Web Application"
+      ],
+      "pacer": "P",
+      "pacer_reason_en": "The article primarily documents the creation of a functional web application and provides a GitHub repository for users to deploy the transcription tool themselves.",
+      "pacer_reason_zh": "本文主要記錄了一個功能性網頁應用程式的開發過程，並提供 GitHub 連結供使用者自行部署該轉錄工具。"
+    },
+    {
+      "id": "c1172191f043c57f",
+      "title": "datasette-llm 0.3a0",
+      "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-07T07:03:41.000Z",
+      "summary_en": "Datasette-llm version 0.3a0 introduces new administrative controls for managing LLM model permissions and configurations. Users can now restrict available models, set defaults for specific purposes, and track configuration changes directly within the Datasette interface.",
+      "summary_zh": "Datasette-llm 0.3a0 版本引入了新的管理控制功能，用於控管大型語言模型（LLM）的權限與設定。使用者現在可以直接在 Datasette 介面中限制可用模型、設定特定用途的預設模型，並追蹤配置變更記錄。",
+      "keywords": [
+        "datasette",
+        "llm",
+        "software-release",
+        "data-management",
+        "ai-infrastructure"
+      ],
+      "pacer": "R",
+      "pacer_reason_en": "This is a software release announcement documenting new features, configuration options, and system specifications for the datasette-llm plugin.",
+      "pacer_reason_zh": "這是軟體發布公告，記錄了 datasette-llm 外掛程式的新功能、設定選項以及系統規格。"
+    },
+    {
+      "id": "9c2a900d50a2f11e",
+      "title": "LLM UI Smells & How to Avoid Them",
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-07T05:33:18.000Z",
+      "summary_en": "This post explores common 'UI smells' or repetitive design patterns frequently generated by LLMs like Claude in web applications. It highlights a community-curated list of these patterns and suggests using an automated audit pass to identify and refine AI-generated user interfaces.",
+      "summary_zh": "這篇文章探討了大型語言模型（如 Claude）在網頁應用程式設計中常見的「UI 異味」或重複的設計模式。文中介紹了一份由社群彙整的清單，並建議透過自動化稽核方式來識別並優化由 AI 生成的介面設計。",
+      "keywords": [
+        "LLM",
+        "UI Design",
+        "Generative AI",
+        "Claude",
+        "Web Development"
+      ],
+      "pacer": "P",
+      "pacer_reason_en": "The article provides a specific resource (a Gist) and a methodology for auditing and improving LLM-generated UI design patterns.",
+      "pacer_reason_zh": "文章提供了一個具體的資源（Gist）以及用於審核和改進大型語言模型所生成 UI 設計模式的方法。"
+    },
+    {
+      "id": "3dc505646f402718",
+      "title": "The Raspberry Pi 5 can FINALLY go to sleep",
+      "url": "https://www.jeffgeerling.com/blog/2026/pi-5-suspend-to-ram/",
+      "source": "Jeff Geerling",
+      "source_url": "https://www.jeffgeerling.com/",
+      "published": "2026-12-07T20:50:00.000Z",
+      "summary_en": "The Raspberry Pi 5 has introduced a beta feature for 'Suspend to RAM,' enabling power-saving sleep modes for devices running the BCM2712 chip. This long-awaited update follows years of firmware and kernel development to make low-power states a reality.",
+      "summary_zh": "Raspberry Pi 5 推出了「暫停至記憶體 (Suspend to RAM)」的 Beta 功能，讓搭載 BCM2712 晶片的裝置終於能進入省電睡眠模式。這項備受期待的更新經過多年的韌體與核心開發，現已正式實作。",
+      "keywords": [
+        "Raspberry Pi 5",
+        "Suspend to RAM",
+        "BCM2712",
+        "Firmware",
+        "Power Management"
+      ],
+      "pacer": "E",
+      "pacer_reason_en": "The post provides a hands-on test and report on a specific hardware capability update and its current status.",
+      "pacer_reason_zh": "本文針對特定的硬體功能更新進行實測與報導，並說明其當前狀態。"
+    },
+    {
+      "id": "dd4dfbdb6f6ce859",
+      "title": "Relentless positivity in big tech companies",
+      "url": "https://seangoedecke.com/relentless-positivity-in-big-tech-companies/",
+      "source": "seangoedecke.com RSS feed",
+      "source_url": "https://seangoedecke.com",
+      "published": "2026-12-07T00:00:00.000Z",
+      "summary_en": "This article examines the culture of relentless positivity within big tech organizations. It explores the psychological impact and potential downsides of mandatory optimism in professional settings.",
+      "summary_zh": "本文探討了大型科技公司中「無情正面」的企業文化。文章分析了在職業環境中強制保持樂觀對員工心理造成的影響及其潛在弊端。",
+      "keywords": [
+        "tech culture",
+        "corporate psychology",
+        "positivity",
+        "workplace environment",
+        "big tech"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article conceptually analyzes the cultural phenomenon and philosophical implications of positivity in corporate environments.",
+      "pacer_reason_zh": "本文從概念層面分析了企業環境中「正面文化」的現象及其背後的意涵。"
+    },
     {
       "id": "05040a9d793238a4",
       "title": "If Europe does not support the ICC, then what good is Europe?",

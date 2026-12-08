@@ -1,6 +1,230 @@
 {
   "nodes": [
     {
+      "id": "3c8e42a7c31f40c7",
+      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "url": "https://simonwillison.net/2026/Dec/7/llm/",
+      "pacer": "P",
+      "keywords": [
+        "LLM",
+        "CLI",
+        "Datasette",
+        "OpenAI",
+        "Reasoning"
+      ],
+      "published": "2026-12-07T23:57:32.000Z"
+    },
+    {
+      "id": "8968235e411dff2d",
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "pacer": "P",
+      "keywords": [
+        "Cohere",
+        "Transcribe 2",
+        "Speech-to-text",
+        "AI",
+        "Web Application"
+      ],
+      "published": "2026-12-07T21:46:56.000Z"
+    },
+    {
+      "id": "a48986ba3598f035",
+      "title": "Goldilocks and Solinas Primes",
+      "source": "John D. Cook",
+      "source_url": "https://www.johndcook.com/blog",
+      "url": "https://www.johndcook.com/blog/2026/12/07/goldilocks-solinas/",
+      "pacer": "C",
+      "keywords": [
+        "Goldilocks prime",
+        "Ed448",
+        "cryptography",
+        "Solinas primes",
+        "golden ratio"
+      ],
+      "published": "2026-12-07T21:05:48.000Z"
+    },
+    {
+      "id": "3dc505646f402718",
+      "title": "The Raspberry Pi 5 can FINALLY go to sleep",
+      "source": "Jeff Geerling",
+      "source_url": "https://www.jeffgeerling.com/",
+      "url": "https://www.jeffgeerling.com/blog/2026/pi-5-suspend-to-ram/",
+      "pacer": "E",
+      "keywords": [
+        "Raspberry Pi 5",
+        "Suspend to RAM",
+        "BCM2712",
+        "Firmware",
+        "Power Management"
+      ],
+      "published": "2026-12-07T20:50:00.000Z"
+    },
+    {
+      "id": "422dd61c3e6f2cc4",
+      "title": "Netlitics: Mentions for My Netlify Sites",
+      "source": "Jim Nielsen’s Blog",
+      "source_url": "https://blog.jim-nielsen.com/",
+      "url": "https://blog.jim-nielsen.com/2026/netlitics/",
+      "pacer": "P",
+      "keywords": [
+        "Netlify",
+        "Analytics",
+        "Web App",
+        "Traffic",
+        "Monitoring"
+      ],
+      "published": "2026-12-07T19:00:00.000Z"
+    },
+    {
+      "id": "9e283df69321e9d3",
+      "title": "In Defence of Lockfiles",
+      "source": "Andrew Nesbitt",
+      "source_url": "https://nesbitt.io/",
+      "url": "https://nesbitt.io/2026/12/07/in-defence-of-lockfiles.html",
+      "pacer": "C",
+      "keywords": [
+        "lockfiles",
+        "package-management",
+        "dependencies",
+        "software-deployment",
+        "devops"
+      ],
+      "published": "2026-12-07T18:00:00.000Z"
+    },
+    {
+      "id": "937ba0856f33b86f",
+      "title": "API design note: Avoiding the mutex trap",
+      "source": "The Old New Thing",
+      "source_url": "https://devblogs.microsoft.com/oldnewthing/",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20261207-00/?p=112931/",
+      "pacer": "C",
+      "keywords": [
+        "API design",
+        "software architecture",
+        "user experience",
+        "API development",
+        "best practices"
+      ],
+      "published": "2026-12-07T15:00:00.000Z"
+    },
+    {
+      "id": "f388b5da9e500541",
+      "title": "Gadget Review: Smart Clock Pro Ultra - Mini WiFi Display ★★★★⯪",
+      "source": "Terence Eden’s Blog",
+      "source_url": "https://shkspr.mobi/blog",
+      "url": "https://shkspr.mobi/blog/2026/12/gadget-review-smart-clock-pro-ultra-mini-wifi-display/",
+      "pacer": "E",
+      "keywords": [
+        "smart clock",
+        "gadget review",
+        "wifi display",
+        "hardware hacking",
+        "aliexpress"
+      ],
+      "published": "2026-12-07T12:34:11.000Z"
+    },
+    {
+      "id": "e704fac7043402f7",
+      "title": "Pluralistic: Ben Hatke's \"Home/World\" (07 Dec 2026)",
+      "source": "Pluralistic: Daily links from Cory Doctorow",
+      "source_url": "https://pluralistic.net/",
+      "url": "https://pluralistic.net/2026/12/07/phineas-fogged/",
+      "pacer": "R",
+      "keywords": [
+        "Ben Hatke",
+        "Graphic Memoir",
+        "Home/World",
+        "Cory Doctorow",
+        "Literature"
+      ],
+      "published": "2026-12-07T10:01:18.000Z"
+    },
+    {
+      "id": "08a14fab374b4663",
+      "title": "We Are Still Trying to Hire Software Engineers ",
+      "source": "Software and Tech stories from an Insider - iDiallo.com",
+      "source_url": "https://idiallo.com/",
+      "url": "https://idiallo.com/blog/we-are-still-hiring-software-engineers",
+      "pacer": "C",
+      "keywords": [
+        "Software Engineering",
+        "AI",
+        "Hiring",
+        "Productivity",
+        "Management"
+      ],
+      "published": "2026-12-07T09:00:00.000Z"
+    },
+    {
+      "id": "c1172191f043c57f",
+      "title": "datasette-llm 0.3a0",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+      "pacer": "R",
+      "keywords": [
+        "datasette",
+        "llm",
+        "software-release",
+        "data-management",
+        "ai-infrastructure"
+      ],
+      "published": "2026-12-07T07:03:41.000Z"
+    },
+    {
+      "id": "9c2a900d50a2f11e",
+      "title": "LLM UI Smells & How to Avoid Them",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "pacer": "P",
+      "keywords": [
+        "LLM",
+        "UI Design",
+        "Generative AI",
+        "Claude",
+        "Web Development"
+      ],
+      "published": "2026-12-07T05:33:18.000Z"
+    },
+    {
+      "id": "e3e8c2d497f6c5fd",
+      "title": "The Tech Stack for My First Book",
+      "source": "Refactoring English",
+      "source_url": "https://refactoringenglish.com/",
+      "url": "https://refactoringenglish.com/blog/tech-stack-first-book/",
+      "pacer": "A",
+      "keywords": [
+        "book writing",
+        "tech stack",
+        "software development",
+        "markdown",
+        "tooling"
+      ],
+      "published": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "id": "dd4dfbdb6f6ce859",
+      "title": "Relentless positivity in big tech companies",
+      "source": "seangoedecke.com RSS feed",
+      "source_url": "https://seangoedecke.com",
+      "url": "https://seangoedecke.com/relentless-positivity-in-big-tech-companies/",
+      "pacer": "C",
+      "keywords": [
+        "tech culture",
+        "corporate psychology",
+        "positivity",
+        "workplace environment",
+        "big tech"
+      ],
+      "published": "2026-12-07T00:00:00.000Z"
+    },
+    {
       "id": "2aafaa4e2e1cf363",
       "title": "Final cheap Altera USB Blaster clones follow-up: where did their CPLD bitstream come from?",
       "source": "Downtown Doug Brown",
@@ -47,6 +271,22 @@
         "Mathematics"
       ],
       "published": "2026-12-06T13:49:36.000Z"
+    },
+    {
+      "id": "a463e15af1a75108",
+      "title": "Born Against",
+      "source": "Fernando Borretti",
+      "source_url": "https://borretti.me/",
+      "url": "https://borretti.me/article/born-against",
+      "pacer": "C",
+      "keywords": [
+        "fate",
+        "human agency",
+        "philosophy",
+        "legacy",
+        "ethics"
+      ],
+      "published": "2026-12-06T13:00:00.000Z"
     },
     {
       "id": "8c643528c73c14d8",
@@ -111,54 +351,6 @@
         "Static Site Generator"
       ],
       "published": "2026-12-06T00:00:00.000Z"
-    },
-    {
-      "id": "457c231f24523e06",
-      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
-      "source": "Simon Willison's Weblog",
-      "source_url": "http://simonwillison.net/",
-      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
-      "pacer": "P",
-      "keywords": [
-        "Datasette",
-        "SQLite",
-        "AI",
-        "Data Analysis",
-        "Generative AI"
-      ],
-      "published": "2026-12-05T23:57:34.000Z"
-    },
-    {
-      "id": "28dabc43588392fb",
-      "title": "datasette-llm 0.2a0",
-      "source": "Simon Willison's Weblog",
-      "source_url": "http://simonwillison.net/",
-      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
-      "pacer": "P",
-      "keywords": [
-        "datasette-llm",
-        "datasette",
-        "llm",
-        "generative-ai",
-        "cli"
-      ],
-      "published": "2026-12-05T23:12:52.000Z"
-    },
-    {
-      "id": "eabf53011189aa8c",
-      "title": "Quoting Joint statement from OpenAI and Anthropic",
-      "source": "Simon Willison's Weblog",
-      "source_url": "http://simonwillison.net/",
-      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
-      "pacer": "C",
-      "keywords": [
-        "OpenAI",
-        "Anthropic",
-        "cryptography",
-        "AI security",
-        "post-quantum"
-      ],
-      "published": "2026-12-05T18:13:53.000Z"
     },
     {
       "id": "0e8fe9a08591713c",
@@ -239,22 +431,6 @@
         "software updates"
       ],
       "published": "2026-12-05T10:00:00.000Z"
-    },
-    {
-      "id": "a3f9a00ccdccfb7d",
-      "title": "Quoting Lawrence Lessig",
-      "source": "Simon Willison's Weblog",
-      "source_url": "http://simonwillison.net/",
-      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
-      "pacer": "C",
-      "keywords": [
-        "AI",
-        "AI-ethics",
-        "Lawrence-Lessig",
-        "double-standards",
-        "authorship"
-      ],
-      "published": "2026-12-05T06:14:18.000Z"
     },
     {
       "id": "c9df8b9552bf0f63",
@@ -433,22 +609,6 @@
       "published": "2026-12-03T15:00:00.000Z"
     },
     {
-      "id": "65c25b8327148ee1",
-      "title": "The rehabilitation of a curve",
-      "source": "John D. Cook",
-      "source_url": "https://www.johndcook.com/blog",
-      "url": "https://www.johndcook.com/blog/2026/12/03/the-rehabilitation-of-a-curve/",
-      "pacer": "C",
-      "keywords": [
-        "Cryptography",
-        "Curve P-384",
-        "NSA",
-        "Encryption",
-        "Post-quantum"
-      ],
-      "published": "2026-12-03T13:01:50.000Z"
-    },
-    {
       "id": "f63ed96a5c6b9c61",
       "title": "The LessWrong House Style",
       "source": "Fernando Borretti",
@@ -607,22 +767,6 @@
         "Development"
       ],
       "published": "2026-12-02T15:00:00.000Z"
-    },
-    {
-      "id": "3c9e3430193a03df",
-      "title": "",
-      "source": "Terence Eden’s Blog",
-      "source_url": "https://shkspr.mobi/blog",
-      "url": "https://shkspr.mobi/blog/2026/12/invisible-blog-posts/",
-      "pacer": "C",
-      "keywords": [
-        "Open Standards",
-        "Web Development",
-        "Interoperability",
-        "Privacy",
-        "Tech Policy"
-      ],
-      "published": "2026-12-02T12:34:40.000Z"
     },
     {
       "id": "63119ab958d23e29",
@@ -817,22 +961,6 @@
       "published": "2026-11-30T19:00:00.000Z"
     },
     {
-      "id": "44ee36d3aab6f3bb",
-      "title": "Version control is not the same as version numbers",
-      "source": "The Old New Thing",
-      "source_url": "https://devblogs.microsoft.com/oldnewthing/",
-      "url": "https://devblogs.microsoft.com/oldnewthing/20261130-05/?p=112904/",
-      "pacer": "C",
-      "keywords": [
-        "version control",
-        "version numbers",
-        "software engineering",
-        "release management",
-        "development"
-      ],
-      "published": "2026-11-30T15:00:05.000Z"
-    },
-    {
       "id": "5f2abccbb8a5649c",
       "title": "Notes on Alignment",
       "source": "Fernando Borretti",
@@ -863,22 +991,6 @@
         "Y-chromosoom"
       ],
       "published": "2026-11-30T12:35:00.000Z"
-    },
-    {
-      "id": "9f8702f0efd4163b",
-      "title": "Pluralistic: Personal computing (30 Nov 2026)",
-      "source": "Pluralistic: Daily links from Cory Doctorow",
-      "source_url": "https://pluralistic.net/",
-      "url": "https://pluralistic.net/2026/11/30/rainbows-end/",
-      "pacer": "R",
-      "keywords": [
-        "Cory Doctorow",
-        "Vernor Vinge",
-        "Rainbows End",
-        "Personal computing",
-        "Science fiction"
-      ],
-      "published": "2026-11-30T12:19:31.000Z"
     },
     {
       "id": "b0fec2c6f14a6860",
@@ -1055,22 +1167,6 @@
         "no-solder"
       ],
       "published": "2026-11-28T12:50:00.000Z"
-    },
-    {
-      "id": "f83da7c4622ea279",
-      "title": "This Week in Package Management: 28 November 2026",
-      "source": "Andrew Nesbitt",
-      "source_url": "https://nesbitt.io/",
-      "url": "https://nesbitt.io/2026/11/28/this-week-in-package-management.html",
-      "pacer": "R",
-      "keywords": [
-        "package management",
-        "cybersecurity",
-        "Hex.pm",
-        "Composer",
-        "vulnerabilities"
-      ],
-      "published": "2026-11-28T10:00:00.000Z"
     },
     {
       "id": "669e1fd1f1e48ab6",
@@ -1489,22 +1585,6 @@
       "published": "2026-11-23T00:00:00.000Z"
     },
     {
-      "id": "0f127b0cd48e22cc",
-      "title": "Notes on OpenAI's perplexity reveal",
-      "source": "seangoedecke.com RSS feed",
-      "source_url": "https://seangoedecke.com",
-      "url": "https://seangoedecke.com/notes-on-openais-perplexity-reveal/",
-      "pacer": "C",
-      "keywords": [
-        "OpenAI",
-        "perplexity",
-        "language models",
-        "AI metrics",
-        "LLM"
-      ],
-      "published": "2026-11-23T00:00:00.000Z"
-    },
-    {
       "id": "37c418a013e851b7",
       "title": "slopcore",
       "source": "the singularity is nearer",
@@ -1777,22 +1857,6 @@
       "published": "2026-11-18T23:00:00.000Z"
     },
     {
-      "id": "bef7de4e40c7c443",
-      "title": "Email Dumpster Diving",
-      "source": "Jim Nielsen’s Blog",
-      "source_url": "https://blog.jim-nielsen.com/",
-      "url": "https://blog.jim-nielsen.com/2026/email-dumpster-diving/",
-      "pacer": "E",
-      "keywords": [
-        "phishing",
-        "spam",
-        "SaaS",
-        "cybersecurity",
-        "scam"
-      ],
-      "published": "2026-11-18T19:00:00.000Z"
-    },
-    {
       "id": "e010dc913600f8d7",
       "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
       "source": "Krebs on Security",
@@ -2015,22 +2079,6 @@
         "Mindset"
       ],
       "published": "2026-11-14T16:30:00.000Z"
-    },
-    {
-      "id": "a462453a14a45aa4",
-      "title": "Taking AI Seriously",
-      "source": "Fernando Borretti",
-      "source_url": "https://borretti.me/",
-      "url": "https://borretti.me/article/taking-ai-seriously",
-      "pacer": "C",
-      "keywords": [
-        "AI",
-        "Artificial Intelligence",
-        "Philosophy",
-        "Technology Policy",
-        "Strategy"
-      ],
-      "published": "2026-11-14T13:00:00.000Z"
     },
     {
       "id": "871dcd62b26f214c",
@@ -2417,22 +2465,6 @@
       "published": "2026-11-06T15:34:48.000Z"
     },
     {
-      "id": "c3251d44f9581800",
-      "title": "Writing English is Solved ",
-      "source": "Software and Tech stories from an Insider - iDiallo.com",
-      "source_url": "https://idiallo.com/",
-      "url": "https://idiallo.com/byte-size/english-is-solved",
-      "pacer": "C",
-      "keywords": [
-        "AI",
-        "Generative AI",
-        "Coding",
-        "Software Engineering",
-        "Authenticity"
-      ],
-      "published": "2026-11-06T08:00:00.000Z"
-    },
-    {
       "id": "bd09dc2284c2f99c",
       "title": "A bit about email",
       "source": "Maurycy's Blog",
@@ -2543,22 +2575,6 @@
         "programming"
       ],
       "published": "2026-10-31T06:00:00.000Z"
-    },
-    {
-      "id": "4feb20d2844d9336",
-      "title": "Rejoice, leap seconds are dead!",
-      "source": "Jeff Geerling",
-      "source_url": "https://www.jeffgeerling.com/",
-      "url": "https://www.jeffgeerling.com/blog/2026/rejoice-the-utc-leap-second-is-dead/",
-      "pacer": "C",
-      "keywords": [
-        "leap second",
-        "UTC",
-        "CGPM",
-        "timekeeping",
-        "technology"
-      ],
-      "published": "2026-10-30T14:00:00.000Z"
     },
     {
       "id": "5e396018eb1a2135",
@@ -5221,16 +5237,6 @@
     }
   ],
   "links": [
-    {
-      "source": "eabf53011189aa8c",
-      "target": "393403310630ee22",
-      "shared_keywords": [
-        "cryptography",
-        "Anthropic",
-        "post-quantum"
-      ],
-      "strength": 0.6
-    },
     {
       "source": "65aee7c4908b5c1c",
       "target": "9f3c74759ee33f7c",

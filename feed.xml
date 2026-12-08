@@ -4,8 +4,143 @@
     <title>Daily Digest</title>
     <link>https://YOUR_USERNAME.github.io/daily-digest</link>
     <description>Curated tech blog summaries, inspired by Andrej Karpathy's reading list</description>
-    <lastBuildDate>Mon, 07 Dec 2026 02:56:02 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 07:19:55 GMT</lastBuildDate>
     
+    <item>
+      <title>The Tech Stack for My First Book</title>
+      <link>https://refactoringenglish.com/blog/tech-stack-first-book/</link>
+      <guid>https://refactoringenglish.com/blog/tech-stack-first-book/</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://refactoringenglish.com/">Refactoring English</source>
+      <description>The author reflects on their journey of writing a book, initially intending to use simple tools but eventually discovering that standard software was insufficient. This led them to develop a suite of custom technical tools, including a Markdown compiler and specialized build system.</description>
+    </item>
+
+    <item>
+      <title>Netlitics: Mentions for My Netlify Sites</title>
+      <link>https://blog.jim-nielsen.com/2026/netlitics/</link>
+      <guid>https://blog.jim-nielsen.com/2026/netlitics/</guid>
+      <pubDate>Mon, 07 Dec 2026 19:00:00 GMT</pubDate>
+      <source url="https://blog.jim-nielsen.com/">Jim Nielsen’s Blog</source>
+      <description>The author created Netlitics, a web app that provides a 'mentions' style feed for Netlify-hosted sites by leveraging internal analytics APIs. It helps users track traffic spikes and inbound links, offering a simple way to monitor site performance and audience engagement.</description>
+    </item>
+
+    <item>
+      <title>Born Against</title>
+      <link>https://borretti.me/article/born-against</link>
+      <guid>https://borretti.me/article/born-against</guid>
+      <pubDate>Sun, 06 Dec 2026 13:00:00 GMT</pubDate>
+      <source url="https://borretti.me/">Fernando Borretti</source>
+      <description>This essay explores the intersection of fate and human agency, reflecting on our moral obligations to those who came before us. It challenges readers to consider how historical inheritance shapes our current existence and individual choices.</description>
+    </item>
+
+    <item>
+      <title>In Defence of Lockfiles</title>
+      <link>https://nesbitt.io/2026/12/07/in-defence-of-lockfiles.html</link>
+      <guid>https://nesbitt.io/2026/12/07/in-defence-of-lockfiles.html</guid>
+      <pubDate>Mon, 07 Dec 2026 18:00:00 GMT</pubDate>
+      <source url="https://nesbitt.io/">Andrew Nesbitt</source>
+      <description>The author argues in favor of lockfiles in package management, highlighting their role in ensuring consistent deployments, faster installs, and reliable rollbacks. He addresses concerns about dependency freshness by emphasizing that lockfiles provide critical stability and auditability for modern development workflows.</description>
+    </item>
+
+    <item>
+      <title>Goldilocks and Solinas Primes</title>
+      <link>https://www.johndcook.com/blog/2026/12/07/goldilocks-solinas/</link>
+      <guid>https://www.johndcook.com/blog/2026/12/07/goldilocks-solinas/</guid>
+      <pubDate>Mon, 07 Dec 2026 21:05:48 GMT</pubDate>
+      <source url="https://www.johndcook.com/blog">John D. Cook</source>
+      <description>This article discusses the mathematical properties of the 'Goldilocks prime', a specific large prime number used in the Ed448 encryption curve. It explores the connection between the prime's polynomial structure, the golden ratio, and the broader category of Solinas primes used in cryptography.</description>
+    </item>
+
+    <item>
+      <title>API design note: Avoiding the mutex trap</title>
+      <link>https://devblogs.microsoft.com/oldnewthing/20261207-00/?p=112931/</link>
+      <guid>https://devblogs.microsoft.com/oldnewthing/20261207-00/?p=112931/</guid>
+      <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
+      <source url="https://devblogs.microsoft.com/oldnewthing/">The Old New Thing</source>
+      <description>This post discusses an API design principle emphasizing that developers should avoid providing critical information to users or systems that cannot act upon it. It serves as a reminder to ensure API outputs are actionable and relevant to the consumer's context.</description>
+    </item>
+
+    <item>
+      <title>Gadget Review: Smart Clock Pro Ultra - Mini WiFi Display ★★★★⯪</title>
+      <link>https://shkspr.mobi/blog/2026/12/gadget-review-smart-clock-pro-ultra-mini-wifi-display/</link>
+      <guid>https://shkspr.mobi/blog/2026/12/gadget-review-smart-clock-pro-ultra-mini-wifi-display/</guid>
+      <pubDate>Mon, 07 Dec 2026 12:34:11 GMT</pubDate>
+      <source url="https://shkspr.mobi/blog">Terence Eden’s Blog</source>
+      <description>This review covers an affordable, hackable WiFi-enabled smart clock display purchased from AliExpress for under five pounds. The author explores its hardware features, including USB-C power compatibility, and assesses its potential for customization.</description>
+    </item>
+
+    <item>
+      <title>Pluralistic: Ben Hatke's &quot;Home/World&quot; (07 Dec 2026)</title>
+      <link>https://pluralistic.net/2026/12/07/phineas-fogged/</link>
+      <guid>https://pluralistic.net/2026/12/07/phineas-fogged/</guid>
+      <pubDate>Mon, 07 Dec 2026 10:01:18 GMT</pubDate>
+      <source url="https://pluralistic.net/">Pluralistic: Daily links from Cory Doctorow</source>
+      <description>This post highlights Ben Hatke’s new graphic memoir, 'Home/World,' which chronicles his journey circumnavigating the globe by foot, boat, and train. Cory Doctorow praises Hatke's previous work in children's literature, such as the 'Zita the Spacegirl' series, while introducing this transition into adult nonfiction.</description>
+    </item>
+
+    <item>
+      <title>We Are Still Trying to Hire Software Engineers </title>
+      <link>https://idiallo.com/blog/we-are-still-hiring-software-engineers</link>
+      <guid>https://idiallo.com/blog/we-are-still-hiring-software-engineers</guid>
+      <pubDate>Mon, 07 Dec 2026 09:00:00 GMT</pubDate>
+      <source url="https://idiallo.com/">Software and Tech stories from an Insider - iDiallo.com</source>
+      <description>The author argues that AI cannot replace the essential human role of software engineers who take responsibility and manage technical risks. Over-reliance on AI by management leads to inefficiency and exhaustion for remaining developers who must compensate for the lack of human talent.</description>
+    </item>
+
+    <item>
+      <title>The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)</title>
+      <link>https://simonwillison.net/2026/Dec/7/llm/</link>
+      <guid>https://simonwillison.net/2026/Dec/7/llm/</guid>
+      <pubDate>Mon, 07 Dec 2026 23:57:32 GMT</pubDate>
+      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
+      <description>This post introduces new features in the LLM CLI tool, specifically reasoning token support and the ability to interact with any OpenAI-compatible API endpoint. It also highlights a new interface for managing models within the Datasette ecosystem.</description>
+    </item>
+
+    <item>
+      <title>A web app for running live transcription through Cohere Transcribe 2</title>
+      <link>https://simonwillison.net/2026/Dec/7/transcribe-2/</link>
+      <guid>https://simonwillison.net/2026/Dec/7/transcribe-2/</guid>
+      <pubDate>Mon, 07 Dec 2026 21:46:56 GMT</pubDate>
+      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
+      <description>Simon Willison shares a new web app he developed using AI assistance to run Cohere's recently released Transcribe 2 speech-to-text models locally. The project, available on GitHub, allows users to perform live audio transcription via microphone or file upload using the full or nano versions of the models.</description>
+    </item>
+
+    <item>
+      <title>datasette-llm 0.3a0</title>
+      <link>https://simonwillison.net/2026/Dec/7/datasette-llm-2/</link>
+      <guid>https://simonwillison.net/2026/Dec/7/datasette-llm-2/</guid>
+      <pubDate>Mon, 07 Dec 2026 07:03:41 GMT</pubDate>
+      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
+      <description>Datasette-llm version 0.3a0 introduces new administrative controls for managing LLM model permissions and configurations. Users can now restrict available models, set defaults for specific purposes, and track configuration changes directly within the Datasette interface.</description>
+    </item>
+
+    <item>
+      <title>LLM UI Smells &amp; How to Avoid Them</title>
+      <link>https://simonwillison.net/2026/Dec/7/llm-ui-smells/</link>
+      <guid>https://simonwillison.net/2026/Dec/7/llm-ui-smells/</guid>
+      <pubDate>Mon, 07 Dec 2026 05:33:18 GMT</pubDate>
+      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
+      <description>This post explores common 'UI smells' or repetitive design patterns frequently generated by LLMs like Claude in web applications. It highlights a community-curated list of these patterns and suggests using an automated audit pass to identify and refine AI-generated user interfaces.</description>
+    </item>
+
+    <item>
+      <title>The Raspberry Pi 5 can FINALLY go to sleep</title>
+      <link>https://www.jeffgeerling.com/blog/2026/pi-5-suspend-to-ram/</link>
+      <guid>https://www.jeffgeerling.com/blog/2026/pi-5-suspend-to-ram/</guid>
+      <pubDate>Mon, 07 Dec 2026 20:50:00 GMT</pubDate>
+      <source url="https://www.jeffgeerling.com/">Jeff Geerling</source>
+      <description>The Raspberry Pi 5 has introduced a beta feature for 'Suspend to RAM,' enabling power-saving sleep modes for devices running the BCM2712 chip. This long-awaited update follows years of firmware and kernel development to make low-power states a reality.</description>
+    </item>
+
+    <item>
+      <title>Relentless positivity in big tech companies</title>
+      <link>https://seangoedecke.com/relentless-positivity-in-big-tech-companies/</link>
+      <guid>https://seangoedecke.com/relentless-positivity-in-big-tech-companies/</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://seangoedecke.com">seangoedecke.com RSS feed</source>
+      <description>This article examines the culture of relentless positivity within big tech organizations. It explores the psychological impact and potential downsides of mandatory optimism in professional settings.</description>
+    </item>
+
     <item>
       <title>If Europe does not support the ICC, then what good is Europe?</title>
       <link>https://berthub.eu/articles/posts/if-europe-does-not-support-the-icc-then-what-good-is-europe/</link>
@@ -769,141 +904,6 @@
       <pubDate>Mon, 30 Nov 2026 01:57:03 GMT</pubDate>
       <source url="https://www.johndcook.com/blog">John D. Cook</source>
       <description>This post clarifies the Riemann Hypothesis by distinguishing between the trivial zeros and the non-trivial zeros within the critical strip. It explores the mathematical properties of the zeta function and discusses extensions of the hypothesis.</description>
-    </item>
-
-    <item>
-      <title>Block designs as matrices</title>
-      <link>https://www.johndcook.com/blog/2026/11/29/block-designs-as-matrices/</link>
-      <guid>https://www.johndcook.com/blog/2026/11/29/block-designs-as-matrices/</guid>
-      <pubDate>Sun, 29 Nov 2026 19:42:08 GMT</pubDate>
-      <source url="https://www.johndcook.com/blog">John D. Cook</source>
-      <description>This post explores the mathematical representation of block designs as matrices and introduces the concept of quantum block designs. The author bridges traditional combinatorial design theory with quantum applications by referencing foundational research in non-commutative design theory.</description>
-    </item>
-
-    <item>
-      <title>Bob’s Company</title>
-      <link>https://lucumr.pocoo.org/2026/11/28/bob/</link>
-      <guid>https://lucumr.pocoo.org/2026/11/28/bob/</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://lucumr.pocoo.org/">Armin Ronacher's Thoughts and Writings</source>
-      <description>This article explores the narrative of a legacy software business owner who is replacing his engineering staff with AI-generated code. While the owner feels revitalized, the piece warns that the same AI capabilities that facilitate this shift also lower the barriers to entry, threatening to make his niche business obsolete.</description>
-    </item>
-
-    <item>
-      <title>If it floats...</title>
-      <link>https://blog.coredump.cx/p/if-it-floats</link>
-      <guid>https://blog.coredump.cx/p/if-it-floats</guid>
-      <pubDate>Sun, 29 Nov 2026 23:28:54 GMT</pubDate>
-      <source url="https://blog.coredump.cx/">lcamtuf’s thing</source>
-      <description>This post critiques the conventional fascination with the IEEE 754 floating-point standard. It explicitly sets aside the usual praise for the standard's design to focus on alternative perspectives.</description>
-    </item>
-
-    <item>
-      <title>Your family should have a shared two-factor authentication code</title>
-      <link>https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/</link>
-      <guid>https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/</guid>
-      <pubDate>Sun, 29 Nov 2026 12:34:18 GMT</pubDate>
-      <source url="https://shkspr.mobi/blog">Terence Eden’s Blog</source>
-      <description>This post highlights the growing threat of 'friend-in-need' or 'family emergency' scams where attackers impersonate relatives to steal money. The author suggests establishing a shared, secret two-factor authentication code within families to verify identities during suspicious requests.</description>
-    </item>
-
-    <item>
-      <title>Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison</title>
-      <link>https://simonwillison.net/2026/Nov/29/lennys-podcast/</link>
-      <guid>https://simonwillison.net/2026/Nov/29/lennys-podcast/</guid>
-      <pubDate>Sun, 29 Nov 2026 23:58:09 GMT</pubDate>
-      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
-      <description>Simon Willison discusses the evolving role of software engineers in the age of AI coding agents. He argues that while the manual task of writing code is becoming automated, the core engineering responsibilities—such as architectural decision-making, security, and performance—remain critical for building reliable software.</description>
-    </item>
-
-    <item>
-      <title>sqlite-utils 4.2.2</title>
-      <link>https://simonwillison.net/2026/Nov/29/sqlite-utils/</link>
-      <guid>https://simonwillison.net/2026/Nov/29/sqlite-utils/</guid>
-      <pubDate>Sun, 29 Nov 2026 22:28:22 GMT</pubDate>
-      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
-      <description>Simon Willison has released sqlite-utils version 4.2.2, which functions as a significant bugfix update. The release includes contributions from a wide group of developers to improve the utility's stability.</description>
-    </item>
-
-    <item>
-      <title>datasette-charts 0.5a0</title>
-      <link>https://simonwillison.net/2026/Nov/28/datasette-charts/</link>
-      <guid>https://simonwillison.net/2026/Nov/28/datasette-charts/</guid>
-      <pubDate>Sat, 28 Nov 2026 02:50:55 GMT</pubDate>
-      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
-      <description>Simon Willison has released version 0.5a0 of datasette-charts, introducing three new visualization types: calendar heatmaps, box plots, and active-over-time counts. These additions allow for more complex data analysis and visual representation directly within the Datasette ecosystem.</description>
-    </item>
-
-    <item>
-      <title>How to easily measure temperature with a Raspberry Pi</title>
-      <link>https://berthub.eu/articles/posts/measuring-temperature-raspberry-pi/</link>
-      <guid>https://berthub.eu/articles/posts/measuring-temperature-raspberry-pi/</guid>
-      <pubDate>Sat, 28 Nov 2026 12:50:00 GMT</pubDate>
-      <source url="https://berthub.eu/articles/">Bert Hubert's writings</source>
-      <description>The author explores affordable methods for measuring room temperature using a Raspberry Pi while avoiding soldering. The article highlights the challenge of finding a simple, non-soldering solution for electronics beginners.</description>
-    </item>
-
-    <item>
-      <title>Reading List 11/28/2026</title>
-      <link>https://www.construction-physics.com/p/reading-list-11282026</link>
-      <guid>https://www.construction-physics.com/p/reading-list-11282026</guid>
-      <pubDate>Sat, 28 Nov 2026 18:16:29 GMT</pubDate>
-      <source url="https://www.construction-physics.com/">Construction Physics</source>
-      <description>This digest explores current developments across construction, energy, and aerospace industries. Key topics include the operational challenges facing modular housing startup Boxabl, rising electricity demands in Asia, and recent updates regarding SpaceX’s satellite initiatives and Anthropic’s computational infrastructure.</description>
-    </item>
-
-    <item>
-      <title>This Week in Package Management: 28 November 2026</title>
-      <link>https://nesbitt.io/2026/11/28/this-week-in-package-management.html</link>
-      <guid>https://nesbitt.io/2026/11/28/this-week-in-package-management.html</guid>
-      <pubDate>Sat, 28 Nov 2026 10:00:00 GMT</pubDate>
-      <source url="https://nesbitt.io/">Andrew Nesbitt</source>
-      <description>This weekly digest covers critical security vulnerabilities affecting major package managers, including a server compromise at Hex.pm and remote code execution risks in Composer and pnpm. It advises users to reset security credentials and update their software to the latest versions to mitigate these exploits.</description>
-    </item>
-
-    <item>
-      <title>An elementary refutation of ETH</title>
-      <link>https://www.johndcook.com/blog/2026/11/28/elementary-refutation-of-eth/</link>
-      <guid>https://www.johndcook.com/blog/2026/11/28/elementary-refutation-of-eth/</guid>
-      <pubDate>Sat, 28 Nov 2026 22:48:04 GMT</pubDate>
-      <source url="https://www.johndcook.com/blog">John D. Cook</source>
-      <description>Researchers Noam Mazor and Rafael Pass have released a new, self-contained paper that claims to refute the Exponential Time Hypothesis (ETH). This follows recent similar claims by Anthropic and OpenAI, highlighting ongoing academic interest in the validity of this computational complexity assumption.</description>
-    </item>
-
-    <item>
-      <title>Cryptography in the Age of AI</title>
-      <link>https://www.johndcook.com/blog/2026/11/28/cryptography-and-ai/</link>
-      <guid>https://www.johndcook.com/blog/2026/11/28/cryptography-and-ai/</guid>
-      <pubDate>Sat, 28 Nov 2026 20:07:12 GMT</pubDate>
-      <source url="https://www.johndcook.com/blog">John D. Cook</source>
-      <description>This article discusses the speculation that AI labs may be withholding advanced cryptographic breakthroughs due to safety and security concerns. The author notes that the absence of AI-assisted proofs in cryptography serves as circumstantial evidence, though it remains unproven.</description>
-    </item>
-
-    <item>
-      <title>Measures of graph robustness</title>
-      <link>https://www.johndcook.com/blog/2026/11/28/graph-robustness/</link>
-      <guid>https://www.johndcook.com/blog/2026/11/28/graph-robustness/</guid>
-      <pubDate>Sat, 28 Nov 2026 18:22:51 GMT</pubDate>
-      <source url="https://www.johndcook.com/blog">John D. Cook</source>
-      <description>This article explores the various mathematical definitions and metrics used to quantify network robustness. It focuses on how removing specific subsets of nodes affects the fragmentation and structural integrity of a graph.</description>
-    </item>
-
-    <item>
-      <title>Sets of equiangular lines</title>
-      <link>https://www.johndcook.com/blog/2026/11/28/equiangular-lines/</link>
-      <guid>https://www.johndcook.com/blog/2026/11/28/equiangular-lines/</guid>
-      <pubDate>Sat, 28 Nov 2026 16:20:51 GMT</pubDate>
-      <source url="https://www.johndcook.com/blog">John D. Cook</source>
-      <description>This article explores the geometric problem of determining the maximum number of equiangular lines that can pass through the origin in n-dimensional space. It discusses the bounds for such sets and illustrates the concept using coordinate axes and examples in the plane.</description>
-    </item>
-
-    <item>
-      <title>Theatre Review: Angels in America Part Two - Perestroika ★★★★★</title>
-      <link>https://shkspr.mobi/blog/2026/11/theatre-review-angels-in-america-part-two-perestroika/</link>
-      <guid>https://shkspr.mobi/blog/2026/11/theatre-review-angels-in-america-part-two-perestroika/</guid>
-      <pubDate>Sat, 28 Nov 2026 12:34:08 GMT</pubDate>
-      <source url="https://shkspr.mobi/blog">Terence Eden’s Blog</source>
-      <description>This review praises an amateur production of 'Angels in America: Perestroika,' highlighting the director's ambitious vision and the cast's strong performances. The critic notes the inventive sound design and the production's ability to remain engaging throughout its lengthy three-and-a-half-hour runtime.</description>
     </item>
   </channel>
 </rss>
