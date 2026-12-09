@@ -1,6 +1,346 @@
 {
-  "last_updated": "2026-12-08T07:19:54.960Z",
+  "last_updated": "2026-12-09T06:15:01.262Z",
   "articles": [
+    {
+      "id": "c5b43adbc8f5760c",
+      "title": "Announcing post-quantum signatures",
+      "url": "https://keygen.sh/blog/announcing-post-quantum-signatures/",
+      "source": "Keygen Blog",
+      "source_url": "https://keygen.sh/blog/",
+      "published": "2026-12-08T00:00:00.000Z",
+      "summary_en": "The Keygen Blog introduces support for the NIST-standardized post-quantum signature algorithm, ML-DSA-87. This addition ensures compliance with the Commercial National Security Algorithm (CNSA) suite alongside existing ECDSA P-384 support.",
+      "summary_zh": "Keygen Blog 宣佈支援符合 NIST 標準的後量子簽章演算法 ML-DSA-87。此舉旨在與既有的 ECDSA P-384 搭配，以確保符合 CNSA 的安全性規範。",
+      "keywords": [
+        "post-quantum",
+        "cryptography",
+        "ML-DSA-87",
+        "CNSA",
+        "cybersecurity"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The content explains the introduction of a new cryptographic standard and its conceptual role in compliance frameworks.",
+      "pacer_reason_zh": "內容解釋了新密碼學標準的引入，及其在合規框架中的概念性作用。"
+    },
+    {
+      "id": "fb47b52340cb160f",
+      "title": "Out and About",
+      "url": "https://anildash.com/2026/12/08/out-and-about/",
+      "source": "Anil Dash",
+      "source_url": "https://anildash.com/",
+      "published": "2026-12-08T00:00:00.000Z",
+      "summary_en": "Anil Dash reflects on his recent return to public media engagement to discuss the broader challenges and opportunities within the technology industry. He highlights several recent interviews where he explores topics such as ethical AI, the political influence of Silicon Valley, and the impact of insular tech bubbles.",
+      "summary_zh": "Anil Dash 分享了他近期重新參與媒體對談的經歷，旨在探討科技產業面臨的重大挑戰與機遇。文中匯整了他近期關於人工智慧倫理、矽谷政治影響力以及科技圈封閉思維等議題的訪談內容。",
+      "keywords": [
+        "Anil Dash",
+        "Tech Ethics",
+        "AI",
+        "Media",
+        "Silicon Valley"
+      ],
+      "pacer": "R",
+      "pacer_reason_en": "The post serves primarily as a curated reference list of the author's recent media appearances and interviews.",
+      "pacer_reason_zh": "這篇文章的主要功能是彙整作者近期媒體訪談與公開對談的清單，屬於參考資料類。"
+    },
+    {
+      "id": "076e31594d4c44b1",
+      "title": "Life has seven secrets but I can only remember one at a time",
+      "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+      "source": "Experimental History",
+      "source_url": "https://www.experimental-history.com/",
+      "published": "2026-12-08T16:30:26.000Z",
+      "summary_en": "This article explores the complexities of memory and personal identity, framing the limitations of human cognition through a philosophical lens. The author reflects on how the brain manages disparate pieces of information, ultimately questioning the nature of self-perception.",
+      "summary_zh": "這篇文章探討了記憶與個人認同的複雜性，透過哲學視角審視人類認知的局限。作者反思了大腦如何處理零散的資訊，並進一步質疑自我感知的本質。",
+      "keywords": [
+        "memory",
+        "philosophy",
+        "cognition",
+        "identity",
+        "psychology"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The content focuses on philosophical exploration and conceptual explanations regarding human memory and cognition.",
+      "pacer_reason_zh": "內容側重於對人類記憶與認知的哲學探討及概念性解釋。"
+    },
+    {
+      "id": "ae8796ed6d24992e",
+      "title": "Weekly Update 533: The LifeStance Breach",
+      "url": "https://www.troyhunt.com/weekly-update-533/",
+      "source": "Troy Hunt",
+      "source_url": "https://www.troyhunt.com/",
+      "published": "2026-12-08T07:33:31.000Z",
+      "summary_en": "Troy Hunt reflects on the LifeStance data breach while noting the overwhelming frequency of recent security incidents. He highlights the rapid pace of data leaks, suggesting the scale of such events is becoming difficult to keep track of.",
+      "summary_zh": "Troy Hunt 回顧了 LifeStance 的資料外洩事件，並指出近期資安事故的頻率高到令人難以負荷。他強調這些大規模外洩事件發生得太過頻繁，導致人們很快就會淡忘詳細細節。",
+      "keywords": [
+        "data breach",
+        "LifeStance",
+        "cybersecurity",
+        "Troy Hunt",
+        "data privacy"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The post provides a brief reflection and commentary on the state of the security industry and data breach frequency.",
+      "pacer_reason_zh": "這篇文章針對資安產業現狀與資料外洩頻率提供了簡短的反思與評論。"
+    },
+    {
+      "id": "3cb217544a28b7b3",
+      "title": "The Links We Leave Behind",
+      "url": "https://it-notes.dragas.net/2026/12/08/the-links-we-leave-behind/",
+      "source": "IT Notes",
+      "source_url": "https://it-notes.dragas.net/",
+      "published": "2026-12-08T08:51:00.000Z",
+      "summary_en": "The author reflects on the fragility of digital links and the challenges of maintaining URL persistence across multiple blog migrations. The post highlights the difficulty of preserving legacy content identifiers, such as WordPress IDs, when moving between different static site generators.",
+      "summary_zh": "作者反思了數位連結的脆弱性，以及在多次部落格遷移過程中維持 URL 一致性所面臨的挑戰。文章重點討論了在轉換不同靜態網站生成器時，保留舊有網址（如 WordPress ID）的困難。",
+      "keywords": [
+        "URL persistence",
+        "blogging",
+        "digital archiving",
+        "web migration",
+        "link rot"
+      ],
+      "pacer": "E",
+      "pacer_reason_en": "The article functions as a personal case study on the difficulties of link maintenance and technical migration.",
+      "pacer_reason_zh": "本文以個人案例研究的形式，探討了連結維護與技術遷移過程中遇到的困難。"
+    },
+    {
+      "id": "f16d9c9802ef7455",
+      "title": "Who Paid for Your Assistant's Opinion?",
+      "url": "https://simone.org/seeding/",
+      "source": "Simone Salis",
+      "source_url": "https://simone.org/",
+      "published": "2026-12-08T14:00:00.000Z",
+      "summary_en": "This article explores the convergence of advertising and propaganda in the age of AI assistants. It argues that automated systems have integrated commercial interests directly into information delivery, blurring the line between objective assistance and paid persuasion.",
+      "summary_zh": "本文探討了人工智慧助理時代中，廣告與宣傳手法趨於合一的現象。文章指出，自動化系統已將商業利益直接融入資訊傳遞中，模糊了客觀協助與付費說服之間的界線。",
+      "keywords": [
+        "AI",
+        "advertising",
+        "propaganda",
+        "automation",
+        "ethics"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article provides a conceptual critique of the relationship between modern AI systems, advertising, and propaganda.",
+      "pacer_reason_zh": "本文對現代人工智慧系統、廣告與宣傳之間的關係進行了概念性的批判與分析。"
+    },
+    {
+      "id": "68fb9c6b6e942c36",
+      "title": "He drew from the heaven the strange, fierce fire",
+      "url": "https://entropicthoughts.com/victory",
+      "source": "Entropic Thoughts",
+      "source_url": "https://entropicthoughts.com/",
+      "published": "2026-12-07T23:00:00.000Z",
+      "summary_en": "The article explores how the lack of instant communication before the electric telegraph fundamentally altered the perception of time and space. It highlights how significant news, like a ruler's death, traveled slowly, creating a ripple effect where events existed in different states of 'truth' across various distances.",
+      "summary_zh": "本文探討了在電報出現之前，缺乏即時通訊如何徹底改變了人類對時間和空間的認知。文章指出，重大事件（如君主駕崩）的訊息傳遞緩慢，導致事件在不同地點以時間差的方式呈現，宛如在地理空間上持續發生。",
+      "keywords": [
+        "communication",
+        "history",
+        "telegraph",
+        "simultaneity",
+        "perception"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The content explains the conceptual impact of communication delays on the human understanding of reality and historical events.",
+      "pacer_reason_zh": "內容解釋了通訊延遲對人類現實認知與歷史事件影響的觀念性探討。"
+    },
+    {
+      "id": "6f239ce5e3ff0c03",
+      "title": "Announcing Helmet v9",
+      "url": "https://evanhahn.com/helmet-9/",
+      "source": "Evan Hahn (dot com)",
+      "source_url": "https://evanhahn.com/",
+      "published": "2026-12-08T06:00:00.000Z",
+      "summary_en": "Evan Hahn has released Helmet v9, an update to the popular Node.js module for setting security-related HTTP headers. This version includes minor breaking changes, such as dropping support for older Node.js versions, while maintaining legacy aliases to minimize disruption for users.",
+      "summary_zh": "Evan Hahn 發布了 Node.js 安全標頭模組 Helmet v9。此次更新包含少量破壞性變更（如停止支援舊版 Node.js），但同時保留了舊版別名以確保開發者的升級過程更加順暢。",
+      "keywords": [
+        "Helmet.js",
+        "Node.js",
+        "HTTP headers",
+        "web security",
+        "software update"
+      ],
+      "pacer": "R",
+      "pacer_reason_en": "The article functions as an announcement and reference point for a new software release and its associated changelog.",
+      "pacer_reason_zh": "這篇文章作為軟體版本更新的公告與參考資訊，提供新功能的異動摘要與變更紀錄。"
+    },
+    {
+      "id": "11733bba3803af12",
+      "title": "Inside the Intel 8087 chip: logarithm algorithms",
+      "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+      "source": "Ken Shirriff's blog",
+      "source_url": "http://www.righto.com/",
+      "published": "2026-12-08T17:33:50.814Z",
+      "summary_en": "This article explores the technical implementation of logarithm functions in the 1980 Intel 8087 floating-point coprocessor. By analyzing the physical chip die and its microcode, the author details how designers utilized a hybrid CORDIC and rational polynomial approximation algorithm to achieve high-precision calculations.",
+      "summary_zh": "本文探討了 1980 年 Intel 8087 浮點運算協處理器中對數函數的技術實現。作者透過分析晶片結構與微代碼，詳細說明了設計人員如何結合 CORDIC 演算法與有理多項式逼近技術，以實現高效且精確的數值運算。",
+      "keywords": [
+        "Intel 8087",
+        "microcode",
+        "CORDIC",
+        "floating-point",
+        "reverse engineering"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article focuses on explaining the conceptual design and mathematical theory behind the hardware implementation of complex logarithmic algorithms.",
+      "pacer_reason_zh": "本文重點在於解釋硬體實現複雜對數演算法背後的概念設計與數學原理。"
+    },
+    {
+      "id": "77e88890b555f1d7",
+      "title": "Why did Steve Ballmer’s parody Windows 1.0 advertisement say “except in Nebraska” at the end?",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20261208-00/?p=112938/",
+      "source": "The Old New Thing",
+      "source_url": "https://devblogs.microsoft.com/oldnewthing/",
+      "published": "2026-12-08T15:00:00.000Z",
+      "summary_en": "This post explains the historical context behind the obscure 'except in Nebraska' line in Steve Ballmer's famous Windows 1.0 promotional video. It clarifies that this phrase was a pop-culture reference to a specific legal disclaimer commonly used in sweepstakes and contests during that era.",
+      "summary_zh": "這篇文章解釋了史蒂夫·巴爾默在 Windows 1.0 宣傳影片中，末尾提到「內布拉斯加州除外」這句冷門梗的歷史背景。文中指出這是一句當時在抽獎或競賽活動中常見的法律免責聲明，屬於當時的流行文化用語。",
+      "keywords": [
+        "Steve Ballmer",
+        "Windows 1.0",
+        "The Old New Thing",
+        "Pop Culture",
+        "History"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article explains the historical context and conceptual meaning behind a specific cultural reference.",
+      "pacer_reason_zh": "本文解釋了特定文化梗背後的歷史脈絡與概念意義。"
+    },
+    {
+      "id": "e8a5ca65e5054ede",
+      "title": "Gig Review: BareNaked Ladies - Yuletide Ride London ★★★★⯪",
+      "url": "https://shkspr.mobi/blog/2026/12/gig-review-barenaked-ladies-yuletide-ride-london/",
+      "source": "Terence Eden’s Blog",
+      "source_url": "https://shkspr.mobi/blog",
+      "published": "2026-12-08T12:34:07.000Z",
+      "summary_en": "The author recounts attending a Barenaked Ladies concert in London, reflecting on a personal connection to the band that dates back to his time in Canada. The piece captures the nostalgic experience of seeing a band that defined a specific era of his life.",
+      "summary_zh": "作者分享了在倫敦觀看 Barenaked Ladies 演唱會的經歷，並回憶起他曾在加拿大留學時期與該樂團音樂的連結。這篇評論記錄了現場演出的氛圍，以及樂團對他個人成長經歷的懷舊意義。",
+      "keywords": [
+        "Barenaked Ladies",
+        "Gig Review",
+        "Nostalgia",
+        "Live Music",
+        "London"
+      ],
+      "pacer": "A",
+      "pacer_reason_en": "The article uses the concert experience as an analogy for the passage of time and personal history.",
+      "pacer_reason_zh": "這篇文章透過演唱會體驗，將音樂經歷與個人的成長歷程進行了類比連結。"
+    },
+    {
+      "id": "2e0aba47cd30b96f",
+      "title": "Self-hosting email is easier than ever ",
+      "url": "https://idiallo.com/blog/self-hosting-email-is-easier-than-ever",
+      "source": "Software and Tech stories from an Insider - iDiallo.com",
+      "source_url": "https://idiallo.com/",
+      "published": "2026-12-08T22:00:00.000Z",
+      "summary_en": "The author shares their attempt to self-host an email server using AI assistance, aiming to overcome the historical complexities of SMTP. However, they discover that while automation and AI help with configuration, email infrastructure remains notoriously difficult due to strict security protocols and provider restrictions.",
+      "summary_zh": "作者分享了在 AI 輔助下嘗試自建電子郵件伺服器的過程，試圖克服 SMTP 協定歷史以來的複雜性。儘管自動化與 AI 工具能輔助設定，但作者最終發現電子郵件基礎設施仍因嚴格的安全協定與服務供應商限制，而極具挑戰性。",
+      "keywords": [
+        "self-hosting",
+        "email",
+        "SMTP",
+        "AI",
+        "infrastructure"
+      ],
+      "pacer": "E",
+      "pacer_reason_en": "The article functions as a personal case study or experiment documenting the real-world difficulties and blockers of self-hosting email.",
+      "pacer_reason_zh": "本文透過作者的個人實驗與案例，記錄了自建郵件伺服器在現實中遇到的困難與技術障礙。"
+    },
+    {
+      "id": "33f6785d4735a95c",
+      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+      "source": "Krebs on Security",
+      "source_url": "https://krebsonsecurity.com/",
+      "published": "2026-12-09T00:42:14.000Z",
+      "summary_en": "Microsoft has released a massive update addressing over 1,300 security vulnerabilities across its software ecosystem. Additionally, the company issued an urgent warning regarding an actively exploited zero-day vulnerability in Outlook Web Access that allows unauthorized email access.",
+      "summary_zh": "微軟發布了大規模更新，修復了軟體生態系統中超過 1,300 個安全漏洞。此外，公司亦針對 Outlook Web Access 中一個已被利用的零日漏洞發出緊急警告，該漏洞允許駭客竊取或發送郵件。",
+      "keywords": [
+        "Microsoft",
+        "Patch Tuesday",
+        "Security",
+        "Zero-day",
+        "Cybersecurity"
+      ],
+      "pacer": "E",
+      "pacer_reason_en": "The article reports on specific data points, security benchmarks, and current real-world exploit evidence.",
+      "pacer_reason_zh": "本文報導了具體的數據點、安全基準測試以及當前真實世界的漏洞利用證據。"
+    },
+    {
+      "id": "0fc82d38e312d9f8",
+      "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+      "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-09T04:01:29.000Z",
+      "summary_en": "dbshare.town is a new platform that leverages Bluesky's AT Protocol and the PDS mechanism to host and share SQLite databases. It allows users to store, manage, and browse both public and private databases directly through their existing ATProto accounts.",
+      "summary_zh": "dbshare.town 是一個利用 Bluesky 的 AT Protocol 和 PDS 機制來託管與共享 SQLite 資料庫的新平台。它讓使用者能夠直接透過現有的 ATProto 帳號，儲存、管理並瀏覽公開或私人的資料庫。",
+      "keywords": [
+        "SQLite",
+        "AT Protocol",
+        "Bluesky",
+        "dbshare.town",
+        "PDS"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article explains the concept of a new platform and how it utilizes existing protocol infrastructure for data sharing.",
+      "pacer_reason_zh": "本文介紹了一個新平台的概念，並解釋其如何利用現有的協議基礎架構來進行資料共享。"
+    },
+    {
+      "id": "dfd262922e582882",
+      "title": "The Datasette JSON API (Datasette Advent Day 8)",
+      "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-08T23:58:28.000Z",
+      "summary_en": "This post features a video guide introducing the Datasette 1.0 alpha JSON API, which supports both reading and modifying data. It specifically demonstrates the new interface for generating and managing API keys with scoped account permissions.",
+      "summary_zh": "本文介紹了 Datasette 1.0 alpha 的 JSON API，該 API 支援資料的讀取與修改功能。影片示範了如何建立具有特定權限範圍的 API 金鑰，以便安全地執行資料修改操作。",
+      "keywords": [
+        "Datasette",
+        "JSON API",
+        "API key",
+        "data management",
+        "software development"
+      ],
+      "pacer": "P",
+      "pacer_reason_en": "The content serves as a video tutorial demonstrating how to use the new API features and manage security keys.",
+      "pacer_reason_zh": "內容為影片教學，示範如何使用新的 API 功能及管理安全金鑰。"
+    },
+    {
+      "id": "de77ce4ef05a038f",
+      "title": "Earshot: speech to text that stays on your device",
+      "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-08T22:38:00.000Z",
+      "summary_en": "Simon Willison highlights Earshot, an application that enables real-time speech-to-text transcription directly in a web browser. By porting the Cohere Transcript 2 Nano model to ONNX and applying 4-bit quantization, the model size was reduced to approximately 290MB, making it feasible for mobile browser execution.",
+      "summary_zh": "Simon Willison 介紹了 Earshot，這是一款能直接在網頁瀏覽器中實現即時語音轉文字的應用。透過將 Cohere Transcript 2 Nano 模型移植到 ONNX 並進行 4 位元量化，該模型成功縮小至約 290MB，實現了在手機瀏覽器上的高效運行。",
+      "keywords": [
+        "speech-to-text",
+        "webassembly",
+        "ONNX",
+        "quantization",
+        "browser-based-ai"
+      ],
+      "pacer": "E",
+      "pacer_reason_en": "The post provides evidence of a technical achievement where a model's size was successfully reduced, enabling performance in a browser environment.",
+      "pacer_reason_zh": "該文章提供了技術成果的實證，展示了如何成功縮小模型體積並在瀏覽器環境中實現效能運作。"
+    },
+    {
+      "id": "64ff7288212de32d",
+      "title": "Quoting Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-08T19:17:25.000Z",
+      "summary_en": "Anthropic has updated its Usage Policy to explicitly prohibit the use of Claude for developing methods to break widely used cryptography. This change reflects the company's commitment to implementing cyber safeguards and preventing the misuse of AI in security-sensitive research.",
+      "summary_zh": "Anthropic 更新了其使用政策，明確禁止使用 Claude 開發破解常用加密技術的方法。此舉反映了該公司致力於實施網路安全保障措施，並防止人工智慧在敏感安全研究領域遭到濫用。",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "AI Ethics",
+        "Cryptography",
+        "Usage Policy"
+      ],
+      "pacer": "R",
+      "pacer_reason_en": "The post acts as a reference or update notification regarding changes to a company's legal policy and documentation.",
+      "pacer_reason_zh": "該文章作為公司法律政策與文件變更的參考資訊或更新通知。"
+    },
     {
       "id": "e3e8c2d497f6c5fd",
       "title": "The Tech Stack for My First Book",
