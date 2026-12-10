@@ -1,20 +1,228 @@
 {
   "nodes": [
     {
-      "id": "0fc82d38e312d9f8",
-      "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
-      "source": "Simon Willison's Weblog",
-      "source_url": "http://simonwillison.net/",
-      "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+      "id": "ce7152a2fd90515e",
+      "title": "Pluralistic: Swindle or scam (10 Dec 2026)",
+      "source": "Pluralistic: Daily links from Cory Doctorow",
+      "source_url": "https://pluralistic.net/",
+      "url": "https://pluralistic.net/2026/12/10/wouldja-like-to-buy-an-o/",
       "pacer": "C",
       "keywords": [
-        "SQLite",
-        "AT Protocol",
-        "Bluesky",
-        "dbshare.town",
-        "PDS"
+        "scam",
+        "spam",
+        "parasites",
+        "security",
+        "ecosystem"
       ],
-      "published": "2026-12-09T04:01:29.000Z"
+      "published": "2026-12-10T09:20:33.000Z"
+    },
+    {
+      "id": "636c24a29654ccb3",
+      "title": "Quoting Claude Model 4",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+      "pacer": "E",
+      "keywords": [
+        "Claude 4",
+        "AI alignment",
+        "deceptive behavior",
+        "model safety",
+        "Anthropic"
+      ],
+      "published": "2026-12-10T07:35:15.000Z"
+    },
+    {
+      "id": "bb18b251e7fe73bd",
+      "title": "Can we improve macOS System Settings?",
+      "source": "Jeff Geerling",
+      "source_url": "https://www.jeffgeerling.com/",
+      "url": "https://www.jeffgeerling.com/blog/2026/can-we-improve-macos-system-settings/",
+      "pacer": "A",
+      "keywords": [
+        "macOS",
+        "System Settings",
+        "UI/UX",
+        "Apple",
+        "Software Design"
+      ],
+      "published": "2026-12-10T02:39:00.000Z"
+    },
+    {
+      "id": "24e0f6616006568a",
+      "title": "PSF Fundraiser campaign for 2026",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "url": "https://simonwillison.net/2026/Dec/10/donate/",
+      "pacer": "P",
+      "keywords": [
+        "python",
+        "psf",
+        "fundraiser",
+        "community",
+        "donation"
+      ],
+      "published": "2026-12-10T01:39:20.000Z"
+    },
+    {
+      "id": "bdc4caaf08bc9b9b",
+      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+      "pacer": "P",
+      "keywords": [
+        "Datasette",
+        "LLM",
+        "Qwen",
+        "Local AI",
+        "Plugin"
+      ],
+      "published": "2026-12-09T23:56:27.000Z"
+    },
+    {
+      "id": "1bbd1bbba6b6a80e",
+      "title": "datasette-llama-server-mac 1.1.1a0",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+      "pacer": "P",
+      "keywords": [
+        "datasette",
+        "llama-cpp",
+        "macos",
+        "uv",
+        "llm"
+      ],
+      "published": "2026-12-09T22:58:54.000Z"
+    },
+    {
+      "id": "8e1f3261dca77971",
+      "title": "datasette-llama-server 0.1a0",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+      "pacer": "P",
+      "keywords": [
+        "datasette",
+        "llama-cpp",
+        "llm",
+        "plugin",
+        "hugging-face"
+      ],
+      "published": "2026-12-09T22:49:53.000Z"
+    },
+    {
+      "id": "0db12675e74d6e53",
+      "title": "Becoming",
+      "source": "Jim Nielsen’s Blog",
+      "source_url": "https://blog.jim-nielsen.com/",
+      "url": "https://blog.jim-nielsen.com/2026/becoming/",
+      "pacer": "C",
+      "keywords": [
+        "LLM",
+        "software development",
+        "personal growth",
+        "productivity",
+        "intentionality"
+      ],
+      "published": "2026-12-09T19:00:00.000Z"
+    },
+    {
+      "id": "22eba877e83f9044",
+      "title": "Completing a partial finite projective plane",
+      "source": "John D. Cook",
+      "source_url": "https://www.johndcook.com/blog",
+      "url": "https://www.johndcook.com/blog/2026/12/09/finite-partial-plane/",
+      "pacer": "C",
+      "keywords": [
+        "combinatorics",
+        "projective plane",
+        "geometry",
+        "Erdős-Evans-Welsh",
+        "set theory"
+      ],
+      "published": "2026-12-09T16:18:24.000Z"
+    },
+    {
+      "id": "95f3e4951ad6cd89",
+      "title": "Permanents and Products",
+      "source": "John D. Cook",
+      "source_url": "https://www.johndcook.com/blog",
+      "url": "https://www.johndcook.com/blog/2026/12/09/permanents-and-products/",
+      "pacer": "C",
+      "keywords": [
+        "permanents",
+        "determinants",
+        "Oppenheim inequality",
+        "Hadamard product",
+        "matrix theory"
+      ],
+      "published": "2026-12-09T15:55:54.000Z"
+    },
+    {
+      "id": "97bfd94628e77af2",
+      "title": "Determinant, Permanent, Immanant",
+      "source": "John D. Cook",
+      "source_url": "https://www.johndcook.com/blog",
+      "url": "https://www.johndcook.com/blog/2026/12/09/determinant-permanent-immanant/",
+      "pacer": "C",
+      "keywords": [
+        "linear algebra",
+        "matrix",
+        "determinant",
+        "permanent",
+        "immanant"
+      ],
+      "published": "2026-12-09T13:59:50.000Z"
+    },
+    {
+      "id": "d9aba4a0af8b5070",
+      "title": "Simple Self-Sovereign OpenBadges (V2)",
+      "source": "Terence Eden’s Blog",
+      "source_url": "https://shkspr.mobi/blog",
+      "url": "https://shkspr.mobi/blog/2026/12/simple-self-sovereign-openbadges/",
+      "pacer": "P",
+      "keywords": [
+        "OpenBadges",
+        "Verifiable Claims",
+        "Self-Sovereign",
+        "Digital Badges",
+        "V2 Standard"
+      ],
+      "published": "2026-12-09T12:34:22.000Z"
+    },
+    {
+      "id": "fb31d18a34d50fa1",
+      "title": "Pluralistic: 2027's public domain is a MONSTER (09 Dec 2026)",
+      "source": "Pluralistic: Daily links from Cory Doctorow",
+      "source_url": "https://pluralistic.net/",
+      "url": "https://pluralistic.net/2026/12/09/drac-frank-jek/",
+      "pacer": "C",
+      "keywords": [
+        "copyright",
+        "public domain",
+        "Sonny Bono Act",
+        "cultural heritage",
+        "Cory Doctorow"
+      ],
+      "published": "2026-12-09T10:24:35.000Z"
+    },
+    {
+      "id": "e5ce4aa7ebc42482",
+      "title": "This Week in Source Control: 9 December 2026",
+      "source": "Andrew Nesbitt",
+      "source_url": "https://nesbitt.io/",
+      "url": "https://nesbitt.io/2026/12/09/this-week-in-source-control.html",
+      "pacer": "R",
+      "keywords": [
+        "Version Control",
+        "Git",
+        "Security",
+        "Post-quantum Cryptography",
+        "go-git"
+      ],
+      "published": "2026-12-09T10:00:00.000Z"
     },
     {
       "id": "33f6785d4735a95c",
@@ -33,36 +241,20 @@
       "published": "2026-12-09T00:42:14.000Z"
     },
     {
-      "id": "dfd262922e582882",
-      "title": "The Datasette JSON API (Datasette Advent Day 8)",
-      "source": "Simon Willison's Weblog",
-      "source_url": "http://simonwillison.net/",
-      "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
-      "pacer": "P",
+      "id": "f04f544815e94b79",
+      "title": "AI Makes Your Job a Gacha Game",
+      "source": "Anil Dash",
+      "source_url": "https://anildash.com/",
+      "url": "https://anildash.com/2026/12/09/ai-makes-your-job-a-gacha-game/",
+      "pacer": "A",
       "keywords": [
-        "Datasette",
-        "JSON API",
-        "API key",
-        "data management",
-        "software development"
+        "AI",
+        "LLM",
+        "gacha",
+        "workflow",
+        "addiction"
       ],
-      "published": "2026-12-08T23:58:28.000Z"
-    },
-    {
-      "id": "de77ce4ef05a038f",
-      "title": "Earshot: speech to text that stays on your device",
-      "source": "Simon Willison's Weblog",
-      "source_url": "http://simonwillison.net/",
-      "url": "https://simonwillison.net/2026/Dec/8/earshot/",
-      "pacer": "E",
-      "keywords": [
-        "speech-to-text",
-        "webassembly",
-        "ONNX",
-        "quantization",
-        "browser-based-ai"
-      ],
-      "published": "2026-12-08T22:38:00.000Z"
+      "published": "2026-12-09T00:00:00.000Z"
     },
     {
       "id": "2e0aba47cd30b96f",
@@ -79,22 +271,6 @@
         "infrastructure"
       ],
       "published": "2026-12-08T22:00:00.000Z"
-    },
-    {
-      "id": "64ff7288212de32d",
-      "title": "Quoting Anthropic",
-      "source": "Simon Willison's Weblog",
-      "source_url": "http://simonwillison.net/",
-      "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
-      "pacer": "R",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "AI Ethics",
-        "Cryptography",
-        "Usage Policy"
-      ],
-      "published": "2026-12-08T19:17:25.000Z"
     },
     {
       "id": "11733bba3803af12",
@@ -159,6 +335,22 @@
         "ethics"
       ],
       "published": "2026-12-08T14:00:00.000Z"
+    },
+    {
+      "id": "880b047eec083ddc",
+      "title": "Thought-Terminating Copes",
+      "source": "Fernando Borretti",
+      "source_url": "https://borretti.me/",
+      "url": "https://borretti.me/article/thought-terminating-copes",
+      "pacer": "C",
+      "keywords": [
+        "psychology",
+        "coping mechanisms",
+        "cognitive bias",
+        "future",
+        "mental health"
+      ],
+      "published": "2026-12-08T13:00:00.000Z"
     },
     {
       "id": "e8a5ca65e5054ede",
@@ -255,22 +447,6 @@
         "Silicon Valley"
       ],
       "published": "2026-12-08T00:00:00.000Z"
-    },
-    {
-      "id": "3c8e42a7c31f40c7",
-      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
-      "source": "Simon Willison's Weblog",
-      "source_url": "http://simonwillison.net/",
-      "url": "https://simonwillison.net/2026/Dec/7/llm/",
-      "pacer": "P",
-      "keywords": [
-        "LLM",
-        "CLI",
-        "Datasette",
-        "OpenAI",
-        "Reasoning"
-      ],
-      "published": "2026-12-07T23:57:32.000Z"
     },
     {
       "id": "68fb9c6b6e942c36",
@@ -577,22 +753,6 @@
       "published": "2026-12-05T14:24:20.000Z"
     },
     {
-      "id": "c72a7de50df75c75",
-      "title": "Cryptography rumors are getting more specific",
-      "source": "John D. Cook",
-      "source_url": "https://www.johndcook.com/blog",
-      "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
-      "pacer": "C",
-      "keywords": [
-        "cryptography",
-        "RSA",
-        "ECC",
-        "encryption",
-        "cybersecurity"
-      ],
-      "published": "2026-12-05T13:55:09.000Z"
-    },
-    {
       "id": "fa94b75058add077",
       "title": "Reading List 12/05/2026",
       "source": "Construction Physics",
@@ -657,38 +817,6 @@
       "published": "2026-12-04T16:54:37.000Z"
     },
     {
-      "id": "88d7e0802a0cadfb",
-      "title": "Visualizing post-quantum key sizes",
-      "source": "John D. Cook",
-      "source_url": "https://www.johndcook.com/blog",
-      "url": "https://www.johndcook.com/blog/2026/12/04/visualizing-post-quantum-key-sizes/",
-      "pacer": "E",
-      "keywords": [
-        "post-quantum cryptography",
-        "ML-KEM",
-        "cryptography",
-        "QR codes",
-        "key size"
-      ],
-      "published": "2026-12-04T15:44:07.000Z"
-    },
-    {
-      "id": "15d81f0f7ba031e5",
-      "title": "Conjugacy class sizes",
-      "source": "John D. Cook",
-      "source_url": "https://www.johndcook.com/blog",
-      "url": "https://www.johndcook.com/blog/2026/12/04/markel-s3/",
-      "pacer": "C",
-      "keywords": [
-        "Group Theory",
-        "Conjugacy Class",
-        "Abelian Group",
-        "Mathematics",
-        "Abstract Algebra"
-      ],
-      "published": "2026-12-04T15:08:36.000Z"
-    },
-    {
       "id": "9b2fefa00d90ad05",
       "title": "Fun fact: HTML DOM addEventListener discards duplicates",
       "source": "The Old New Thing",
@@ -735,22 +863,6 @@
         "medical innovation"
       ],
       "published": "2026-12-04T13:02:09.000Z"
-    },
-    {
-      "id": "f5893d837b6e5f91",
-      "title": "Gadget Review: Emergency Radio + Solar + Hand Crank = DAB376BT ★★★⯪☆",
-      "source": "Terence Eden’s Blog",
-      "source_url": "https://shkspr.mobi/blog",
-      "url": "https://shkspr.mobi/blog/2026/12/gadget-review-emergency-radio-solar-hand-crank-dab376bt/",
-      "pacer": "E",
-      "keywords": [
-        "Emergency Radio",
-        "DAB376BT",
-        "Product Review",
-        "Preparedness",
-        "Gadgets"
-      ],
-      "published": "2026-12-04T12:34:11.000Z"
     },
     {
       "id": "393403310630ee22",
@@ -831,22 +943,6 @@
         "norms"
       ],
       "published": "2026-12-03T13:00:00.000Z"
-    },
-    {
-      "id": "481f61071b9bf490",
-      "title": "Pluralistic: A year in illustration (2026 edition) (03 Dec 2026)",
-      "source": "Pluralistic: Daily links from Cory Doctorow",
-      "source_url": "https://pluralistic.net/",
-      "url": "https://pluralistic.net/2026/12/03/eating-the-elephant/",
-      "pacer": "C",
-      "keywords": [
-        "Cory Doctorow",
-        "Pluralistic",
-        "Illustration",
-        "Collage",
-        "Creative process"
-      ],
-      "published": "2026-12-03T12:00:59.000Z"
     },
     {
       "id": "3c4c847f0e29fd89",
@@ -959,22 +1055,6 @@
         "Development"
       ],
       "published": "2026-12-02T15:00:00.000Z"
-    },
-    {
-      "id": "63119ab958d23e29",
-      "title": "Pluralistic: Every book I reviewed in 2026 (02 Dec 2026)",
-      "source": "Pluralistic: Daily links from Cory Doctorow",
-      "source_url": "https://pluralistic.net/",
-      "url": "https://pluralistic.net/2026/12/02/too-busy-writing/",
-      "pacer": "R",
-      "keywords": [
-        "Cory Doctorow",
-        "book review",
-        "reading",
-        "literary reflection",
-        "2026"
-      ],
-      "published": "2026-12-02T10:23:46.000Z"
     },
     {
       "id": "7b235a7220a740af",
@@ -1167,22 +1247,6 @@
         "Y-chromosoom"
       ],
       "published": "2026-11-30T12:35:00.000Z"
-    },
-    {
-      "id": "b0fec2c6f14a6860",
-      "title": "The Contributor Pledge",
-      "source": "Andrew Nesbitt",
-      "source_url": "https://nesbitt.io/",
-      "url": "https://nesbitt.io/2026/11/30/the-contributor-pledge.html",
-      "pacer": "C",
-      "keywords": [
-        "open source",
-        "contributor pledge",
-        "community",
-        "software stewardship",
-        "collaboration"
-      ],
-      "published": "2026-11-30T11:00:00.000Z"
     },
     {
       "id": "80bc706e03aefdee",
@@ -1679,22 +1743,6 @@
         "health research"
       ],
       "published": "2026-11-23T23:00:00.000Z"
-    },
-    {
-      "id": "1a965fa5cd865b8f",
-      "title": "Am I A Design Engineer?",
-      "source": "Jim Nielsen’s Blog",
-      "source_url": "https://blog.jim-nielsen.com/",
-      "url": "https://blog.jim-nielsen.com/2026/am-i-a-design-engineer/",
-      "pacer": "C",
-      "keywords": [
-        "Design Engineer",
-        "Product Design",
-        "Human-Computer Interaction",
-        "Engineering",
-        "UX Design"
-      ],
-      "published": "2026-11-23T19:00:00.000Z"
     },
     {
       "id": "518c7440f89942de",
@@ -2207,38 +2255,6 @@
         "Business Strategy"
       ],
       "published": "2026-11-15T22:15:04.000Z"
-    },
-    {
-      "id": "96d3fb6520e02075",
-      "title": "ASI as a Black Box",
-      "source": "Fernando Borretti",
-      "source_url": "https://borretti.me/",
-      "url": "https://borretti.me/article/asi-as-a-black-box",
-      "pacer": "C",
-      "keywords": [
-        "ASI",
-        "Artificial Superintelligence",
-        "Black Box",
-        "AI Theory",
-        "Future of AI"
-      ],
-      "published": "2026-11-15T13:00:00.000Z"
-    },
-    {
-      "id": "1272e13dfcfeeb33",
-      "title": "Ops needs friction",
-      "source": "Jeff Geerling",
-      "source_url": "https://www.jeffgeerling.com/",
-      "url": "https://www.jeffgeerling.com/blog/2026/ops-needs-friction/",
-      "pacer": "C",
-      "keywords": [
-        "Ops",
-        "Infrastructure",
-        "System Outage",
-        "Software Development",
-        "Mindset"
-      ],
-      "published": "2026-11-14T16:30:00.000Z"
     },
     {
       "id": "871dcd62b26f214c",
@@ -3215,22 +3231,6 @@
         "development"
       ],
       "published": "2026-10-07T00:00:00.000Z"
-    },
-    {
-      "id": "7d6539f3c7dc7e52",
-      "title": "We are going to kill “unalive”",
-      "source": "Anil Dash",
-      "source_url": "https://anildash.com/",
-      "url": "https://anildash.com/2026/10/06/kill-unalive/",
-      "pacer": "C",
-      "keywords": [
-        "algorithm",
-        "censorship",
-        "language",
-        "social media",
-        "internet culture"
-      ],
-      "published": "2026-10-06T00:00:00.000Z"
     },
     {
       "id": "528c78818480a208",
@@ -5275,6 +5275,16 @@
     }
   ],
   "links": [
+    {
+      "source": "1bbd1bbba6b6a80e",
+      "target": "8e1f3261dca77971",
+      "shared_keywords": [
+        "datasette",
+        "llama-cpp",
+        "llm"
+      ],
+      "strength": 0.6
+    },
     {
       "source": "11733bba3803af12",
       "target": "de05f18ead59c79f",
