@@ -1,6 +1,346 @@
 {
-  "last_updated": "2026-12-11T11:13:27.446Z",
+  "last_updated": "2026-12-12T11:34:12.363Z",
   "articles": [
+    {
+      "id": "94717face91dddf9",
+      "title": "Looking at IR is good, actually",
+      "url": "https://bernsteinbear.com/blog/looking-at-ir-is-good-actually/?utm_source=rss",
+      "source": "Max Bernstein's Blog",
+      "source_url": "https://bernsteinbear.com/",
+      "published": "2026-12-11T00:00:00.000Z",
+      "summary_en": "The author investigates whether idiomatic Ruby code is always faster than less common alternatives like 'true.equal?(x)'. By benchmarking different Ruby execution modes including YJIT and ZJIT, the post demonstrates that performance characteristics vary significantly depending on the interpreter. It highlights the importance of using data-driven analysis to verify performance assumptions in production code.",
+      "summary_zh": "作者探討了在 Ruby 中使用非慣用語法（如 true.equal?(x)）與常見慣用語法之間的效能差異。透過在不同的 Ruby 解譯器（包含 YJIT 與 ZJIT）環境下進行基準測試，文章展示了效能表現會因執行環境而異。這強調了在生產環境中，透過數據驗證效能假設的重要性。",
+      "keywords": [
+        "Ruby",
+        "Performance",
+        "Benchmarking",
+        "YJIT",
+        "Optimization"
+      ],
+      "pacer": "E",
+      "pacer_reason_en": "The article focuses on benchmarking different code implementations across various Ruby interpreters to provide evidence for performance claims.",
+      "pacer_reason_zh": "本文透過在多種 Ruby 解譯器中對不同程式碼實現進行基準測試，為效能主張提供實證數據。"
+    },
+    {
+      "id": "7beed60255fad8f6",
+      "title": "Building a UI machine",
+      "url": "https://danielwirtz.com/blog/building-a-ui-machine",
+      "source": "Blog – Daniel Wirtz",
+      "source_url": "https://danielwirtz.com/blog",
+      "published": "2026-12-10T00:00:00.000Z",
+      "summary_en": "This article explores the architectural principles and design patterns required to build a scalable and efficient user interface. It focuses on the systemic approach to UI development, emphasizing modularity and maintainability.",
+      "summary_zh": "本文探討了構建可擴展且高效的使用者介面所需之架構原則與設計模式。內容強調系統化的開發方法，並著重於模組化與可維護性。",
+      "keywords": [
+        "UI architecture",
+        "design patterns",
+        "software engineering",
+        "frontend development",
+        "scalability"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article focuses on conceptual architectural theories and design philosophies for UI development.",
+      "pacer_reason_zh": "本文側重於 UI 開發的架構理論與設計哲學等概念性內容。"
+    },
+    {
+      "id": "236da64a478cbd41",
+      "title": "re: Infecting",
+      "url": "https://blog.jim-nielsen.com/2026/re-infecting/",
+      "source": "Jim Nielsen’s Blog",
+      "source_url": "https://blog.jim-nielsen.com/",
+      "published": "2026-12-11T19:00:00.000Z",
+      "summary_en": "The article explores the concept of 'infecting' AI chatbots, where users avoid sharing trivial information to prevent the AI from incorrectly linking it to their long-term identity or preferences. It draws an analogy to human social interactions where a minor detail becomes a repetitive, annoying topic of conversation, highlighting concerns over agent memory management.",
+      "summary_zh": "本文探討了 AI 聊天機器人的「感染」概念，即使用者刻意避免在 AI 對話中透露瑣碎訊息，以免 AI 將其誤認為用戶的核心身分或偏好。作者以人類社交互動為類比，說明當 AI 錯誤地連結資訊時，會如何造成如同現實生活中被他人過度標籤化的困擾，強調了 AI 代理記憶管理的隱憂。",
+      "keywords": [
+        "AI",
+        "chatbot",
+        "memory",
+        "agents",
+        "human-computer interaction"
+      ],
+      "pacer": "A",
+      "pacer_reason_en": "The article primarily uses the analogy of social habits (pie-making and coworker interactions) to explain the potential pitfalls of AI memory persistence.",
+      "pacer_reason_zh": "本文主要透過製作派的興趣與職場互動等社會行為類比，來解釋 AI 記憶持久化可能帶來的潛在問題。"
+    },
+    {
+      "id": "4c3acd940c0f00d2",
+      "title": "This Week on The Analog Antiquarian",
+      "url": "https://www.filfre.net/2026/12/this-week-on-the-analog-antiquarian/",
+      "source": "The Digital Antiquarian",
+      "source_url": "https://www.filfre.net/",
+      "published": "2026-12-11T16:43:50.000Z",
+      "summary_en": "This article explores the history and development of the early video game 'The Two Gentlemen of Verona'. It provides context on the game's origins and its significance within the broader timeline of software history.",
+      "summary_zh": "本文探討了早期電子遊戲《維洛納二紳士》的歷史與發展。文章詳述了該遊戲的起源及其在軟體歷史長河中的重要性與意義。",
+      "keywords": [
+        "The Digital Antiquarian",
+        "The Two Gentlemen of Verona",
+        "Video Game History",
+        "Retro Gaming",
+        "Software History"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article functions as a historical explanation and exploration of a specific piece of software.",
+      "pacer_reason_zh": "本文旨在對特定軟體進行歷史性的說明與探討。"
+    },
+    {
+      "id": "dbb9e542b217eb62",
+      "title": "Photos, Ready-to-Link",
+      "url": "https://feed.tedium.co/link/15204/17568024/arkivism-public-domain-photos",
+      "source": "Tedium: The Dull Side of the Internet.",
+      "source_url": "https://tedium.co/",
+      "published": "2026-12-11T00:00:00.000Z",
+      "summary_en": "The article explores Arkivism, a new public-domain photo platform that emphasizes high-quality human curation and ease of use. It questions whether these human-centric values can effectively compete with the growing influx of AI-generated content.",
+      "summary_zh": "本文介紹了名為 Arkivism 的公共領域照片平台，強調透過優質的人工策展與簡便的操作流程來提升使用者體驗。文章探討了這種以人為本的模式，是否足以在充斥 AI 生成內容的環境中脫穎而出。",
+      "keywords": [
+        "Arkivism",
+        "public domain",
+        "photography",
+        "AI",
+        "curation"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article focuses on the conceptual discussion of human-curated platforms versus AI-generated content.",
+      "pacer_reason_zh": "本文探討了人工策展平台與 AI 生成內容之間的概念性差異與競爭關係。"
+    },
+    {
+      "id": "344e4e1d8aa51070",
+      "title": "This Week in Package Management: 12 December 2026",
+      "url": "https://nesbitt.io/2026/12/12/this-week-in-package-management.html",
+      "source": "Andrew Nesbitt",
+      "source_url": "https://nesbitt.io/",
+      "published": "2026-12-12T10:00:00.000Z",
+      "summary_en": "This report covers significant security vulnerabilities in the popular Python library orjson and a recent CI credential leak involving HashiCorp repositories. It outlines recommended mitigations, including library migration for orjson and credential rotation for HashiCorp users.",
+      "summary_zh": "本篇報導概述了 Python 套件 orjson 的重大安全漏洞，以及 HashiCorp 儲存庫發生的 CI 憑證外洩事件。文中建議開發者考慮更換套件並立即執行憑證輪替等緩解措施。",
+      "keywords": [
+        "package management",
+        "orjson",
+        "HashiCorp",
+        "vulnerability",
+        "security"
+      ],
+      "pacer": "R",
+      "pacer_reason_en": "The article serves as a curated news digest and reference list of recent developments in the software package management ecosystem.",
+      "pacer_reason_zh": "本文屬於新聞摘要與參考資料彙編，旨在整理軟體套件管理生態系統中的近期重要動態。"
+    },
+    {
+      "id": "ce7bc2762ef8ec13",
+      "title": "Package Management Devroom at FOSDEM 2027: Schedule Announced",
+      "url": "https://nesbitt.io/2026/12/11/package-management-devroom-at-fosdem-2027-schedule-announced.html",
+      "source": "Andrew Nesbitt",
+      "source_url": "https://nesbitt.io/",
+      "published": "2026-12-11T12:00:00.000Z",
+      "summary_en": "The FOSDEM 2027 Package Management devroom schedule has been announced, featuring nine talks focused on security, registry management, and executable formats. Topics include parser differentials in archives, security incident analysis for package registries, and automated quarantine systems for malware mitigation.",
+      "summary_zh": "FOSDEM 2027 軟體包管理開發室議程已公佈，涵蓋九場關於安全、登錄檔管理及執行檔格式的技術演講。內容重點包括解析器差異（parser differentials）帶來的安全風險、套件登錄檔的資安事故分析，以及自動化惡意軟體隔離機制。",
+      "keywords": [
+        "FOSDEM",
+        "Package Management",
+        "Cybersecurity",
+        "Devroom",
+        "Software Supply Chain"
+      ],
+      "pacer": "R",
+      "pacer_reason_en": "The content serves as an informational announcement and schedule reference for an upcoming conference track.",
+      "pacer_reason_zh": "本文作為即將到來的研討會議程公告，屬於活動資訊與參考性質的內容。"
+    },
+    {
+      "id": "13e449655692caef",
+      "title": "What happens when you set a local value on a XAML property that has a binding?",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20261210-00/?p=112942/",
+      "source": "The Old New Thing",
+      "source_url": "https://devblogs.microsoft.com/oldnewthing/",
+      "published": "2026-12-10T15:00:00.000Z",
+      "summary_en": "This article discusses the precedence rules in XAML property systems when a local value is applied to a property that already has an existing data binding. It notes that the specific behavior depends on the type of binding being used.",
+      "summary_zh": "本文討論了當 XAML 屬性已經存在資料繫結時，若額外設定本地值，屬性系統如何處理優先權的問題。文中指出具體行為取決於所使用的繫結類型。",
+      "keywords": [
+        "XAML",
+        "WPF",
+        "Data Binding",
+        "Dependency Property",
+        "Microsoft"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article explains the conceptual behavior of the XAML property system regarding value precedence.",
+      "pacer_reason_zh": "本文解釋了 XAML 屬性系統在數值優先權方面的概念性行為。"
+    },
+    {
+      "id": "1417da3a074b478c",
+      "title": "Simple Self-Sovereign OpenBadges (V3)",
+      "url": "https://shkspr.mobi/blog/2026/12/simple-self-sovereign-openbadges-v3/",
+      "source": "Terence Eden’s Blog",
+      "source_url": "https://shkspr.mobi/blog",
+      "published": "2026-12-11T12:34:23.000Z",
+      "summary_en": "This post provides a technical walkthrough for generating cryptographically signed OpenBadges V3 files with minimal dependencies. The author outlines the process of creating valid badge documents while noting current limitations regarding compatibility with digital wallet platforms like Credly.",
+      "summary_zh": "這篇文章提供了生成具有數位簽章的 OpenBadges V3 檔案的技術教學，強調以最少的外部依賴來完成。作者詳細說明了創建有效憑證文件的過程，並指出了目前該標準與 Credly 等數位錢包平台的相容性限制。",
+      "keywords": [
+        "OpenBadges",
+        "V3",
+        "Cryptography",
+        "Digital Credentials",
+        "Self-Sovereign"
+      ],
+      "pacer": "P",
+      "pacer_reason_en": "The article functions as a technical guide providing a step-by-step approach to generating signed badge documents.",
+      "pacer_reason_zh": "該文章作為技術指南，提供了生成數位簽章憑證文件的具體步驟與方法。"
+    },
+    {
+      "id": "13e5a54e36969e63",
+      "title": "uvx livereload is the easiest server for testing static HTML pages",
+      "url": "https://shkspr.mobi/blog/2026/12/uvx-livereload-is-the-easiest-server-for-testing-static-html-pages/",
+      "source": "Terence Eden’s Blog",
+      "source_url": "https://shkspr.mobi/blog",
+      "published": "2026-12-10T12:34:29.000Z",
+      "summary_en": "The article recommends using 'uvx' and the 'livereload' package as the simplest method for hosting and testing static HTML pages locally. By leveraging Astral's uv tool, users can execute Python utilities instantly without complex environment configurations.",
+      "summary_zh": "本文推薦使用 uvx 與 livereload 套件作為在本地端測試靜態 HTML 網頁的最簡單方式。透過 Astral 的 uv 工具，使用者無需進行複雜的環境設定，即可立即執行各種 Python 工具。",
+      "keywords": [
+        "uvx",
+        "livereload",
+        "Python",
+        "static site",
+        "web development"
+      ],
+      "pacer": "P",
+      "pacer_reason_en": "The post provides a practical, step-by-step recommendation for a specific workflow to set up a development server.",
+      "pacer_reason_zh": "文章針對架設開發伺服器的工作流程，提供了具體的實作建議與操作指引。"
+    },
+    {
+      "id": "43de4f57474c69f1",
+      "title": "Loud ",
+      "url": "https://idiallo.com/blog/loud",
+      "source": "Software and Tech stories from an Insider - iDiallo.com",
+      "source_url": "https://idiallo.com/",
+      "published": "2026-12-11T19:00:00.000Z",
+      "summary_en": "The article critiques the trend of marketing 'AI' as a product, arguing that successful businesses use AI as an invisible tool rather than a selling point. It emphasizes that solving genuine business problems is more important than simply wrapping existing AI models in a superficial interface.",
+      "summary_zh": "本文批評了將「AI」作為產品進行行銷的趨勢，認為成功的企業應將 AI 視為隱形的工具，而非產品賣點。文章強調，解決實際的商業問題遠比單純在現有 AI 模型上包裝一層膚淺的介面更為重要。",
+      "keywords": [
+        "AI",
+        "Entrepreneurship",
+        "Product Development",
+        "Tech Marketing",
+        "Business Strategy"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article provides a conceptual critique and explanation of the current AI product landscape, distinguishing between superficial AI wrappers and substantive business utility.",
+      "pacer_reason_zh": "本文針對當前 AI 產品環境提供了概念性的評論與解析，區分了膚淺的 AI 外殼與實質的商業應用價值。"
+    },
+    {
+      "id": "351cb2b1df9c9017",
+      "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+      "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+      "source": "Krebs on Security",
+      "source_url": "https://krebsonsecurity.com/",
+      "published": "2026-12-11T13:07:34.000Z",
+      "summary_en": "The sanctioned cryptocurrency exchange Cryptomus is rebranding to 'Enigmoss' to evade international sanctions. It has adopted a decentralized, botnet-like infrastructure to quickly rotate domains and storefronts to avoid government takedowns.",
+      "summary_zh": "受制裁的加密貨幣交易所 Cryptomus 正更名為「Enigmoss」以規避國際制裁。該平台已採用類似殭屍網路的基礎架構，能夠快速更換網域與門面，藉此躲避政府的封鎖行動。",
+      "keywords": [
+        "Cryptomus",
+        "Enigmoss",
+        "Sanctions",
+        "Cybercrime",
+        "Cryptocurrency"
+      ],
+      "pacer": "E",
+      "pacer_reason_en": "The article reports on a specific case study of a cybercrime entity's behavior and tactical response to government sanctions.",
+      "pacer_reason_zh": "本文報導了網路犯罪實體因應政府制裁的行為與戰術調整之案例研究。"
+    },
+    {
+      "id": "921bd3f501f17f11",
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-11T23:52:35.000Z",
+      "summary_en": "This post introduces the datasette-graphql plugin, which enables GraphQL queries on SQLite databases via Datasette. It also highlights the integration with Datasette Agent, allowing users to leverage AI assistance for constructing complex queries.",
+      "summary_zh": "本文介紹了 datasette-graphql 外掛程式，該工具可讓使用者對 Datasette 中的 SQLite 資料庫執行 GraphQL 查詢。文章同時展示了與 Datasette Agent 的整合，並說明如何利用 AI 輔助來構建查詢指令。",
+      "keywords": [
+        "GraphQL",
+        "Datasette",
+        "SQLite",
+        "Datasette Agent",
+        "AI"
+      ],
+      "pacer": "P",
+      "pacer_reason_en": "The article functions as a tutorial and demonstration of how to implement and use a specific software plugin and AI tool.",
+      "pacer_reason_zh": "本文為特定軟體外掛與 AI 工具的使用教學與功能演示。"
+    },
+    {
+      "id": "ba4a52074ba01104",
+      "title": "GPT-6.3 Astra",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-11T22:30:41.000Z",
+      "summary_en": "Simon Willison examines OpenAI's release of GPT-6.3 Astra, highlighting its impressive performance benchmarks against competitors and its significantly improved cost-efficiency. The update also features expanded usage limits for subscribers and enhanced multimodal capabilities including audio, video, and persistent reasoning.",
+      "summary_zh": "Simon Willison 介紹了 OpenAI 發布的 GPT-6.3 Astra 模型，重點分析了其在基準測試中優於競爭對手的表現及其顯著提升的成本效益。此外，該更新還增加了訂閱用戶的使用額度，並強化了包括音訊、影片理解與持續推理在內的多模態功能。",
+      "keywords": [
+        "GPT-6.3 Astra",
+        "OpenAI",
+        "AI benchmarks",
+        "multimodal AI",
+        "LLM"
+      ],
+      "pacer": "E",
+      "pacer_reason_en": "The article focuses on comparing model performance benchmarks and cost-efficiency data between different AI models.",
+      "pacer_reason_zh": "本文內容聚焦於比較不同 AI 模型之間的效能基準測試數據與成本效益分析。"
+    },
+    {
+      "id": "ceabf40805ab1a5b",
+      "title": "datasette-graphql 3.2a0",
+      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-11T21:16:05.000Z",
+      "summary_en": "The datasette-graphql 3.2a0 release introduces optional integration with Datasette Agent, providing new tools to assist with composing and testing GraphQL queries. The update is further demonstrated in a recent accompanying video tutorial.",
+      "summary_zh": "datasette-graphql 3.2a0 版本發布，新增了與 Datasette Agent 的選用整合功能，為編寫與測試 GraphQL 查詢提供輔助工具。此更新已在作者最新的教學影片中進行演示。",
+      "keywords": [
+        "datasette",
+        "graphql",
+        "software release",
+        "datasette-agent",
+        "database"
+      ],
+      "pacer": "R",
+      "pacer_reason_en": "This is a software release announcement listing new features and linking to technical documentation and demonstrations.",
+      "pacer_reason_zh": "這是一篇軟體發布公告，列出了新功能並提供了相關技術文件與演示連結。"
+    },
+    {
+      "id": "4de274a6b19871d8",
+      "title": "Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
+      "url": "https://www.jeffgeerling.com/blog/2026/nanovna-dipstick-firmware/",
+      "source": "Jeff Geerling",
+      "source_url": "https://www.jeffgeerling.com/",
+      "published": "2026-12-11T21:10:00.000Z",
+      "summary_en": "Jeff Geerling discusses his struggle with the outdated and complex user interface of the NanoVNA-H4. He explores upgrading the device firmware to 'DipStick' to improve usability for tasks like antenna tuning and cable testing.",
+      "summary_zh": "Jeff Geerling 分享了他對 NanoVNA-H4 原始介面複雜且過時的挫折感。他探討了透過更新至 DipStick 韌體，以改善天線調校與電纜測試等功能的用戶體驗。",
+      "keywords": [
+        "NanoVNA",
+        "DipStick",
+        "Firmware",
+        "RF testing",
+        "UI design"
+      ],
+      "pacer": "P",
+      "pacer_reason_en": "The article focuses on the process of upgrading device firmware to improve user experience.",
+      "pacer_reason_zh": "本文重點在於設備韌體升級的流程，旨在改善用戶體驗。"
+    },
+    {
+      "id": "f878207815694a36",
+      "title": "Dragon Labs CR-8 8-channel SDR is great for RF experiments",
+      "url": "https://www.jeffgeerling.com/blog/2026/dragon-labs-cr8-sdr/",
+      "source": "Jeff Geerling",
+      "source_url": "https://www.jeffgeerling.com/",
+      "published": "2026-12-11T15:00:00.000Z",
+      "summary_en": "The Dragon Labs CR-8 is an 8-channel, phase-aligned Software Defined Radio (SDR) designed for advanced RF experiments like direction finding. The author recommends this specialized device for experienced users, while suggesting newcomers begin with a more affordable RTL-SDR starter kit.",
+      "summary_zh": "Dragon Labs CR-8 是一款八通道相位對齊軟體定義無線電（SDR），專為射頻方向定位及多元實驗設計。作者建議進階用戶選用此設備，新手則應從價格親民的 RTL-SDR 入門。",
+      "keywords": [
+        "SDR",
+        "Dragon Labs",
+        "RF",
+        "Software Defined Radio",
+        "CR-8"
+      ],
+      "pacer": "E",
+      "pacer_reason_en": "The post provides a hands-on assessment and testing of a specific hardware device, serving as a practical review/case study of the product.",
+      "pacer_reason_zh": "該文提供了特定硬體裝置的實際評測與測試經驗，屬於針對該產品的實務分析案例。"
+    },
     {
       "id": "5d293fcdd731a515",
       "title": "Portal is now generally available",

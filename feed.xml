@@ -4,8 +4,161 @@
     <title>Daily Digest</title>
     <link>https://YOUR_USERNAME.github.io/daily-digest</link>
     <description>Curated tech blog summaries, inspired by Andrej Karpathy's reading list</description>
-    <lastBuildDate>Fri, 11 Dec 2026 11:13:27 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 11:34:12 GMT</lastBuildDate>
     
+    <item>
+      <title>Looking at IR is good, actually</title>
+      <link>https://bernsteinbear.com/blog/looking-at-ir-is-good-actually/?utm_source=rss</link>
+      <guid>https://bernsteinbear.com/blog/looking-at-ir-is-good-actually/?utm_source=rss</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://bernsteinbear.com/">Max Bernstein's Blog</source>
+      <description>The author investigates whether idiomatic Ruby code is always faster than less common alternatives like 'true.equal?(x)'. By benchmarking different Ruby execution modes including YJIT and ZJIT, the post demonstrates that performance characteristics vary significantly depending on the interpreter. It highlights the importance of using data-driven analysis to verify performance assumptions in production code.</description>
+    </item>
+
+    <item>
+      <title>Building a UI machine</title>
+      <link>https://danielwirtz.com/blog/building-a-ui-machine</link>
+      <guid>https://danielwirtz.com/blog/building-a-ui-machine</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://danielwirtz.com/blog">Blog – Daniel Wirtz</source>
+      <description>This article explores the architectural principles and design patterns required to build a scalable and efficient user interface. It focuses on the systemic approach to UI development, emphasizing modularity and maintainability.</description>
+    </item>
+
+    <item>
+      <title>re: Infecting</title>
+      <link>https://blog.jim-nielsen.com/2026/re-infecting/</link>
+      <guid>https://blog.jim-nielsen.com/2026/re-infecting/</guid>
+      <pubDate>Fri, 11 Dec 2026 19:00:00 GMT</pubDate>
+      <source url="https://blog.jim-nielsen.com/">Jim Nielsen’s Blog</source>
+      <description>The article explores the concept of 'infecting' AI chatbots, where users avoid sharing trivial information to prevent the AI from incorrectly linking it to their long-term identity or preferences. It draws an analogy to human social interactions where a minor detail becomes a repetitive, annoying topic of conversation, highlighting concerns over agent memory management.</description>
+    </item>
+
+    <item>
+      <title>This Week on The Analog Antiquarian</title>
+      <link>https://www.filfre.net/2026/12/this-week-on-the-analog-antiquarian/</link>
+      <guid>https://www.filfre.net/2026/12/this-week-on-the-analog-antiquarian/</guid>
+      <pubDate>Fri, 11 Dec 2026 16:43:50 GMT</pubDate>
+      <source url="https://www.filfre.net/">The Digital Antiquarian</source>
+      <description>This article explores the history and development of the early video game 'The Two Gentlemen of Verona'. It provides context on the game's origins and its significance within the broader timeline of software history.</description>
+    </item>
+
+    <item>
+      <title>Photos, Ready-to-Link</title>
+      <link>https://feed.tedium.co/link/15204/17568024/arkivism-public-domain-photos</link>
+      <guid>https://feed.tedium.co/link/15204/17568024/arkivism-public-domain-photos</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://tedium.co/">Tedium: The Dull Side of the Internet.</source>
+      <description>The article explores Arkivism, a new public-domain photo platform that emphasizes high-quality human curation and ease of use. It questions whether these human-centric values can effectively compete with the growing influx of AI-generated content.</description>
+    </item>
+
+    <item>
+      <title>This Week in Package Management: 12 December 2026</title>
+      <link>https://nesbitt.io/2026/12/12/this-week-in-package-management.html</link>
+      <guid>https://nesbitt.io/2026/12/12/this-week-in-package-management.html</guid>
+      <pubDate>Sat, 12 Dec 2026 10:00:00 GMT</pubDate>
+      <source url="https://nesbitt.io/">Andrew Nesbitt</source>
+      <description>This report covers significant security vulnerabilities in the popular Python library orjson and a recent CI credential leak involving HashiCorp repositories. It outlines recommended mitigations, including library migration for orjson and credential rotation for HashiCorp users.</description>
+    </item>
+
+    <item>
+      <title>Package Management Devroom at FOSDEM 2027: Schedule Announced</title>
+      <link>https://nesbitt.io/2026/12/11/package-management-devroom-at-fosdem-2027-schedule-announced.html</link>
+      <guid>https://nesbitt.io/2026/12/11/package-management-devroom-at-fosdem-2027-schedule-announced.html</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+      <source url="https://nesbitt.io/">Andrew Nesbitt</source>
+      <description>The FOSDEM 2027 Package Management devroom schedule has been announced, featuring nine talks focused on security, registry management, and executable formats. Topics include parser differentials in archives, security incident analysis for package registries, and automated quarantine systems for malware mitigation.</description>
+    </item>
+
+    <item>
+      <title>What happens when you set a local value on a XAML property that has a binding?</title>
+      <link>https://devblogs.microsoft.com/oldnewthing/20261210-00/?p=112942/</link>
+      <guid>https://devblogs.microsoft.com/oldnewthing/20261210-00/?p=112942/</guid>
+      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
+      <source url="https://devblogs.microsoft.com/oldnewthing/">The Old New Thing</source>
+      <description>This article discusses the precedence rules in XAML property systems when a local value is applied to a property that already has an existing data binding. It notes that the specific behavior depends on the type of binding being used.</description>
+    </item>
+
+    <item>
+      <title>Simple Self-Sovereign OpenBadges (V3)</title>
+      <link>https://shkspr.mobi/blog/2026/12/simple-self-sovereign-openbadges-v3/</link>
+      <guid>https://shkspr.mobi/blog/2026/12/simple-self-sovereign-openbadges-v3/</guid>
+      <pubDate>Fri, 11 Dec 2026 12:34:23 GMT</pubDate>
+      <source url="https://shkspr.mobi/blog">Terence Eden’s Blog</source>
+      <description>This post provides a technical walkthrough for generating cryptographically signed OpenBadges V3 files with minimal dependencies. The author outlines the process of creating valid badge documents while noting current limitations regarding compatibility with digital wallet platforms like Credly.</description>
+    </item>
+
+    <item>
+      <title>uvx livereload is the easiest server for testing static HTML pages</title>
+      <link>https://shkspr.mobi/blog/2026/12/uvx-livereload-is-the-easiest-server-for-testing-static-html-pages/</link>
+      <guid>https://shkspr.mobi/blog/2026/12/uvx-livereload-is-the-easiest-server-for-testing-static-html-pages/</guid>
+      <pubDate>Thu, 10 Dec 2026 12:34:29 GMT</pubDate>
+      <source url="https://shkspr.mobi/blog">Terence Eden’s Blog</source>
+      <description>The article recommends using 'uvx' and the 'livereload' package as the simplest method for hosting and testing static HTML pages locally. By leveraging Astral's uv tool, users can execute Python utilities instantly without complex environment configurations.</description>
+    </item>
+
+    <item>
+      <title>Loud </title>
+      <link>https://idiallo.com/blog/loud</link>
+      <guid>https://idiallo.com/blog/loud</guid>
+      <pubDate>Fri, 11 Dec 2026 19:00:00 GMT</pubDate>
+      <source url="https://idiallo.com/">Software and Tech stories from an Insider - iDiallo.com</source>
+      <description>The article critiques the trend of marketing 'AI' as a product, arguing that successful businesses use AI as an invisible tool rather than a selling point. It emphasizes that solving genuine business problems is more important than simply wrapping existing AI models in a superficial interface.</description>
+    </item>
+
+    <item>
+      <title>Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model</title>
+      <link>https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/</link>
+      <guid>https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/</guid>
+      <pubDate>Fri, 11 Dec 2026 13:07:34 GMT</pubDate>
+      <source url="https://krebsonsecurity.com/">Krebs on Security</source>
+      <description>The sanctioned cryptocurrency exchange Cryptomus is rebranding to 'Enigmoss' to evade international sanctions. It has adopted a decentralized, botnet-like infrastructure to quickly rotate domains and storefronts to avoid government takedowns.</description>
+    </item>
+
+    <item>
+      <title>Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)</title>
+      <link>https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/</link>
+      <guid>https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/</guid>
+      <pubDate>Fri, 11 Dec 2026 23:52:35 GMT</pubDate>
+      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
+      <description>This post introduces the datasette-graphql plugin, which enables GraphQL queries on SQLite databases via Datasette. It also highlights the integration with Datasette Agent, allowing users to leverage AI assistance for constructing complex queries.</description>
+    </item>
+
+    <item>
+      <title>GPT-6.3 Astra</title>
+      <link>https://simonwillison.net/2026/Dec/11/gpt-63-astra/</link>
+      <guid>https://simonwillison.net/2026/Dec/11/gpt-63-astra/</guid>
+      <pubDate>Fri, 11 Dec 2026 22:30:41 GMT</pubDate>
+      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
+      <description>Simon Willison examines OpenAI's release of GPT-6.3 Astra, highlighting its impressive performance benchmarks against competitors and its significantly improved cost-efficiency. The update also features expanded usage limits for subscribers and enhanced multimodal capabilities including audio, video, and persistent reasoning.</description>
+    </item>
+
+    <item>
+      <title>datasette-graphql 3.2a0</title>
+      <link>https://simonwillison.net/2026/Dec/11/datasette-graphql/</link>
+      <guid>https://simonwillison.net/2026/Dec/11/datasette-graphql/</guid>
+      <pubDate>Fri, 11 Dec 2026 21:16:05 GMT</pubDate>
+      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
+      <description>The datasette-graphql 3.2a0 release introduces optional integration with Datasette Agent, providing new tools to assist with composing and testing GraphQL queries. The update is further demonstrated in a recent accompanying video tutorial.</description>
+    </item>
+
+    <item>
+      <title>Flashing the NanoVNA DipStick Firmware for a modern VNA UI</title>
+      <link>https://www.jeffgeerling.com/blog/2026/nanovna-dipstick-firmware/</link>
+      <guid>https://www.jeffgeerling.com/blog/2026/nanovna-dipstick-firmware/</guid>
+      <pubDate>Fri, 11 Dec 2026 21:10:00 GMT</pubDate>
+      <source url="https://www.jeffgeerling.com/">Jeff Geerling</source>
+      <description>Jeff Geerling discusses his struggle with the outdated and complex user interface of the NanoVNA-H4. He explores upgrading the device firmware to 'DipStick' to improve usability for tasks like antenna tuning and cable testing.</description>
+    </item>
+
+    <item>
+      <title>Dragon Labs CR-8 8-channel SDR is great for RF experiments</title>
+      <link>https://www.jeffgeerling.com/blog/2026/dragon-labs-cr8-sdr/</link>
+      <guid>https://www.jeffgeerling.com/blog/2026/dragon-labs-cr8-sdr/</guid>
+      <pubDate>Fri, 11 Dec 2026 15:00:00 GMT</pubDate>
+      <source url="https://www.jeffgeerling.com/">Jeff Geerling</source>
+      <description>The Dragon Labs CR-8 is an 8-channel, phase-aligned Software Defined Radio (SDR) designed for advanced RF experiments like direction finding. The author recommends this specialized device for experienced users, while suggesting newcomers begin with a more affordable RTL-SDR starter kit.</description>
+    </item>
+
     <item>
       <title>Portal is now generally available</title>
       <link>https://keygen.sh/blog/portal-is-now-generally-available/</link>
@@ -751,159 +904,6 @@
       <pubDate>Fri, 04 Dec 2026 15:44:07 GMT</pubDate>
       <source url="https://www.johndcook.com/blog">John D. Cook</source>
       <description>This post provides a visual comparison of current cryptographic key sizes versus post-quantum alternatives by encoding them into QR codes. It highlights the significant increase in size requirements for post-quantum algorithms like ML-KEM-768 compared to traditional methods.</description>
-    </item>
-
-    <item>
-      <title>Conjugacy class sizes</title>
-      <link>https://www.johndcook.com/blog/2026/12/04/markel-s3/</link>
-      <guid>https://www.johndcook.com/blog/2026/12/04/markel-s3/</guid>
-      <pubDate>Fri, 04 Dec 2026 15:08:36 GMT</pubDate>
-      <source url="https://www.johndcook.com/blog">John D. Cook</source>
-      <description>This article explores the concept of conjugacy classes in group theory, defining the condition for two elements to be conjugate. It highlights how these classes behave in Abelian groups, where each element belongs to its own unique conjugacy class.</description>
-    </item>
-
-    <item>
-      <title>Fun fact: HTML DOM addEventListener discards duplicates</title>
-      <link>https://devblogs.microsoft.com/oldnewthing/20261204-32/?p=112926/</link>
-      <guid>https://devblogs.microsoft.com/oldnewthing/20261204-32/?p=112926/</guid>
-      <pubDate>Fri, 04 Dec 2026 15:00:32 GMT</pubDate>
-      <source url="https://devblogs.microsoft.com/oldnewthing/">The Old New Thing</source>
-      <description>This post explains a specific behavior of the HTML DOM's addEventListener method, noting that it automatically discards duplicate event listeners attached to the same target with the same parameters. It briefly touches on the implications of this behavior for developers who might want to register the same listener multiple times.</description>
-    </item>
-
-    <item>
-      <title>Gadget Review: Emergency Radio + Solar + Hand Crank = DAB376BT ★★★⯪☆</title>
-      <link>https://shkspr.mobi/blog/2026/12/gadget-review-emergency-radio-solar-hand-crank-dab376bt/</link>
-      <guid>https://shkspr.mobi/blog/2026/12/gadget-review-emergency-radio-solar-hand-crank-dab376bt/</guid>
-      <pubDate>Fri, 04 Dec 2026 12:34:11 GMT</pubDate>
-      <source url="https://shkspr.mobi/blog">Terence Eden’s Blog</source>
-      <description>This review evaluates the DAB376BT, an emergency radio equipped with solar charging, a hand crank, and a 5,000 mAh battery. The author assesses the practical utility of its multi-functional features for emergency preparedness.</description>
-    </item>
-
-    <item>
-      <title>Pluralistic: Regulating, fast and slow (04 Dec 2026)</title>
-      <link>https://pluralistic.net/2026/12/04/quick-fixes/</link>
-      <guid>https://pluralistic.net/2026/12/04/quick-fixes/</guid>
-      <pubDate>Fri, 04 Dec 2026 13:05:24 GMT</pubDate>
-      <source url="https://pluralistic.net/">Pluralistic: Daily links from Cory Doctorow</source>
-      <description>Cory Doctorow examines the decline of corporate discipline, arguing that both regulatory oversight and market competition have weakened. The article posits that modern corporations act with impunity because they have successfully neutralized the external constraints of legal enforcement and market rivalry.</description>
-    </item>
-
-    <item>
-      <title>Talk Python: Hello Python 3.15, now we can use 3.11</title>
-      <link>https://simonwillison.net/2026/Dec/4/talk-python/</link>
-      <guid>https://simonwillison.net/2026/Dec/4/talk-python/</guid>
-      <pubDate>Fri, 04 Dec 2026 23:54:46 GMT</pubDate>
-      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
-      <description>Simon Willison discusses his appearance on the Talk Python podcast, covering topics like Datasette Lite, his thoughts on Python version progression, and upcoming community initiatives. The episode also highlights the Python Software Foundation's annual fundraiser and the PyCon US 2027 call for proposals.</description>
-    </item>
-
-    <item>
-      <title>Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)</title>
-      <link>https://simonwillison.net/2026/Dec/4/datasette-lite/</link>
-      <guid>https://simonwillison.net/2026/Dec/4/datasette-lite/</guid>
-      <pubDate>Fri, 04 Dec 2026 23:34:10 GMT</pubDate>
-      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
-      <description>This post introduces Datasette Lite, a tool that runs the Datasette Python application directly in the browser using WebAssembly and Pyodide. It provides a video demonstration and showcases a practical example using squirrel census data to highlight browser-based data exploration.</description>
-    </item>
-
-    <item>
-      <title>November sponsors-only newsletter</title>
-      <link>https://simonwillison.net/2026/Dec/4/november/</link>
-      <guid>https://simonwillison.net/2026/Dec/4/november/</guid>
-      <pubDate>Fri, 04 Dec 2026 18:48:52 GMT</pubDate>
-      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
-      <description>Simon Willison has released his November sponsors-only newsletter, covering topics ranging from LLM inflection points and engineering impacts to specific model releases. The post provides access instructions for sponsors and highlights recent discussions on coding agents and AI developments.</description>
-    </item>
-
-    <item>
-      <title>The LessWrong House Style</title>
-      <link>https://borretti.me/article/the-lesswrong-house-style</link>
-      <guid>https://borretti.me/article/the-lesswrong-house-style</guid>
-      <pubDate>Thu, 03 Dec 2026 13:00:00 GMT</pubDate>
-      <source url="https://borretti.me/">Fernando Borretti</source>
-      <description>This post outlines the stylistic guidelines and intellectual norms associated with the LessWrong community. It details the expectations for clarity, truth-seeking, and specific formatting conventions used by its contributors.</description>
-    </item>
-
-    <item>
-      <title>Jensen Huang’s timeline may be falling apart</title>
-      <link>https://garymarcus.substack.com/p/jensen-huangs-timeline-may-be-falling</link>
-      <guid>https://garymarcus.substack.com/p/jensen-huangs-timeline-may-be-falling</guid>
-      <pubDate>Thu, 03 Dec 2026 17:07:36 GMT</pubDate>
-      <source url="https://garymarcus.substack.com/">Marcus on AI</source>
-      <description>Nvidia CEO Jensen Huang is currently facing intense scrutiny and direct questioning from both parties during a US Senate hearing. Senator Elizabeth Warren opened the session with a sharp confrontation, labeling the executive a liar.</description>
-    </item>
-
-    <item>
-      <title>Something appears to be rotten in the state of Nvidia</title>
-      <link>https://garymarcus.substack.com/p/something-appears-to-be-rotten-in</link>
-      <guid>https://garymarcus.substack.com/p/something-appears-to-be-rotten-in</guid>
-      <pubDate>Wed, 02 Dec 2026 16:44:23 GMT</pubDate>
-      <source url="https://garymarcus.substack.com/">Marcus on AI</source>
-      <description>The article discusses the ambiguity surrounding Nvidia's recent developments, suggesting a lack of transparency in the company's current state. It argues that stakeholders are unlikely to receive a complete or honest picture of the situation in the near future.</description>
-    </item>
-
-    <item>
-      <title>Generative AI’s “Total Addressable Profitable Market” remains low</title>
-      <link>https://garymarcus.substack.com/p/generative-ais-total-addressable</link>
-      <guid>https://garymarcus.substack.com/p/generative-ais-total-addressable</guid>
-      <pubDate>Tue, 01 Dec 2026 21:21:41 GMT</pubDate>
-      <source url="https://garymarcus.substack.com/">Marcus on AI</source>
-      <description>The article argues that despite the recent recovery in tech stocks, the actual profitability of generative AI remains limited. It suggests that high costs and uncertain monetization paths are keeping the 'Total Addressable Profitable Market' for AI lower than investor expectations.</description>
-    </item>
-
-    <item>
-      <title>Creating tables and data entry in Datasette (Datasette Advent Day 3)</title>
-      <link>https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/</link>
-      <guid>https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/</guid>
-      <pubDate>Thu, 03 Dec 2026 23:59:21 GMT</pubDate>
-      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
-      <description>This guide demonstrates how to create tables, manage data entry, and define relationships within Datasette. It also highlights the new 'label column' feature and provides a practical command for launching the application with necessary administrative permissions.</description>
-    </item>
-
-    <item>
-      <title>datasette-graphql 3.1a0</title>
-      <link>https://simonwillison.net/2026/Dec/3/datasette-graphql/</link>
-      <guid>https://simonwillison.net/2026/Dec/3/datasette-graphql/</guid>
-      <pubDate>Thu, 03 Dec 2026 19:04:57 GMT</pubDate>
-      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
-      <description>The datasette-graphql 3.1a0 release introduces support for authenticated GraphQL queries based on the current actor and upgrades the bundled GraphiQL library to 4.1.2. These updates improve compatibility with base URLs, including within Datasette Lite, enabling easier sharing of interactive live query demos.</description>
-    </item>
-
-    <item>
-      <title>AI mathematics does not rely on brute force</title>
-      <link>https://seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/</link>
-      <guid>https://seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <source url="https://seangoedecke.com">seangoedecke.com RSS feed</source>
-      <description>This article challenges the notion that artificial intelligence relies solely on computational brute force to solve mathematical problems. It suggests that AI can utilize logical structures and mathematical intuition to achieve results more efficiently.</description>
-    </item>
-
-    <item>
-      <title>Anthropic &amp; OpenAI should release their secret internal models</title>
-      <link>https://www.dwarkesh.com/p/no-internal-external-gap</link>
-      <guid>https://www.dwarkesh.com/p/no-internal-external-gap</guid>
-      <pubDate>Wed, 02 Dec 2026 19:23:03 GMT</pubDate>
-      <source url="https://www.dwarkesh.com/">Dwarkesh Podcast</source>
-      <description>The article calls for increased transparency from leading AI labs like Anthropic and OpenAI by demanding the release of their internal models. It uses the rhetoric of historical political challenges to pressure leadership to open their development processes to the public.</description>
-    </item>
-
-    <item>
-      <title>Stable element ids in blog article lists</title>
-      <link>https://entropicthoughts.com/stable-element-ids-in-article-list</link>
-      <guid>https://entropicthoughts.com/stable-element-ids-in-article-list</guid>
-      <pubDate>Wed, 02 Dec 2026 23:00:00 GMT</pubDate>
-      <source url="https://entropicthoughts.com/">Entropic Thoughts</source>
-      <description>The author refactored a function used to generate their blog's tag-based article listing. By implementing stable custom IDs for both tags and individual articles within the site's Org-mode syntax tree, they improved site navigation and structure.</description>
-    </item>
-
-    <item>
-      <title>PURL and VERS in Practice</title>
-      <link>https://nesbitt.io/2026/12/03/purl-and-vers-in-practice.html</link>
-      <guid>https://nesbitt.io/2026/12/03/purl-and-vers-in-practice.html</guid>
-      <pubDate>Thu, 03 Dec 2026 11:00:00 GMT</pubDate>
-      <source url="https://nesbitt.io/">Andrew Nesbitt</source>
-      <description>The author discusses the practical challenges of maintaining Package URL (PURL) and VERS specifications across Ruby and Go ecosystems. He highlights how inconsistencies between package types, evolving specifications, and silent failures in data parsing create significant technical debt for developers.</description>
     </item>
   </channel>
 </rss>
