@@ -1,6 +1,118 @@
 {
   "nodes": [
     {
+      "id": "54b8622a547098b5",
+      "title": "Software bugs are socially constructed",
+      "source": "seangoedecke.com RSS feed",
+      "source_url": "https://seangoedecke.com",
+      "url": "https://seangoedecke.com/software-bugs-are-socially-constructed/",
+      "pacer": "C",
+      "keywords": [
+        "software engineering",
+        "philosophy of technology",
+        "social construction",
+        "debugging",
+        "software quality"
+      ],
+      "published": "2026-12-13T00:00:00.000Z"
+    },
+    {
+      "id": "809d5ea15c65ed5e",
+      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+      "pacer": "P",
+      "keywords": [
+        "Datasette",
+        "Bluesky",
+        "AT Protocol",
+        "Authentication",
+        "Permissions"
+      ],
+      "published": "2026-12-12T23:54:53.000Z"
+    },
+    {
+      "id": "4c67cf659ca71700",
+      "title": "datasette-auth-atproto 0.1",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+      "pacer": "P",
+      "keywords": [
+        "datasette",
+        "bluesky",
+        "at-protocol",
+        "authentication",
+        "plugin"
+      ],
+      "published": "2026-12-12T23:35:39.000Z"
+    },
+    {
+      "id": "7419c64033673197",
+      "title": "ERH and abc",
+      "source": "John D. Cook",
+      "source_url": "https://www.johndcook.com/blog",
+      "url": "https://www.johndcook.com/blog/2026/12/12/erh-and-abc/",
+      "pacer": "C",
+      "keywords": [
+        "OpenAI",
+        "ERH",
+        "abc conjecture",
+        "mathematics",
+        "John D. Cook"
+      ],
+      "published": "2026-12-12T22:50:46.000Z"
+    },
+    {
+      "id": "1ec07386e92e9fc0",
+      "title": "Pluralistic: The Darth Vader MBA enshittified Windows Solitaire (12 Dec 2026)",
+      "source": "Pluralistic: Daily links from Cory Doctorow",
+      "source_url": "https://pluralistic.net/",
+      "url": "https://pluralistic.net/2026/12/12/vaderism/",
+      "pacer": "C",
+      "keywords": [
+        "trusted computing",
+        "enshittification",
+        "Cory Doctorow",
+        "digital rights",
+        "software control"
+      ],
+      "published": "2026-12-12T19:01:54.000Z"
+    },
+    {
+      "id": "cd448a46d51a5117",
+      "title": "Reading List 12/12/26",
+      "source": "Construction Physics",
+      "source_url": "https://www.construction-physics.com/",
+      "url": "https://www.construction-physics.com/p/reading-list-121226",
+      "pacer": "R",
+      "keywords": [
+        "Construction",
+        "Real Estate",
+        "Geopolitics",
+        "Computing",
+        "Space Industry"
+      ],
+      "published": "2026-12-12T13:02:22.000Z"
+    },
+    {
+      "id": "fb76b47029ba23c3",
+      "title": "Book Review: 81 Jokes for the ZX-81 by Rob Manuel ★★★★★",
+      "source": "Terence Eden’s Blog",
+      "source_url": "https://shkspr.mobi/blog",
+      "url": "https://shkspr.mobi/blog/2026/12/book-review-81-jokes-for-the-zx-81-by-rob-manuel/",
+      "pacer": "A",
+      "keywords": [
+        "ZX-81",
+        "Rob Manuel",
+        "Book Review",
+        "Computer Art",
+        "Minimalism"
+      ],
+      "published": "2026-12-12T12:34:39.000Z"
+    },
+    {
       "id": "344e4e1d8aa51070",
       "title": "This Week in Package Management: 12 December 2026",
       "source": "Andrew Nesbitt",
@@ -15,6 +127,22 @@
         "security"
       ],
       "published": "2026-12-12T10:00:00.000Z"
+    },
+    {
+      "id": "7ca3e87ea2e61044",
+      "title": "Debugging Routers",
+      "source": "Armin Ronacher's Thoughts and Writings",
+      "source_url": "https://lucumr.pocoo.org/",
+      "url": "https://lucumr.pocoo.org/2026/12/12/debugging-routers/",
+      "pacer": "P",
+      "keywords": [
+        "debugging",
+        "networking",
+        "AI agent",
+        "router",
+        "troubleshooting"
+      ],
+      "published": "2026-12-12T00:00:00.000Z"
     },
     {
       "id": "921bd3f501f17f11",
@@ -209,22 +337,6 @@
       "published": "2026-12-11T10:45:00.000Z"
     },
     {
-      "id": "fb3cbca66bd377f5",
-      "title": "Unpatched critical vulnerabilities in orjson",
-      "source": "Simon Willison's Weblog",
-      "source_url": "http://simonwillison.net/",
-      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
-      "pacer": "P",
-      "keywords": [
-        "orjson",
-        "python",
-        "security",
-        "vulnerability",
-        "meteorjson"
-      ],
-      "published": "2026-12-11T08:30:19.000Z"
-    },
-    {
       "id": "94717face91dddf9",
       "title": "Looking at IR is good, actually",
       "source": "Max Bernstein's Blog",
@@ -271,22 +383,6 @@
         "development philosophy"
       ],
       "published": "2026-12-11T00:00:00.000Z"
-    },
-    {
-      "id": "97b2f7d623d70c5d",
-      "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
-      "source": "Simon Willison's Weblog",
-      "source_url": "http://simonwillison.net/",
-      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
-      "pacer": "P",
-      "keywords": [
-        "sqlite-utils",
-        "sqlite",
-        "database-migrations",
-        "schema",
-        "CLI"
-      ],
-      "published": "2026-12-10T23:29:13.000Z"
     },
     {
       "id": "64e98a081167a73b",
@@ -929,22 +1025,6 @@
       "published": "2026-12-07T15:00:00.000Z"
     },
     {
-      "id": "f388b5da9e500541",
-      "title": "Gadget Review: Smart Clock Pro Ultra - Mini WiFi Display ★★★★⯪",
-      "source": "Terence Eden’s Blog",
-      "source_url": "https://shkspr.mobi/blog",
-      "url": "https://shkspr.mobi/blog/2026/12/gadget-review-smart-clock-pro-ultra-mini-wifi-display/",
-      "pacer": "E",
-      "keywords": [
-        "smart clock",
-        "gadget review",
-        "wifi display",
-        "hardware hacking",
-        "aliexpress"
-      ],
-      "published": "2026-12-07T12:34:11.000Z"
-    },
-    {
       "id": "e704fac7043402f7",
       "title": "Pluralistic: Ben Hatke's \"Home/World\" (07 Dec 2026)",
       "source": "Pluralistic: Daily links from Cory Doctorow",
@@ -1023,22 +1103,6 @@
         "LLM"
       ],
       "published": "2026-12-06T23:35:11.000Z"
-    },
-    {
-      "id": "3c357328cf631185",
-      "title": "Goldilocks and Elliptic Curve Cryptography",
-      "source": "John D. Cook",
-      "source_url": "https://www.johndcook.com/blog",
-      "url": "https://www.johndcook.com/blog/2026/12/06/ed448/",
-      "pacer": "C",
-      "keywords": [
-        "ECC",
-        "Cryptography",
-        "Security",
-        "Encryption",
-        "Mathematics"
-      ],
-      "published": "2026-12-06T13:49:36.000Z"
     },
     {
       "id": "a463e15af1a75108",
@@ -1183,22 +1247,6 @@
         "event handling"
       ],
       "published": "2026-12-04T15:00:32.000Z"
-    },
-    {
-      "id": "56ba36c514f5eab3",
-      "title": "Pluralistic: Regulating, fast and slow (04 Dec 2026)",
-      "source": "Pluralistic: Daily links from Cory Doctorow",
-      "source_url": "https://pluralistic.net/",
-      "url": "https://pluralistic.net/2026/12/04/quick-fixes/",
-      "pacer": "C",
-      "keywords": [
-        "Corporate Accountability",
-        "Regulation",
-        "Market Competition",
-        "Cory Doctorow",
-        "Enshittification"
-      ],
-      "published": "2026-12-04T13:05:24.000Z"
     },
     {
       "id": "26edf30278d560a7",
@@ -1437,22 +1485,6 @@
         "critical thinking",
         "prompt engineering",
         "human-computer interaction"
-      ],
-      "published": "2026-12-01T00:00:00.000Z"
-    },
-    {
-      "id": "6fad819125387f17",
-      "title": "Just pick the smarter model",
-      "source": "seangoedecke.com RSS feed",
-      "source_url": "https://seangoedecke.com",
-      "url": "https://seangoedecke.com/just-pick-the-smarter-model/",
-      "pacer": "C",
-      "keywords": [
-        "AI models",
-        "LLM",
-        "model selection",
-        "artificial intelligence",
-        "tech strategy"
       ],
       "published": "2026-12-01T00:00:00.000Z"
     },
@@ -1759,22 +1791,6 @@
         "Python"
       ],
       "published": "2026-11-27T17:48:35.000Z"
-    },
-    {
-      "id": "1ffe5fcb932c0477",
-      "title": "The Invention Algorithm",
-      "source": "Construction Physics",
-      "source_url": "https://www.construction-physics.com/",
-      "url": "https://www.construction-physics.com/p/the-invention-algorithm",
-      "pacer": "C",
-      "keywords": [
-        "innovation",
-        "invention",
-        "search theory",
-        "technology",
-        "problem solving"
-      ],
-      "published": "2026-11-27T15:58:24.000Z"
     },
     {
       "id": "5852ef19247f3fa2",
@@ -3279,22 +3295,6 @@
         "development"
       ],
       "published": "2026-10-07T00:00:00.000Z"
-    },
-    {
-      "id": "528c78818480a208",
-      "title": "What is Codemode",
-      "source": "Armin Ronacher's Thoughts and Writings",
-      "source_url": "https://lucumr.pocoo.org/",
-      "url": "https://lucumr.pocoo.org/2026/10/6/codemode/",
-      "pacer": "C",
-      "keywords": [
-        "Codemode",
-        "MCP",
-        "LLM",
-        "CLI",
-        "Agent"
-      ],
-      "published": "2026-10-06T00:00:00.000Z"
     },
     {
       "id": "cbd7ea75fd5495be",
@@ -5307,16 +5307,6 @@
     }
   ],
   "links": [
-    {
-      "source": "344e4e1d8aa51070",
-      "target": "fb3cbca66bd377f5",
-      "shared_keywords": [
-        "orjson",
-        "security",
-        "vulnerability"
-      ],
-      "strength": 0.6
-    },
     {
       "source": "eeb5a17d37795287",
       "target": "f04f544815e94b79",
