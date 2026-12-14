@@ -4,8 +4,107 @@
     <title>Daily Digest</title>
     <link>https://YOUR_USERNAME.github.io/daily-digest</link>
     <description>Curated tech blog summaries, inspired by Andrej Karpathy's reading list</description>
-    <lastBuildDate>Sun, 13 Dec 2026 09:19:18 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 09:44:29 GMT</lastBuildDate>
     
+    <item>
+      <title>I Already Had OpenSSH</title>
+      <link>https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/</link>
+      <guid>https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/</guid>
+      <pubDate>Mon, 14 Dec 2026 08:30:00 GMT</pubDate>
+      <source url="https://it-notes.dragas.net/">IT Notes</source>
+      <description>The article explores the versatility of OpenSSH for tasks beyond standard remote login, such as accessing private web interfaces via SSH tunneling. It also praises the OpenBSD project's proactive security philosophy, which prioritizes hardening code before vulnerabilities are actively exploited.</description>
+    </item>
+
+    <item>
+      <title>A Brief History of Modern AI Systems</title>
+      <link>https://www.abortretry.fail/p/a-brief-history-of-modern-ai-systems</link>
+      <guid>https://www.abortretry.fail/p/a-brief-history-of-modern-ai-systems</guid>
+      <pubDate>Mon, 14 Dec 2026 03:24:44 GMT</pubDate>
+      <source url="https://www.abortretry.fail/">Abort Retry Fail</source>
+      <description>This article explores the origins of modern artificial intelligence, specifically focusing on Frank Rosenblatt's Perceptron. It examines how this early neural network model laid the foundational framework for contemporary machine learning architectures.</description>
+    </item>
+
+    <item>
+      <title>Rust needs to decentralize</title>
+      <link>https://jyn.dev/rust-needs-to-decentralize/</link>
+      <guid>https://jyn.dev/rust-needs-to-decentralize/</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://jyn.dev/">the website of jyn</source>
+      <description>The article critiques the Rust programming language's centralized structure, arguing that it creates stagnation similar to early GCC. The author advocates for decentralizing the ecosystem, noting that current progress is hampered by monolithic design and a slow pace of innovation.</description>
+    </item>
+
+    <item>
+      <title>Absorbing Friction For Others</title>
+      <link>https://blog.jim-nielsen.com/2026/absorbing-friction/</link>
+      <guid>https://blog.jim-nielsen.com/2026/absorbing-friction/</guid>
+      <pubDate>Sun, 13 Dec 2026 19:00:00 GMT</pubDate>
+      <source url="https://blog.jim-nielsen.com/">Jim Nielsen’s Blog</source>
+      <description>This post argues that good design is an invisible process of absorbing friction so that users do not have to encounter it. It emphasizes that great software is the result of designers choosing to endure complexity themselves to ensure a seamless experience for the end user.</description>
+    </item>
+
+    <item>
+      <title>Bound a function, bound its series coefficients</title>
+      <link>https://www.johndcook.com/blog/2026/12/13/krzyz/</link>
+      <guid>https://www.johndcook.com/blog/2026/12/13/krzyz/</guid>
+      <pubDate>Mon, 14 Dec 2026 01:32:00 GMT</pubDate>
+      <source url="https://www.johndcook.com/blog">John D. Cook</source>
+      <description>This post discusses a classic result in complex analysis regarding the relationship between the bounds of a holomorphic function on the unit disk and its Taylor series coefficients. It explores how constraining the magnitude of a function directly limits its coefficients, referencing specific mathematical theorems.</description>
+    </item>
+
+    <item>
+      <title>A Language For Nobody</title>
+      <link>https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/</link>
+      <guid>https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://lucumr.pocoo.org/">Armin Ronacher's Thoughts and Writings</source>
+      <description>The author discusses the rapid evolution of programming languages for AI agents, noting a shift from Go to Rust due to its verification capabilities. While Rust is increasingly used by agents to write safer code, its slow compilation and high disk usage have led to the creation of various experimental, alternative compiler projects.</description>
+    </item>
+
+    <item>
+      <title>Bullying works</title>
+      <link>https://xeiaso.net/blog/2026/bullying-works/</link>
+      <guid>https://xeiaso.net/blog/2026/bullying-works/</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://xeiaso.net/">Xe Iaso's blog</source>
+      <description>This article demonstrates how to use systemd slices to impose a memory limit on the Google Chrome browser. It provides a practical technical solution for users looking to constrain Chrome's resource consumption on Linux systems.</description>
+    </item>
+
+    <item>
+      <title>RSS to LinkedIn</title>
+      <link>https://shkspr.mobi/blog/2026/12/rss-to-linkedin/</link>
+      <guid>https://shkspr.mobi/blog/2026/12/rss-to-linkedin/</guid>
+      <pubDate>Sun, 13 Dec 2026 12:34:17 GMT</pubDate>
+      <source url="https://shkspr.mobi/blog">Terence Eden’s Blog</source>
+      <description>The author discusses the POSSE (Publish on your Own Site, Syndicate Elsewhere) philosophy for managing online content. The article explores how to bridge personal blogs with social platforms like LinkedIn to maintain ownership while maximizing reach.</description>
+    </item>
+
+    <item>
+      <title>shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)</title>
+      <link>https://simonwillison.net/2026/Dec/13/shot-scraper-video/</link>
+      <guid>https://simonwillison.net/2026/Dec/13/shot-scraper-video/</guid>
+      <pubDate>Sun, 13 Dec 2026 23:45:15 GMT</pubDate>
+      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
+      <description>This post introduces the 'shot-scraper video' command, a feature added to the shot-scraper CLI tool. It allows users to define a sequence of web interactions using a YAML format to automatically record videos of tasks performed by software agents.</description>
+    </item>
+
+    <item>
+      <title>GPT-6.3 Astra is a beast at video creation and 3D modeling</title>
+      <link>https://simonwillison.net/2026/Dec/13/astra-is-a-beast/</link>
+      <guid>https://simonwillison.net/2026/Dec/13/astra-is-a-beast/</guid>
+      <pubDate>Sun, 13 Dec 2026 22:16:51 GMT</pubDate>
+      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
+      <description>Simon Willison explores the capabilities of OpenAI's new GPT-6.3 Astra model in generating 2D and 3D animations. By analyzing experiment results, he explains that the model achieves these video outputs by combining its image generation tools with custom code execution.</description>
+    </item>
+
+    <item>
+      <title>AI cyberattacks will be good for software engineers</title>
+      <link>https://seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/</link>
+      <guid>https://seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://seangoedecke.com">seangoedecke.com RSS feed</source>
+      <description>This article explores the counterintuitive argument that the rise of AI-driven cyberattacks will ultimately benefit software engineers. It suggests that these threats will force a necessary evolution in security practices and engineering standards.</description>
+    </item>
+
     <item>
       <title>Reading List 12/12/26</title>
       <link>https://www.construction-physics.com/p/reading-list-121226</link>
@@ -805,105 +904,6 @@
       <pubDate>Sun, 06 Dec 2026 10:25:00 GMT</pubDate>
       <source url="https://berthub.eu/articles/">Bert Hubert's writings</source>
       <description>This article examines the conflict between the United States and the International Criminal Court (ICC) regarding arrest warrants for Israeli officials and actions in Afghanistan. The author questions Europe's commitment to international justice in light of recent US threats and sanctions against the court.</description>
-    </item>
-
-    <item>
-      <title>Final cheap Altera USB Blaster clones follow-up: where did their CPLD bitstream come from?</title>
-      <link>https://www.downtowndougbrown.com/2026/12/final-cheap-altera-usb-blaster-clones-follow-up-where-did-their-cpld-bitstream-come-from/</link>
-      <guid>https://www.downtowndougbrown.com/2026/12/final-cheap-altera-usb-blaster-clones-follow-up-where-did-their-cpld-bitstream-come-from/</guid>
-      <pubDate>Sun, 06 Dec 2026 23:35:11 GMT</pubDate>
-      <source url="https://www.downtowndougbrown.com/">Downtown Doug Brown</source>
-      <description>The author investigates the origins of CPLD bitstreams in inexpensive Altera USB Blaster clones using LLMs for reverse engineering. This process revealed potential GPL licensing violations within the firmware of these devices.</description>
-    </item>
-
-    <item>
-      <title>Six Years of Mathematics</title>
-      <link>https://susam.net/msc-maths.html</link>
-      <guid>https://susam.net/msc-maths.html</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-      <source url="https://susam.net/">Susam Pal</source>
-      <description>Susam Pal recounts his six-year journey completing a Master's in Mathematics at the Open University, culminating in a dissertation on algebraic graph theory. He shares his personal experience balancing rigorous coursework, including number theory and Galois theory, with discipline and academic perseverance.</description>
-    </item>
-
-    <item>
-      <title>Seeing Red</title>
-      <link>https://feed.tedium.co/link/15204/17559294/tedium-red-custom-cms-astro-platform</link>
-      <guid>https://feed.tedium.co/link/15204/17559294/tedium-red-custom-cms-astro-platform</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-      <source url="https://tedium.co/">Tedium: The Dull Side of the Internet.</source>
-      <description>The author details their decision to transition their collection of websites to a custom-built, Astro-based CMS. This shift aims to streamline the management of multiple disparate content sites through a unified, self-developed technical stack.</description>
-    </item>
-
-    <item>
-      <title>Goldilocks and Elliptic Curve Cryptography</title>
-      <link>https://www.johndcook.com/blog/2026/12/06/ed448/</link>
-      <guid>https://www.johndcook.com/blog/2026/12/06/ed448/</guid>
-      <pubDate>Sun, 06 Dec 2026 13:49:36 GMT</pubDate>
-      <source url="https://www.johndcook.com/blog">John D. Cook</source>
-      <description>This article discusses recent developments regarding the security level of elliptic curve cryptography (ECC). It notes a shift in understanding from the conventional n/2 bits of security to a potential n/3 bits, impacting how we assess cryptographic strength.</description>
-    </item>
-
-    <item>
-      <title>Every Book I Read in the Last Year</title>
-      <link>https://shkspr.mobi/blog/2026/12/every-book-i-read-in-the-last-year/</link>
-      <guid>https://shkspr.mobi/blog/2026/12/every-book-i-read-in-the-last-year/</guid>
-      <pubDate>Sun, 06 Dec 2026 12:34:21 GMT</pubDate>
-      <source url="https://shkspr.mobi/blog">Terence Eden’s Blog</source>
-      <description>The author reflects on reading 74 books over the past year, providing a breakdown of their reading habits and preferences. The post includes visual documentation of the book covers and statistical analysis of their reading distribution.</description>
-    </item>
-
-    <item>
-      <title>Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)</title>
-      <link>https://simonwillison.net/2026/Dec/6/datasette-apps/</link>
-      <guid>https://simonwillison.net/2026/Dec/6/datasette-apps/</guid>
-      <pubDate>Sun, 06 Dec 2026 21:40:29 GMT</pubDate>
-      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
-      <description>This post introduces Datasette Apps, a plugin that enables users to create custom HTML and JavaScript applications directly within Datasette. The author demonstrates the functionality by building a custom dashboard for iNaturalist sighting data.</description>
-    </item>
-
-    <item>
-      <title>Reading List 12/05/2026</title>
-      <link>https://www.construction-physics.com/p/reading-list-12052026</link>
-      <guid>https://www.construction-physics.com/p/reading-list-12052026</guid>
-      <pubDate>Sat, 05 Dec 2026 13:02:24 GMT</pubDate>
-      <source url="https://www.construction-physics.com/">Construction Physics</source>
-      <description>This post curates a diverse selection of current global news, covering legislative updates, demographic shifts, and significant industrial policy changes. It highlights critical developments in geopolitics and energy strategy affecting both the US and East Asia.</description>
-    </item>
-
-    <item>
-      <title>This Week in Package Management: 5 December 2026</title>
-      <link>https://nesbitt.io/2026/12/05/this-week-in-package-management.html</link>
-      <guid>https://nesbitt.io/2026/12/05/this-week-in-package-management.html</guid>
-      <pubDate>Sat, 05 Dec 2026 10:00:00 GMT</pubDate>
-      <source url="https://nesbitt.io/">Andrew Nesbitt</source>
-      <description>This roundup covers the latest updates in the package management ecosystem, highlighting critical security patches for mise, OpenTofu, and pixi. It also details significant feature releases for pnpm and the major package count growth in the new NixOS 26.11 'Zokor' release.</description>
-    </item>
-
-    <item>
-      <title>Cryptography rumors are getting more specific</title>
-      <link>https://www.johndcook.com/blog/2026/12/05/dlp-attack/</link>
-      <guid>https://www.johndcook.com/blog/2026/12/05/dlp-attack/</guid>
-      <pubDate>Sat, 05 Dec 2026 13:55:09 GMT</pubDate>
-      <source url="https://www.johndcook.com/blog">John D. Cook</source>
-      <description>The article discusses the recent shift in cryptographic rumors, moving from vague claims of broken encryption to more specific speculation about potential vulnerabilities in N-bit elliptic curve algorithms. It highlights the importance of distinguishing between unfounded fear and technical reports regarding cryptographic security.</description>
-    </item>
-
-    <item>
-      <title>Book Review: Be Funny or Die - How Comedy Works and Why It Matters by Joel Morris ★★★★☆</title>
-      <link>https://shkspr.mobi/blog/2026/12/book-review-be-funny-or-die-how-comedy-works-and-why-it-matters-by-joel-morris/</link>
-      <guid>https://shkspr.mobi/blog/2026/12/book-review-be-funny-or-die-how-comedy-works-and-why-it-matters-by-joel-morris/</guid>
-      <pubDate>Sat, 05 Dec 2026 12:34:17 GMT</pubDate>
-      <source url="https://shkspr.mobi/blog">Terence Eden’s Blog</source>
-      <description>This review evaluates Joel Morris's book on the mechanics and significance of comedy. It describes the text as a deep dive into the theoretical structure of humor, noting that while it offers analytical depth, it functions more as a study of comedy's components than a practical guide for aspiring writers.</description>
-    </item>
-
-    <item>
-      <title>Pluralistic: Californians have the legal right to bypass customer service chatbots (05 Dec 2026)</title>
-      <link>https://pluralistic.net/2026/12/05/thank-you-come-again/</link>
-      <guid>https://pluralistic.net/2026/12/05/thank-you-come-again/</guid>
-      <pubDate>Sat, 05 Dec 2026 14:24:20 GMT</pubDate>
-      <source url="https://pluralistic.net/">Pluralistic: Daily links from Cory Doctorow</source>
-      <description>Cory Doctorow argues that companies implement AI customer service chatbots as a form of attrition against customers, rather than to improve service. The post highlights that such tactics are primarily effective for companies with a captive audience, and notes that California law grants residents the right to bypass these automated systems.</description>
     </item>
   </channel>
 </rss>

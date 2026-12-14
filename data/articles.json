@@ -1,6 +1,226 @@
 {
-  "last_updated": "2026-12-13T09:19:18.473Z",
+  "last_updated": "2026-12-14T09:44:29.750Z",
   "articles": [
+    {
+      "id": "f5f41c1be094c66d",
+      "title": "I Already Had OpenSSH",
+      "url": "https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/",
+      "source": "IT Notes",
+      "source_url": "https://it-notes.dragas.net/",
+      "published": "2026-12-14T08:30:00.000Z",
+      "summary_en": "The article explores the versatility of OpenSSH for tasks beyond standard remote login, such as accessing private web interfaces via SSH tunneling. It also praises the OpenBSD project's proactive security philosophy, which prioritizes hardening code before vulnerabilities are actively exploited.",
+      "summary_zh": "本文探討了 OpenSSH 在遠端登入以外的實用價值，例如透過 SSH 通道存取伺服器私有的網頁介面。同時，作者也讚賞 OpenBSD 團隊主動式的安全理念，即在漏洞被利用前就先行修復潛在問題的防禦策略。",
+      "keywords": [
+        "OpenSSH",
+        "OpenBSD",
+        "SSH tunneling",
+        "Security",
+        "Network"
+      ],
+      "pacer": "P",
+      "pacer_reason_en": "The article provides a practical use-case demonstration of utilizing SSH for tunneling and secure remote management.",
+      "pacer_reason_zh": "本文展示了如何利用 SSH 進行隧道傳輸與遠端管理的實際應用案例。"
+    },
+    {
+      "id": "f95c27d3864091cd",
+      "title": "A Brief History of Modern AI Systems",
+      "url": "https://www.abortretry.fail/p/a-brief-history-of-modern-ai-systems",
+      "source": "Abort Retry Fail",
+      "source_url": "https://www.abortretry.fail/",
+      "published": "2026-12-14T03:24:44.000Z",
+      "summary_en": "This article explores the origins of modern artificial intelligence, specifically focusing on Frank Rosenblatt's Perceptron. It examines how this early neural network model laid the foundational framework for contemporary machine learning architectures.",
+      "summary_zh": "本文探討現代人工智慧的起源，特別聚焦於法蘭克·羅森布拉特（Frank Rosenblatt）所開發的感知器（Perceptron）。文章解析了此早期神經網絡模型如何為當代機器學習架構奠定基礎。",
+      "keywords": [
+        "AI History",
+        "Perceptron",
+        "Frank Rosenblatt",
+        "Machine Learning",
+        "Neural Networks"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article provides a conceptual explanation of historical AI development and the fundamental theories behind early neural networks.",
+      "pacer_reason_zh": "文章針對 AI 發展歷史以及早期神經網絡背後的基礎理論提供了概念性的解釋。"
+    },
+    {
+      "id": "895a7d965e81d044",
+      "title": "Rust needs to decentralize",
+      "url": "https://jyn.dev/rust-needs-to-decentralize/",
+      "source": "the website of jyn",
+      "source_url": "https://jyn.dev/",
+      "published": "2026-12-12T00:00:00.000Z",
+      "summary_en": "The article critiques the Rust programming language's centralized structure, arguing that it creates stagnation similar to early GCC. The author advocates for decentralizing the ecosystem, noting that current progress is hampered by monolithic design and a slow pace of innovation.",
+      "summary_zh": "本文批評 Rust 程式語言的中心化架構，認為這種結構導致了類似於早期 GCC 的停滯狀態。作者主張 Rust 生態系統需要去中心化，並指出目前的發展受限於單體式設計與緩慢的創新步調。",
+      "keywords": [
+        "Rust",
+        "decentralization",
+        "open source",
+        "software architecture",
+        "stagnation"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article provides a conceptual critique and analysis of Rust's organizational structure and its impact on the language's development.",
+      "pacer_reason_zh": "本文針對 Rust 的組織架構及其對語言發展的影響進行了概念性的評論與分析。"
+    },
+    {
+      "id": "8f11c2da09494dea",
+      "title": "Absorbing Friction For Others",
+      "url": "https://blog.jim-nielsen.com/2026/absorbing-friction/",
+      "source": "Jim Nielsen’s Blog",
+      "source_url": "https://blog.jim-nielsen.com/",
+      "published": "2026-12-13T19:00:00.000Z",
+      "summary_en": "This post argues that good design is an invisible process of absorbing friction so that users do not have to encounter it. It emphasizes that great software is the result of designers choosing to endure complexity themselves to ensure a seamless experience for the end user.",
+      "summary_zh": "這篇文章認為優秀的設計是一種隱形的過程，旨在吸收摩擦力，讓使用者不必感受到阻礙。文中強調，卓越的軟體是設計師願意承擔複雜性，以確保使用者能獲得流暢體驗的結果。",
+      "keywords": [
+        "UI design",
+        "UX design",
+        "friction",
+        "software development",
+        "usability"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article explores the conceptual philosophy behind the designer's role and the nature of high-quality interface design.",
+      "pacer_reason_zh": "這篇文章探討了設計師角色背後的概念哲學，以及高品質介面設計的本質。"
+    },
+    {
+      "id": "9d35743a556c5e15",
+      "title": "Bound a function, bound its series coefficients",
+      "url": "https://www.johndcook.com/blog/2026/12/13/krzyz/",
+      "source": "John D. Cook",
+      "source_url": "https://www.johndcook.com/blog",
+      "published": "2026-12-14T01:32:00.000Z",
+      "summary_en": "This post discusses a classic result in complex analysis regarding the relationship between the bounds of a holomorphic function on the unit disk and its Taylor series coefficients. It explores how constraining the magnitude of a function directly limits its coefficients, referencing specific mathematical theorems.",
+      "summary_zh": "本文探討了複分析中關於全純函數在單位圓盤上的界限與其泰勒級數係數之間的經典關係。文章說明了函數的模長限制如何直接決定了其級數係數的範圍，並引用了相關的數學定理。",
+      "keywords": [
+        "complex analysis",
+        "holomorphic functions",
+        "Taylor series",
+        "mathematics",
+        "Krzyż's theorem"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article explains a fundamental mathematical concept and the relationship between function bounds and series coefficients.",
+      "pacer_reason_zh": "本文旨在解釋基本的數學概念，並闡述函數界限與級數係數之間的理論關係。"
+    },
+    {
+      "id": "4a556f532d07338a",
+      "title": "A Language For Nobody",
+      "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+      "source": "Armin Ronacher's Thoughts and Writings",
+      "source_url": "https://lucumr.pocoo.org/",
+      "published": "2026-12-13T00:00:00.000Z",
+      "summary_en": "The author discusses the rapid evolution of programming languages for AI agents, noting a shift from Go to Rust due to its verification capabilities. While Rust is increasingly used by agents to write safer code, its slow compilation and high disk usage have led to the creation of various experimental, alternative compiler projects.",
+      "summary_zh": "作者探討了針對 AI 代理程式的程式語言發展，指出由於 Rust 的驗證優勢，業界已從 Go 轉向使用 Rust。儘管 Rust 能提升代碼安全性，但其編譯速度慢與磁碟佔用大的問題，促使開發者開始嘗試創建各種實驗性的編譯器分支。",
+      "keywords": [
+        "Rust",
+        "AI agents",
+        "programming languages",
+        "compilers",
+        "software engineering"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article provides a conceptual analysis of current trends in programming language usage for AI agents and the architectural challenges faced by the Rust ecosystem.",
+      "pacer_reason_zh": "本文針對 AI 代理程式的程式語言趨勢及 Rust 生態系統面臨的架構挑戰進行了概念性分析。"
+    },
+    {
+      "id": "82ade600dd1145db",
+      "title": "Bullying works",
+      "url": "https://xeiaso.net/blog/2026/bullying-works/",
+      "source": "Xe Iaso's blog",
+      "source_url": "https://xeiaso.net/",
+      "published": "2026-12-13T00:00:00.000Z",
+      "summary_en": "This article demonstrates how to use systemd slices to impose a memory limit on the Google Chrome browser. It provides a practical technical solution for users looking to constrain Chrome's resource consumption on Linux systems.",
+      "summary_zh": "本文介紹了如何利用 systemd slices 來限制 Google Chrome 瀏覽器的記憶體使用量。這為希望在 Linux 系統上控管瀏覽器資源佔用的用戶提供了一個實用的技術方案。",
+      "keywords": [
+        "Google Chrome",
+        "systemd",
+        "Linux",
+        "RAM",
+        "optimization"
+      ],
+      "pacer": "P",
+      "pacer_reason_en": "The article functions as a technical guide on how to configure systemd to limit application memory.",
+      "pacer_reason_zh": "本文作為一份技術指南，說明了如何設定 systemd 以限制應用程式的記憶體使用。"
+    },
+    {
+      "id": "1f4ad43d2542958e",
+      "title": "RSS to LinkedIn",
+      "url": "https://shkspr.mobi/blog/2026/12/rss-to-linkedin/",
+      "source": "Terence Eden’s Blog",
+      "source_url": "https://shkspr.mobi/blog",
+      "published": "2026-12-13T12:34:17.000Z",
+      "summary_en": "The author discusses the POSSE (Publish on your Own Site, Syndicate Elsewhere) philosophy for managing online content. The article explores how to bridge personal blogs with social platforms like LinkedIn to maintain ownership while maximizing reach.",
+      "summary_zh": "作者探討了 POSSE（在自己的網站發佈，並同步到其他地方）的概念，用於管理網路內容。文章介紹了如何將個人部落格與 LinkedIn 等社交平台串聯，在維持內容所有權的同時擴大觸及範圍。",
+      "keywords": [
+        "RSS",
+        "LinkedIn",
+        "POSSE",
+        "IndieWeb",
+        "content syndication"
+      ],
+      "pacer": "P",
+      "pacer_reason_en": "The post focuses on the technical workflow of syndicating RSS content to LinkedIn, functioning as a practical guide for site owners.",
+      "pacer_reason_zh": "本文側重於將 RSS 內容同步到 LinkedIn 的技術流程，屬於針對網站擁有者的實踐指南。"
+    },
+    {
+      "id": "c7705fb4ece042b3",
+      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-13T23:45:15.000Z",
+      "summary_en": "This post introduces the 'shot-scraper video' command, a feature added to the shot-scraper CLI tool. It allows users to define a sequence of web interactions using a YAML format to automatically record videos of tasks performed by software agents.",
+      "summary_zh": "本文介紹了 shot-scraper CLI 工具中新增的 'shot-scraper video' 指令。該功能允許使用者透過 YAML 格式定義網頁操作序列，進而自動錄製軟體代理執行任務的過程影片。",
+      "keywords": [
+        "shot-scraper",
+        "CLI",
+        "automation",
+        "video recording",
+        "YAML"
+      ],
+      "pacer": "P",
+      "pacer_reason_en": "The article explains how to use a specific command-line tool feature to perform tasks, functioning as a technical guide.",
+      "pacer_reason_zh": "本文說明如何使用特定的指令列工具功能來執行任務，屬於技術操作指南。"
+    },
+    {
+      "id": "e778e8e8502a35e8",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-13T22:16:51.000Z",
+      "summary_en": "Simon Willison explores the capabilities of OpenAI's new GPT-6.3 Astra model in generating 2D and 3D animations. By analyzing experiment results, he explains that the model achieves these video outputs by combining its image generation tools with custom code execution.",
+      "summary_zh": "Simon Willison 探討了 OpenAI 新款 GPT-6.3 Astra 模型在 2D 與 3D 動畫生成方面的強大能力。透過分析實驗結果，他解釋了該模型是結合了圖像生成工具與程式碼執行來完成影片創作的。",
+      "keywords": [
+        "GPT-6.3 Astra",
+        "OpenAI",
+        "AI Video",
+        "3D Modeling",
+        "Generative AI"
+      ],
+      "pacer": "E",
+      "pacer_reason_en": "The article focuses on empirical observations and analysis of the model's output from specific experiments.",
+      "pacer_reason_zh": "本文側重於對特定實驗結果的觀察與分析，屬於證據性內容。"
+    },
+    {
+      "id": "6a960424b57126e1",
+      "title": "AI cyberattacks will be good for software engineers",
+      "url": "https://seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/",
+      "source": "seangoedecke.com RSS feed",
+      "source_url": "https://seangoedecke.com",
+      "published": "2026-12-13T00:00:00.000Z",
+      "summary_en": "This article explores the counterintuitive argument that the rise of AI-driven cyberattacks will ultimately benefit software engineers. It suggests that these threats will force a necessary evolution in security practices and engineering standards.",
+      "summary_zh": "本文探討了一個反直覺的觀點，即 AI 驅動的網路攻擊浪潮最終將對軟體工程師產生正面影響。文章指出，這些威脅將迫使軟體安全實踐與工程標準進行必要的演進與升級。",
+      "keywords": [
+        "AI",
+        "cybersecurity",
+        "software engineering",
+        "tech trends",
+        "vulnerability"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article presents a conceptual argument about the long-term impact of AI on the software industry.",
+      "pacer_reason_zh": "本文針對 AI 對軟體產業的長期影響提出了概念性的論點。"
+    },
     {
       "id": "cd448a46d51a5117",
       "title": "Reading List 12/12/26",
