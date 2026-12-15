@@ -1,6 +1,326 @@
 {
-  "last_updated": "2026-12-14T09:44:29.750Z",
+  "last_updated": "2026-12-15T15:49:30.539Z",
   "articles": [
+    {
+      "id": "420cb118974bfd99",
+      "title": "Weekly Update 534: Live from Vienna, all the week’s data breaches",
+      "url": "https://www.troyhunt.com/weekly-update-534/",
+      "source": "Troy Hunt",
+      "source_url": "https://www.troyhunt.com/",
+      "published": "2026-12-15T13:15:56.000Z",
+      "summary_en": "This update covers the current unprecedented surge in global data breaches, with a specific focus on the significant impact currently facing Australia. Troy Hunt highlights the unusual frequency of these security incidents and discusses the context behind these widespread attacks.",
+      "summary_zh": "本週更新探討了全球資料外洩事件的空前激增，並特別關注澳洲近期面臨的嚴重影響。Troy Hunt 指出這些安全事件的頻率異常，並分析了這些大規模攻擊背後的脈絡。",
+      "keywords": [
+        "data breaches",
+        "cybersecurity",
+        "Australia",
+        "Troy Hunt",
+        "security incident"
+      ],
+      "pacer": "E",
+      "pacer_reason_en": "The content focuses on current trends and data regarding the frequency of security breaches.",
+      "pacer_reason_zh": "內容聚焦於目前資安外洩頻率的趨勢與數據分析。"
+    },
+    {
+      "id": "14f3fdab3fcb4efb",
+      "title": "What We Learned at the Lean Educator Conference",
+      "url": "https://steveblank.com/2026/12/14/what-we-learned-at-the-lean-educator-conference/",
+      "source": "Steve Blank",
+      "source_url": "https://steveblank.com/",
+      "published": "2026-12-14T14:00:10.000Z",
+      "summary_en": "Steve Blank reflects on the Lean Educator Conference, where international experts gathered to discuss the transformative impact of AI on entrepreneurship education. The event explored how AI is disrupting traditional teaching methods and the necessary adaptations for future curricula.",
+      "summary_zh": "Steve Blank 分享了精實創業教育者會議的洞察，匯集了國際專家共同探討 AI 對創業教育的深遠影響。會議重點討論了 AI 如何挑戰傳統教學模式，以及教育工作者應如何應對與調整課程。",
+      "keywords": [
+        "Lean LaunchPad",
+        "AI",
+        "Entrepreneurship Education",
+        "Steve Blank",
+        "Pedagogy"
+      ],
+      "pacer": "E",
+      "pacer_reason_en": "The article is based on the anecdotal evidence and outcomes gathered from an industry conference of educators.",
+      "pacer_reason_zh": "本文內容基於教育工作者產業會議中所收集的經驗性證據與觀察結果。"
+    },
+    {
+      "id": "908c7c37548eab37",
+      "title": "LLMs set alert thresholds",
+      "url": "https://entropicthoughts.com/llms-set-alert-thresholds",
+      "source": "Entropic Thoughts",
+      "source_url": "https://entropicthoughts.com/",
+      "published": "2026-12-14T23:00:00.000Z",
+      "summary_en": "The author investigates how to determine appropriate alert thresholds for system processes by leveraging LLMs. By providing historical execution data, the author evaluates the model's ability to balance sensitivity with a low false-positive rate.",
+      "summary_zh": "作者探討如何利用大型語言模型（LLM）來決定系統處理程序的警報閾值。透過提供歷史執行數據，作者評估了模型在維持低誤報率與系統靈敏度之間的平衡能力。",
+      "keywords": [
+        "LLM",
+        "alert thresholds",
+        "monitoring",
+        "system administration",
+        "data analysis"
+      ],
+      "pacer": "E",
+      "pacer_reason_en": "The article uses an experiment with LLM prompts and historical performance data to test and derive a practical system alert threshold.",
+      "pacer_reason_zh": "本文透過對 LLM 的提示詞實驗以及歷史效能數據，測試並推導出實用的系統警報閾值。"
+    },
+    {
+      "id": "8835fa7d5363f277",
+      "title": "Discrete logarithm for fields with odd characteristic",
+      "url": "https://www.johndcook.com/blog/2026/12/15/discrete-log-odd-characteristic/",
+      "source": "John D. Cook",
+      "source_url": "https://www.johndcook.com/blog",
+      "published": "2026-12-15T15:46:16.000Z",
+      "summary_en": "This post highlights recent advancements in algorithms for solving the discrete logarithm problem over finite fields. It specifically contrasts new methods developed for fields with characteristic 2 versus fields with odd prime characteristics.",
+      "summary_zh": "本文介紹了近期在解決有限域離散對數問題上取得的演算法進展。文中特別對比了針對特徵為 2 的有限域以及針對奇素數特徵域所開發的新方法。",
+      "keywords": [
+        "discrete logarithm",
+        "finite fields",
+        "cryptography",
+        "mathematics",
+        "algorithms"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The post provides a conceptual overview and update on developments in mathematical theory related to cryptography.",
+      "pacer_reason_zh": "本文提供了關於密碼學相關數學理論發展的概念性概述與更新。"
+    },
+    {
+      "id": "b7dc08b9e66e960c",
+      "title": "New sphere packing result",
+      "url": "https://www.johndcook.com/blog/2026/12/15/new-sphere-packing-result/",
+      "source": "John D. Cook",
+      "source_url": "https://www.johndcook.com/blog",
+      "published": "2026-12-15T15:03:44.000Z",
+      "summary_en": "A new research paper by Kevin Li claims that the best lattice sphere packing in four dimensions is also the globally optimal packing. This addresses a long-standing question regarding whether irregular, non-lattice packings could outperform lattice structures in certain dimensions.",
+      "summary_zh": "數學家 Kevin Li 的一篇新論文聲稱，四維空間中最佳的格點球體填充法實際上是全域最優解。此研究針對在特定維度中非格點填充是否能超越格點結構的長期問題提供了重要見解。",
+      "keywords": [
+        "sphere packing",
+        "mathematics",
+        "geometry",
+        "lattice",
+        "Kevin Li"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article explains a theoretical mathematical concept and a recent update to current knowledge in geometry.",
+      "pacer_reason_zh": "該文章解釋了數學理論概念以及幾何學領域知識的最新進展。"
+    },
+    {
+      "id": "15f25914b6cb8c1c",
+      "title": "Major Generalization of Fermat’s Theorem",
+      "url": "https://www.johndcook.com/blog/2026/12/15/beal-conjecture-proved/",
+      "source": "John D. Cook",
+      "source_url": "https://www.johndcook.com/blog",
+      "published": "2026-12-15T14:38:31.000Z",
+      "summary_en": "The article discusses a significant mathematical development where a paper from OpenAI proves a generalization of Fermat's Last Theorem, specifically addressing Beal's conjecture. It highlights that for the equation x^i + y^j = z^k, the integers x, y, and z must share a common prime factor when the exponents are three or greater.",
+      "summary_zh": "本文探討了一項重要的數學進展，即 OpenAI 近期發表的論文證明了費馬最後定理的一項推廣，特別是針對比爾猜想的論證。文章指出，當方程式 x^i + y^j = z^k 的指數大於或等於 3 時，x、y 和 z 三者必然擁有共同的質因數。",
+      "keywords": [
+        "Fermat's Last Theorem",
+        "Beal's Conjecture",
+        "Mathematics",
+        "Number Theory",
+        "OpenAI"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article explains a theoretical mathematical concept and the recent proof of a long-standing conjecture.",
+      "pacer_reason_zh": "本文解釋了數學理論概念，並介紹了近期對一項長期未解猜想的證明。"
+    },
+    {
+      "id": "1747448e162be7ad",
+      "title": "New discrete logarithm algorithm",
+      "url": "https://www.johndcook.com/blog/2026/12/14/binary-field-discrete-log/",
+      "source": "John D. Cook",
+      "source_url": "https://www.johndcook.com/blog",
+      "published": "2026-12-15T02:00:05.000Z",
+      "summary_en": "A new algorithm has been discovered for solving the discrete logarithm problem within fields of 2n elements in soft polynomial time. Despite the mathematical breakthrough, the author notes that this specific development does not pose a threat to modern cryptographic systems.",
+      "summary_zh": "數學界出現了一種能以軟多項式時間求解 2n 元素體中離散對數問題的新演算法。儘管這是一項數學上的突破，但作者指出該發現目前不會對現有的加密系統構成威脅。",
+      "keywords": [
+        "discrete logarithm",
+        "cryptography",
+        "algorithm",
+        "mathematics",
+        "field theory"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article explains a new mathematical concept and its implications for a specific theoretical domain.",
+      "pacer_reason_zh": "本文旨在解釋一項新的數學概念及其對相關理論領域的影響。"
+    },
+    {
+      "id": "3c817aab5ac281f9",
+      "title": "Asymptotic of Asymptotic Coefficients",
+      "url": "https://www.johndcook.com/blog/2026/12/14/log-gamma-coefficients/",
+      "source": "John D. Cook",
+      "source_url": "https://www.johndcook.com/blog",
+      "published": "2026-12-14T14:30:54.000Z",
+      "summary_en": "The author investigates the mathematical properties and asymptotic behavior of a sequence of denominators found in coefficients. By relating these values to Bernoulli numbers, the post explores the underlying structure of a specific numerical series.",
+      "summary_zh": "作者探討了一系列係數分母的數學屬性及其漸近行為。透過將這些數值與白努利數（Bernoulli numbers）連結，文章深入研究了特定數列背後的結構規律。",
+      "keywords": [
+        "asymptotics",
+        "Bernoulli numbers",
+        "mathematics",
+        "coefficients",
+        "number theory"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article explores a mathematical concept, explaining the relationship between specific numerical sequences and theoretical number theory components.",
+      "pacer_reason_zh": "本文探討數學概念，解釋了特定數列與數論理論組成部分之間的關係。"
+    },
+    {
+      "id": "18236e1bbaabaed1",
+      "title": "Feed readers have colossal screaming design issues",
+      "url": "https://dynomight.net/feed-readers/",
+      "source": "DYNOMIGHT",
+      "source_url": "https://dynomight.net/",
+      "published": "2026-12-14T00:00:00.000Z",
+      "summary_en": "The author explores why feed readers, despite being a superior way to curate content and avoid algorithmic manipulation, fail to gain mainstream adoption. The piece examines the inherent friction and poor user experience of current feed reader designs compared to other consumption methods.",
+      "summary_zh": "作者探討了為何儘管 RSS 閱讀器是過濾內容並避免演算法操縱的理想工具，卻始終無法普及。文章指出，現有的閱讀器設計存在顯著的門檻與糟糕的使用者體驗，導致大多數用戶最終選擇放棄。",
+      "keywords": [
+        "feed reader",
+        "RSS",
+        "media diet",
+        "content curation",
+        "internet design"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article is primarily conceptual, exploring the 'why' behind the failure of a specific technology and the philosophical aspects of media consumption.",
+      "pacer_reason_zh": "本文屬於概念性論述，主要探討特定技術失敗背後的成因以及媒體消費的哲學面向。"
+    },
+    {
+      "id": "e5601b0112068c73",
+      "title": "Gadget Review: Thermal Master's THOR ★★★★☆",
+      "url": "https://shkspr.mobi/blog/2026/12/gadget-review-thermal-masters-thor/",
+      "source": "Terence Eden’s Blog",
+      "source_url": "https://shkspr.mobi/blog",
+      "published": "2026-12-15T12:34:56.000Z",
+      "summary_en": "This blog post provides a hands-on review of the Thermal Master THOR thermal camera. The author highlights the device's substantial physical size, unique design, and includes a promotional discount code for readers.",
+      "summary_zh": "本文針對 Thermal Master THOR 熱成像儀進行了開箱評測。作者介紹了該設備巨大的外觀設計與隨附的專業攜行箱，並為讀者提供了專屬的折扣代碼。",
+      "keywords": [
+        "Thermal Master",
+        "THOR",
+        "Thermal Camera",
+        "Gadget Review",
+        "Tech"
+      ],
+      "pacer": "E",
+      "pacer_reason_en": "The article is an evaluative product review based on the author's hands-on experience with the specific hardware.",
+      "pacer_reason_zh": "本文是基於作者實際操作硬體後的產品評測與體驗心得。"
+    },
+    {
+      "id": "460b72585b0742cd",
+      "title": "Book Review: The Wizard of the Kremlin by Giuliano da Empoli ★★★☆☆",
+      "url": "https://shkspr.mobi/blog/2026/12/book-review-the-wizard-of-the-kremlin-by-giuliano-da-empoli/",
+      "source": "Terence Eden’s Blog",
+      "source_url": "https://shkspr.mobi/blog",
+      "published": "2026-12-14T12:34:44.000Z",
+      "summary_en": "The author reviews 'The Wizard of the Kremlin,' a novel exploring recent Russian history through a fictional perspective. While the book offers an entertaining narrative and attempts to justify Russian geopolitical behavior, the reviewer concludes that it falls short of its full potential.",
+      "summary_zh": "作者評論了小說《克里姆林宮的巫師》，這部作品透過虛構視角探討了俄羅斯的近代歷史。儘管故事內容具有娛樂性，並試圖合理化俄羅斯的政治行為，但評論者認為該書並未完全發揮其潛力。",
+      "keywords": [
+        "Book Review",
+        "Russia",
+        "Giuliano da Empoli",
+        "Fiction",
+        "Geopolitics"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The post provides an evaluative analysis and conceptual overview of a literary work.",
+      "pacer_reason_zh": "該文章針對文學作品進行了評估性分析與概念性概述。"
+    },
+    {
+      "id": "50fb57c5314af2ef",
+      "title": "Pluralistic: Daddy-Daughter podcast, 2026 edition (14 Dec 2026)",
+      "url": "https://pluralistic.net/2026/12/14/filial-piety-2/",
+      "source": "Pluralistic: Daily links from Cory Doctorow",
+      "source_url": "https://pluralistic.net/",
+      "published": "2026-12-14T15:54:20.000Z",
+      "summary_en": "Cory Doctorow reflects on his long-running tradition of recording an annual podcast with his daughter, which began in 2012. He describes the ritual as a sentimental 'time-series' that captures her growth and their evolving relationship over the years.",
+      "summary_zh": "柯里·多克托羅（Cory Doctorow）回顧了他自 2012 年起與女兒每年錄製播客的傳統。他將此視為一段記錄女兒成長與親子關係演變的情感「時間序列」。",
+      "keywords": [
+        "parenting",
+        "podcast",
+        "tradition",
+        "time-series",
+        "memoir"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article is a conceptual reflection on parenting and the documentation of personal growth over time.",
+      "pacer_reason_zh": "本文屬於對育兒經驗及個人成長歷程的概念性反思與敘述。"
+    },
+    {
+      "id": "3d130829cffe16e6",
+      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+      "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-14T23:52:55.000Z",
+      "summary_en": "This post introduces a new 'extract columns' feature for Datasette, which provides a user interface for refactoring denormalized tables into normalized structures with foreign keys. The feature leverages the existing sqlite-utils library to simplify data cleaning workflows.",
+      "summary_zh": "本文介紹了 Datasette 的新功能「提取欄位」，該功能提供使用者介面，將去正規化的資料表重構為包含外鍵的正規化結構。此功能運用了 sqlite-utils 函式庫，旨在簡化資料清理的工作流程。",
+      "keywords": [
+        "Datasette",
+        "sqlite-utils",
+        "data-refactoring",
+        "database",
+        "normalization"
+      ],
+      "pacer": "P",
+      "pacer_reason_en": "The article demonstrates how to use a specific new feature for database refactoring, serving as a tutorial for an upcoming tool update.",
+      "pacer_reason_zh": "本文展示了如何使用特定的新功能進行資料庫重構，作為工具更新的教學指南。"
+    },
+    {
+      "id": "bd333cb29006a72d",
+      "title": "Quoting Sarah Drasner",
+      "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-14T23:01:10.000Z",
+      "summary_en": "Sarah Drasner argues that the integration of AI has reduced the technical barriers to using WebAssembly, making it more accessible for smaller teams. She suggests that developers should re-evaluate WebAssembly for use cases like sandboxing, plugin systems, and edge computing.",
+      "summary_zh": "Sarah Drasner 指出人工智慧的整合降低了使用 WebAssembly 的技術門檻，使其對小型團隊更具可行性。她建議開發者應重新評估 WebAssembly 在沙盒環境、插件系統及邊緣運算等領域的應用潛力。",
+      "keywords": [
+        "WebAssembly",
+        "WASM",
+        "AI",
+        "sandboxing",
+        "edge computing"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The post discusses the shifting conceptual landscape of WebAssembly's utility in the age of AI, rather than providing a tutorial or raw data.",
+      "pacer_reason_zh": "本文探討 AI 時代下 WebAssembly 應用價值轉變的觀念，而非提供操作教學或原始數據。"
+    },
+    {
+      "id": "b578db562ab91744",
+      "title": "sqlite-utils 4.4",
+      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-14T22:41:58.000Z",
+      "summary_en": "The sqlite-utils 4.4 release introduces a new before_swap callback for the table.transform() and table.extract() methods. This feature allows developers to inspect or modify a replacement table before it swaps with the original, addressing specific edge cases in database refactoring.",
+      "summary_zh": "sqlite-utils 4.4 版本為 table.transform() 和 table.extract() 方法引入了 before_swap 回調功能。此功能允許開發者在替換表與原始表交換前，對其進行檢查或修改，以解決資料庫重構中的特殊需求。",
+      "keywords": [
+        "sqlite-utils",
+        "python",
+        "sqlite",
+        "database",
+        "software release"
+      ],
+      "pacer": "R",
+      "pacer_reason_en": "The content serves as a release note documenting updates and new feature specifications for a software library.",
+      "pacer_reason_zh": "本文內容為軟體發布說明，記錄了軟體函式庫的更新項目與新功能規格。"
+    },
+    {
+      "id": "fd959265dffa2415",
+      "title": "The Xserve RAID Battery Module has an iBook G3 battery inside",
+      "url": "https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/",
+      "source": "Jeff Geerling",
+      "source_url": "https://www.jeffgeerling.com/",
+      "published": "2026-12-14T22:47:00.000Z",
+      "summary_en": "Jeff Geerling documents his acquisition and partial restoration of an Xserve RAID system, revealing that the internal battery module shares parts with an iBook G3 battery. He shares his experience troubleshooting hardware errors and replacing faulty components.",
+      "summary_zh": "Jeff Geerling 記錄了他收購並部分修復 Xserve RAID 系統的過程，並揭露該系統的電池模組內部零件與 iBook G3 電池相同。他分享了排除硬體錯誤及更換損壞組件的實作經驗。",
+      "keywords": [
+        "Xserve RAID",
+        "Jeff Geerling",
+        "Retro Computing",
+        "Apple Hardware",
+        "Battery"
+      ],
+      "pacer": "E",
+      "pacer_reason_en": "The content serves as a hands-on case study documenting the restoration of specific vintage hardware.",
+      "pacer_reason_zh": "此內容作為實作案例研究，記錄了特定復古硬體的修復過程。"
+    },
     {
       "id": "f5f41c1be094c66d",
       "title": "I Already Had OpenSSH",

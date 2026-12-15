@@ -1,6 +1,246 @@
 {
   "nodes": [
     {
+      "id": "8835fa7d5363f277",
+      "title": "Discrete logarithm for fields with odd characteristic",
+      "source": "John D. Cook",
+      "source_url": "https://www.johndcook.com/blog",
+      "url": "https://www.johndcook.com/blog/2026/12/15/discrete-log-odd-characteristic/",
+      "pacer": "C",
+      "keywords": [
+        "discrete logarithm",
+        "finite fields",
+        "cryptography",
+        "mathematics",
+        "algorithms"
+      ],
+      "published": "2026-12-15T15:46:16.000Z"
+    },
+    {
+      "id": "b7dc08b9e66e960c",
+      "title": "New sphere packing result",
+      "source": "John D. Cook",
+      "source_url": "https://www.johndcook.com/blog",
+      "url": "https://www.johndcook.com/blog/2026/12/15/new-sphere-packing-result/",
+      "pacer": "C",
+      "keywords": [
+        "sphere packing",
+        "mathematics",
+        "geometry",
+        "lattice",
+        "Kevin Li"
+      ],
+      "published": "2026-12-15T15:03:44.000Z"
+    },
+    {
+      "id": "15f25914b6cb8c1c",
+      "title": "Major Generalization of Fermat’s Theorem",
+      "source": "John D. Cook",
+      "source_url": "https://www.johndcook.com/blog",
+      "url": "https://www.johndcook.com/blog/2026/12/15/beal-conjecture-proved/",
+      "pacer": "C",
+      "keywords": [
+        "Fermat's Last Theorem",
+        "Beal's Conjecture",
+        "Mathematics",
+        "Number Theory",
+        "OpenAI"
+      ],
+      "published": "2026-12-15T14:38:31.000Z"
+    },
+    {
+      "id": "420cb118974bfd99",
+      "title": "Weekly Update 534: Live from Vienna, all the week’s data breaches",
+      "source": "Troy Hunt",
+      "source_url": "https://www.troyhunt.com/",
+      "url": "https://www.troyhunt.com/weekly-update-534/",
+      "pacer": "E",
+      "keywords": [
+        "data breaches",
+        "cybersecurity",
+        "Australia",
+        "Troy Hunt",
+        "security incident"
+      ],
+      "published": "2026-12-15T13:15:56.000Z"
+    },
+    {
+      "id": "e5601b0112068c73",
+      "title": "Gadget Review: Thermal Master's THOR ★★★★☆",
+      "source": "Terence Eden’s Blog",
+      "source_url": "https://shkspr.mobi/blog",
+      "url": "https://shkspr.mobi/blog/2026/12/gadget-review-thermal-masters-thor/",
+      "pacer": "E",
+      "keywords": [
+        "Thermal Master",
+        "THOR",
+        "Thermal Camera",
+        "Gadget Review",
+        "Tech"
+      ],
+      "published": "2026-12-15T12:34:56.000Z"
+    },
+    {
+      "id": "1747448e162be7ad",
+      "title": "New discrete logarithm algorithm",
+      "source": "John D. Cook",
+      "source_url": "https://www.johndcook.com/blog",
+      "url": "https://www.johndcook.com/blog/2026/12/14/binary-field-discrete-log/",
+      "pacer": "C",
+      "keywords": [
+        "discrete logarithm",
+        "cryptography",
+        "algorithm",
+        "mathematics",
+        "field theory"
+      ],
+      "published": "2026-12-15T02:00:05.000Z"
+    },
+    {
+      "id": "3d130829cffe16e6",
+      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+      "pacer": "P",
+      "keywords": [
+        "Datasette",
+        "sqlite-utils",
+        "data-refactoring",
+        "database",
+        "normalization"
+      ],
+      "published": "2026-12-14T23:52:55.000Z"
+    },
+    {
+      "id": "bd333cb29006a72d",
+      "title": "Quoting Sarah Drasner",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+      "pacer": "C",
+      "keywords": [
+        "WebAssembly",
+        "WASM",
+        "AI",
+        "sandboxing",
+        "edge computing"
+      ],
+      "published": "2026-12-14T23:01:10.000Z"
+    },
+    {
+      "id": "908c7c37548eab37",
+      "title": "LLMs set alert thresholds",
+      "source": "Entropic Thoughts",
+      "source_url": "https://entropicthoughts.com/",
+      "url": "https://entropicthoughts.com/llms-set-alert-thresholds",
+      "pacer": "E",
+      "keywords": [
+        "LLM",
+        "alert thresholds",
+        "monitoring",
+        "system administration",
+        "data analysis"
+      ],
+      "published": "2026-12-14T23:00:00.000Z"
+    },
+    {
+      "id": "fd959265dffa2415",
+      "title": "The Xserve RAID Battery Module has an iBook G3 battery inside",
+      "source": "Jeff Geerling",
+      "source_url": "https://www.jeffgeerling.com/",
+      "url": "https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/",
+      "pacer": "E",
+      "keywords": [
+        "Xserve RAID",
+        "Jeff Geerling",
+        "Retro Computing",
+        "Apple Hardware",
+        "Battery"
+      ],
+      "published": "2026-12-14T22:47:00.000Z"
+    },
+    {
+      "id": "b578db562ab91744",
+      "title": "sqlite-utils 4.4",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+      "pacer": "R",
+      "keywords": [
+        "sqlite-utils",
+        "python",
+        "sqlite",
+        "database",
+        "software release"
+      ],
+      "published": "2026-12-14T22:41:58.000Z"
+    },
+    {
+      "id": "50fb57c5314af2ef",
+      "title": "Pluralistic: Daddy-Daughter podcast, 2026 edition (14 Dec 2026)",
+      "source": "Pluralistic: Daily links from Cory Doctorow",
+      "source_url": "https://pluralistic.net/",
+      "url": "https://pluralistic.net/2026/12/14/filial-piety-2/",
+      "pacer": "C",
+      "keywords": [
+        "parenting",
+        "podcast",
+        "tradition",
+        "time-series",
+        "memoir"
+      ],
+      "published": "2026-12-14T15:54:20.000Z"
+    },
+    {
+      "id": "3c817aab5ac281f9",
+      "title": "Asymptotic of Asymptotic Coefficients",
+      "source": "John D. Cook",
+      "source_url": "https://www.johndcook.com/blog",
+      "url": "https://www.johndcook.com/blog/2026/12/14/log-gamma-coefficients/",
+      "pacer": "C",
+      "keywords": [
+        "asymptotics",
+        "Bernoulli numbers",
+        "mathematics",
+        "coefficients",
+        "number theory"
+      ],
+      "published": "2026-12-14T14:30:54.000Z"
+    },
+    {
+      "id": "14f3fdab3fcb4efb",
+      "title": "What We Learned at the Lean Educator Conference",
+      "source": "Steve Blank",
+      "source_url": "https://steveblank.com/",
+      "url": "https://steveblank.com/2026/12/14/what-we-learned-at-the-lean-educator-conference/",
+      "pacer": "E",
+      "keywords": [
+        "Lean LaunchPad",
+        "AI",
+        "Entrepreneurship Education",
+        "Steve Blank",
+        "Pedagogy"
+      ],
+      "published": "2026-12-14T14:00:10.000Z"
+    },
+    {
+      "id": "460b72585b0742cd",
+      "title": "Book Review: The Wizard of the Kremlin by Giuliano da Empoli ★★★☆☆",
+      "source": "Terence Eden’s Blog",
+      "source_url": "https://shkspr.mobi/blog",
+      "url": "https://shkspr.mobi/blog/2026/12/book-review-the-wizard-of-the-kremlin-by-giuliano-da-empoli/",
+      "pacer": "C",
+      "keywords": [
+        "Book Review",
+        "Russia",
+        "Giuliano da Empoli",
+        "Fiction",
+        "Geopolitics"
+      ],
+      "published": "2026-12-14T12:34:44.000Z"
+    },
+    {
       "id": "f5f41c1be094c66d",
       "title": "I Already Had OpenSSH",
       "source": "IT Notes",
@@ -33,20 +273,20 @@
       "published": "2026-12-14T03:24:44.000Z"
     },
     {
-      "id": "9d35743a556c5e15",
-      "title": "Bound a function, bound its series coefficients",
-      "source": "John D. Cook",
-      "source_url": "https://www.johndcook.com/blog",
-      "url": "https://www.johndcook.com/blog/2026/12/13/krzyz/",
+      "id": "18236e1bbaabaed1",
+      "title": "Feed readers have colossal screaming design issues",
+      "source": "DYNOMIGHT",
+      "source_url": "https://dynomight.net/",
+      "url": "https://dynomight.net/feed-readers/",
       "pacer": "C",
       "keywords": [
-        "complex analysis",
-        "holomorphic functions",
-        "Taylor series",
-        "mathematics",
-        "Krzyż's theorem"
+        "feed reader",
+        "RSS",
+        "media diet",
+        "content curation",
+        "internet design"
       ],
-      "published": "2026-12-14T01:32:00.000Z"
+      "published": "2026-12-14T00:00:00.000Z"
     },
     {
       "id": "c7705fb4ece042b3",
@@ -177,54 +417,6 @@
       "published": "2026-12-13T00:00:00.000Z"
     },
     {
-      "id": "809d5ea15c65ed5e",
-      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
-      "source": "Simon Willison's Weblog",
-      "source_url": "http://simonwillison.net/",
-      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
-      "pacer": "P",
-      "keywords": [
-        "Datasette",
-        "Bluesky",
-        "AT Protocol",
-        "Authentication",
-        "Permissions"
-      ],
-      "published": "2026-12-12T23:54:53.000Z"
-    },
-    {
-      "id": "4c67cf659ca71700",
-      "title": "datasette-auth-atproto 0.1",
-      "source": "Simon Willison's Weblog",
-      "source_url": "http://simonwillison.net/",
-      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
-      "pacer": "P",
-      "keywords": [
-        "datasette",
-        "bluesky",
-        "at-protocol",
-        "authentication",
-        "plugin"
-      ],
-      "published": "2026-12-12T23:35:39.000Z"
-    },
-    {
-      "id": "7419c64033673197",
-      "title": "ERH and abc",
-      "source": "John D. Cook",
-      "source_url": "https://www.johndcook.com/blog",
-      "url": "https://www.johndcook.com/blog/2026/12/12/erh-and-abc/",
-      "pacer": "C",
-      "keywords": [
-        "OpenAI",
-        "ERH",
-        "abc conjecture",
-        "mathematics",
-        "John D. Cook"
-      ],
-      "published": "2026-12-12T22:50:46.000Z"
-    },
-    {
       "id": "1ec07386e92e9fc0",
       "title": "Pluralistic: The Darth Vader MBA enshittified Windows Solitaire (12 Dec 2026)",
       "source": "Pluralistic: Daily links from Cory Doctorow",
@@ -319,22 +511,6 @@
         "troubleshooting"
       ],
       "published": "2026-12-12T00:00:00.000Z"
-    },
-    {
-      "id": "921bd3f501f17f11",
-      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
-      "source": "Simon Willison's Weblog",
-      "source_url": "http://simonwillison.net/",
-      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
-      "pacer": "P",
-      "keywords": [
-        "GraphQL",
-        "Datasette",
-        "SQLite",
-        "Datasette Agent",
-        "AI"
-      ],
-      "published": "2026-12-11T23:52:35.000Z"
     },
     {
       "id": "4de274a6b19871d8",
@@ -625,22 +801,6 @@
       "published": "2026-12-10T13:01:59.000Z"
     },
     {
-      "id": "13e5a54e36969e63",
-      "title": "uvx livereload is the easiest server for testing static HTML pages",
-      "source": "Terence Eden’s Blog",
-      "source_url": "https://shkspr.mobi/blog",
-      "url": "https://shkspr.mobi/blog/2026/12/uvx-livereload-is-the-easiest-server-for-testing-static-html-pages/",
-      "pacer": "P",
-      "keywords": [
-        "uvx",
-        "livereload",
-        "Python",
-        "static site",
-        "web development"
-      ],
-      "published": "2026-12-10T12:34:29.000Z"
-    },
-    {
       "id": "ce7152a2fd90515e",
       "title": "Pluralistic: Swindle or scam (10 Dec 2026)",
       "source": "Pluralistic: Daily links from Cory Doctorow",
@@ -721,38 +881,6 @@
       "published": "2026-12-09T19:00:00.000Z"
     },
     {
-      "id": "22eba877e83f9044",
-      "title": "Completing a partial finite projective plane",
-      "source": "John D. Cook",
-      "source_url": "https://www.johndcook.com/blog",
-      "url": "https://www.johndcook.com/blog/2026/12/09/finite-partial-plane/",
-      "pacer": "C",
-      "keywords": [
-        "combinatorics",
-        "projective plane",
-        "geometry",
-        "Erdős-Evans-Welsh",
-        "set theory"
-      ],
-      "published": "2026-12-09T16:18:24.000Z"
-    },
-    {
-      "id": "95f3e4951ad6cd89",
-      "title": "Permanents and Products",
-      "source": "John D. Cook",
-      "source_url": "https://www.johndcook.com/blog",
-      "url": "https://www.johndcook.com/blog/2026/12/09/permanents-and-products/",
-      "pacer": "C",
-      "keywords": [
-        "permanents",
-        "determinants",
-        "Oppenheim inequality",
-        "Hadamard product",
-        "matrix theory"
-      ],
-      "published": "2026-12-09T15:55:54.000Z"
-    },
-    {
       "id": "bd26655ee724faa3",
       "title": "Why was the undefined opcode fault defined as a fault rather than a trap?",
       "source": "The Old New Thing",
@@ -767,38 +895,6 @@
         "instruction set"
       ],
       "published": "2026-12-09T15:00:00.000Z"
-    },
-    {
-      "id": "97bfd94628e77af2",
-      "title": "Determinant, Permanent, Immanant",
-      "source": "John D. Cook",
-      "source_url": "https://www.johndcook.com/blog",
-      "url": "https://www.johndcook.com/blog/2026/12/09/determinant-permanent-immanant/",
-      "pacer": "C",
-      "keywords": [
-        "linear algebra",
-        "matrix",
-        "determinant",
-        "permanent",
-        "immanant"
-      ],
-      "published": "2026-12-09T13:59:50.000Z"
-    },
-    {
-      "id": "d9aba4a0af8b5070",
-      "title": "Simple Self-Sovereign OpenBadges (V2)",
-      "source": "Terence Eden’s Blog",
-      "source_url": "https://shkspr.mobi/blog",
-      "url": "https://shkspr.mobi/blog/2026/12/simple-self-sovereign-openbadges/",
-      "pacer": "P",
-      "keywords": [
-        "OpenBadges",
-        "Verifiable Claims",
-        "Self-Sovereign",
-        "Digital Badges",
-        "V2 Standard"
-      ],
-      "published": "2026-12-09T12:34:22.000Z"
     },
     {
       "id": "fb31d18a34d50fa1",
@@ -1279,22 +1375,6 @@
         "Static Site Generator"
       ],
       "published": "2026-12-06T00:00:00.000Z"
-    },
-    {
-      "id": "0e8fe9a08591713c",
-      "title": "Pluralistic: Californians have the legal right to bypass customer service chatbots (05 Dec 2026)",
-      "source": "Pluralistic: Daily links from Cory Doctorow",
-      "source_url": "https://pluralistic.net/",
-      "url": "https://pluralistic.net/2026/12/05/thank-you-come-again/",
-      "pacer": "C",
-      "keywords": [
-        "AI",
-        "customer service",
-        "chatbots",
-        "California law",
-        "Cory Doctorow"
-      ],
-      "published": "2026-12-05T14:24:20.000Z"
     },
     {
       "id": "fa94b75058add077",
@@ -1889,22 +1969,6 @@
       "published": "2026-11-27T11:35:00.000Z"
     },
     {
-      "id": "ae42956befaeec1a",
-      "title": "Remotely unplugging a USB device on my Mac, without touching it",
-      "source": "Jeff Geerling",
-      "source_url": "https://www.jeffgeerling.com/",
-      "url": "https://www.jeffgeerling.com/blog/2026/remote-control-usb-hub/",
-      "pacer": "P",
-      "keywords": [
-        "USB",
-        "Mac",
-        "remote debugging",
-        "firmware",
-        "automation"
-      ],
-      "published": "2026-11-27T05:18:00.000Z"
-    },
-    {
       "id": "2601716bbfd9fad3",
       "title": "The agent tax has arrived: Google Workspace's MCP pricing",
       "source": "Martin Alderson",
@@ -2353,22 +2417,6 @@
       "published": "2026-11-19T00:00:00.000Z"
     },
     {
-      "id": "a9edce1f6fee841f",
-      "title": "Unburden yourself of the backlog",
-      "source": "Entropic Thoughts",
-      "source_url": "https://entropicthoughts.com/",
-      "url": "https://entropicthoughts.com/unburden-yourself-of-the-backlog",
-      "pacer": "E",
-      "keywords": [
-        "leadership",
-        "productivity",
-        "management",
-        "David Marquet",
-        "process"
-      ],
-      "published": "2026-11-18T23:00:00.000Z"
-    },
-    {
       "id": "e010dc913600f8d7",
       "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
       "source": "Krebs on Security",
@@ -2479,22 +2527,6 @@
         "Self-hosting"
       ],
       "published": "2026-11-16T16:35:27.000Z"
-    },
-    {
-      "id": "5446f7cc17eb4d12",
-      "title": "Weekly Update 530: Email Dependencies & Apps",
-      "source": "Troy Hunt",
-      "source_url": "https://www.troyhunt.com/",
-      "url": "https://www.troyhunt.com/weekly-update-530/",
-      "pacer": "C",
-      "keywords": [
-        "email",
-        "utility",
-        "dependencies",
-        "downtime",
-        "infrastructure"
-      ],
-      "published": "2026-11-16T07:09:38.000Z"
     },
     {
       "id": "87d2912ca1d33f52",
@@ -3521,22 +3553,6 @@
       "published": "2026-09-30T13:27:03.000Z"
     },
     {
-      "id": "be202b2aee97bdee",
-      "title": "Lean LaunchPad – The Next Generation",
-      "source": "Steve Blank",
-      "source_url": "https://steveblank.com/",
-      "url": "https://steveblank.com/2026/09/30/lean-launchpad-the-next-generation/",
-      "pacer": "C",
-      "keywords": [
-        "Lean LaunchPad",
-        "AI",
-        "Entrepreneurship",
-        "Education",
-        "Startup"
-      ],
-      "published": "2026-09-30T13:00:28.000Z"
-    },
-    {
       "id": "c57dddc5bddff8b8",
       "title": "SmartOS: The illumos Way of Thinking About Servers",
       "source": "IT Notes",
@@ -3567,22 +3583,6 @@
         "microcode"
       ],
       "published": "2026-09-26T16:20:56.564Z"
-    },
-    {
-      "id": "a80cc87b07991dc8",
-      "title": "Why is the human body so crap except for the liver?",
-      "source": "DYNOMIGHT",
-      "source_url": "https://dynomight.net/",
-      "url": "https://dynomight.net/liver/",
-      "pacer": "C",
-      "keywords": [
-        "biology",
-        "evolution",
-        "regeneration",
-        "human body",
-        "liver"
-      ],
-      "published": "2026-09-24T00:00:00.000Z"
     },
     {
       "id": "0acb1218cac1f137",
@@ -5313,6 +5313,16 @@
     }
   ],
   "links": [
+    {
+      "source": "8835fa7d5363f277",
+      "target": "1747448e162be7ad",
+      "shared_keywords": [
+        "discrete logarithm",
+        "cryptography",
+        "mathematics"
+      ],
+      "strength": 0.6
+    },
     {
       "source": "4a556f532d07338a",
       "target": "227dc8c9205b1aff",
