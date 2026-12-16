@@ -1,6 +1,198 @@
 {
   "nodes": [
     {
+      "id": "88d95fea3b9c0691",
+      "title": "IT, gehacked worden via AI, digitale autonomie",
+      "source": "Bert Hubert's writings",
+      "source_url": "https://berthub.eu/articles/",
+      "url": "https://berthub.eu/articles/posts/it-ai-en-digitale-autonomie/",
+      "pacer": "C",
+      "keywords": [
+        "Cybersecurity",
+        "AI hacking",
+        "Digital autonomy",
+        "Software vulnerability",
+        "Infrastructure"
+      ],
+      "published": "2026-12-16T08:45:00.000Z"
+    },
+    {
+      "id": "b84ea4c7f761c909",
+      "title": "datasette 1.0a49",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette/",
+      "pacer": "R",
+      "keywords": [
+        "Datasette",
+        "SQL",
+        "API",
+        "software release",
+        "database"
+      ],
+      "published": "2026-12-16T05:30:37.000Z"
+    },
+    {
+      "id": "b0c7c451e8732056",
+      "title": "macOS 27 runs on Raspberry Pi 5 (bare metal XNU)",
+      "source": "Jeff Geerling",
+      "source_url": "https://www.jeffgeerling.com/",
+      "url": "https://www.jeffgeerling.com/blog/2026/macos-27-on-raspberry-pi-5/",
+      "pacer": "E",
+      "keywords": [
+        "macOS",
+        "Raspberry Pi 5",
+        "ProjectMalum",
+        "bare metal",
+        "Metal acceleration"
+      ],
+      "published": "2026-12-16T03:50:00.000Z"
+    },
+    {
+      "id": "9f8fa196a1f04f68",
+      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+      "source": "Krebs on Security",
+      "source_url": "https://krebsonsecurity.com/",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "pacer": "C",
+      "keywords": [
+        "AI",
+        "Cybersecurity",
+        "Technical Debt",
+        "Data Breaches",
+        "Infosec"
+      ],
+      "published": "2026-12-16T03:00:29.000Z"
+    },
+    {
+      "id": "03c9bd64c7051991",
+      "title": "New discrete logarithm algorithm for elliptic curves",
+      "source": "John D. Cook",
+      "source_url": "https://www.johndcook.com/blog",
+      "url": "https://www.johndcook.com/blog/2026/12/15/elliptic-curve-discrete-log-algorithm/",
+      "pacer": "C",
+      "keywords": [
+        "discrete logarithm",
+        "elliptic curves",
+        "cryptography",
+        "algorithms",
+        "finite fields"
+      ],
+      "published": "2026-12-16T00:25:31.000Z"
+    },
+    {
+      "id": "9ffe27ef094a6aa3",
+      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+      "pacer": "P",
+      "keywords": [
+        "sandboxing",
+        "Datasette Agent",
+        "Fly.io",
+        "Sprites",
+        "code execution"
+      ],
+      "published": "2026-12-15T23:54:07.000Z"
+    },
+    {
+      "id": "4f2db7d58c6615c9",
+      "title": "datasette-agent-sandbox-sprites 0.1a0",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+      "pacer": "R",
+      "keywords": [
+        "datasette",
+        "agent",
+        "fly.io",
+        "sandboxing",
+        "plugin"
+      ],
+      "published": "2026-12-15T22:58:14.000Z"
+    },
+    {
+      "id": "a6468020bf9802ab",
+      "title": "datasette-agent-sandbox 0.1a0",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+      "pacer": "R",
+      "keywords": [
+        "datasette-agent-sandbox",
+        "Simon Willison",
+        "sandboxing",
+        "datasette",
+        "software-release"
+      ],
+      "published": "2026-12-15T22:50:58.000Z"
+    },
+    {
+      "id": "185080442fe29985",
+      "title": "datasette-secrets 0.3a1",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
+      "pacer": "R",
+      "keywords": [
+        "datasette",
+        "plugin",
+        "API keys",
+        "security",
+        "software release"
+      ],
+      "published": "2026-12-15T22:27:05.000Z"
+    },
+    {
+      "id": "f30b970c08f36744",
+      "title": "Pluralistic: Fixing the world without being a buzzkill (15 Dec 2026)",
+      "source": "Pluralistic: Daily links from Cory Doctorow",
+      "source_url": "https://pluralistic.net/",
+      "url": "https://pluralistic.net/2026/12/15/hoa/",
+      "pacer": "C",
+      "keywords": [
+        "activism",
+        "boycotts",
+        "collective action",
+        "consumerism",
+        "Cory Doctorow"
+      ],
+      "published": "2026-12-15T21:31:16.000Z"
+    },
+    {
+      "id": "ed064f42c35422c1",
+      "title": "re: Motivated Explanations",
+      "source": "Jim Nielsen’s Blog",
+      "source_url": "https://blog.jim-nielsen.com/",
+      "url": "https://blog.jim-nielsen.com/2026/motivated-explanations/",
+      "pacer": "A",
+      "keywords": [
+        "software engineering",
+        "understanding",
+        "human-centric",
+        "blogging",
+        "AI"
+      ],
+      "published": "2026-12-15T19:00:00.000Z"
+    },
+    {
+      "id": "ce4bd012a7fda554",
+      "title": "Introducing Pwned Rewind: Your Data Breach History in Review",
+      "source": "Troy Hunt",
+      "source_url": "https://www.troyhunt.com/",
+      "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
+      "pacer": "P",
+      "keywords": [
+        "Pwned Rewind",
+        "Have I Been Pwned",
+        "data breach",
+        "security",
+        "privacy"
+      ],
+      "published": "2026-12-15T16:05:21.000Z"
+    },
+    {
       "id": "8835fa7d5363f277",
       "title": "Discrete logarithm for fields with odd characteristic",
       "source": "John D. Cook",
@@ -81,6 +273,22 @@
       "published": "2026-12-15T12:34:56.000Z"
     },
     {
+      "id": "f0fc09563590eb1b",
+      "title": "Technofeudalism",
+      "source": "the singularity is nearer",
+      "source_url": "https://geohot.github.io//blog/",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/12/15/technofeudalism.html",
+      "pacer": "C",
+      "keywords": [
+        "technofeudalism",
+        "geopolitics",
+        "hacker culture",
+        "technological empires",
+        "power dynamics"
+      ],
+      "published": "2026-12-15T05:00:00.000Z"
+    },
+    {
       "id": "1747448e162be7ad",
       "title": "New discrete logarithm algorithm",
       "source": "John D. Cook",
@@ -97,36 +305,20 @@
       "published": "2026-12-15T02:00:05.000Z"
     },
     {
-      "id": "3d130829cffe16e6",
-      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
-      "source": "Simon Willison's Weblog",
-      "source_url": "http://simonwillison.net/",
-      "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+      "id": "125571b4f0f8a0db",
+      "title": "You can have power over AI’s presence in your life",
+      "source": "Anil Dash",
+      "source_url": "https://www.anildash.com/",
+      "url": "https://www.anildash.com/2026/12/15/power-over-ai-in-your-life/",
       "pacer": "P",
       "keywords": [
-        "Datasette",
-        "sqlite-utils",
-        "data-refactoring",
-        "database",
-        "normalization"
+        "AI ethics",
+        "Big Tech",
+        "digital autonomy",
+        "Just the Links",
+        "EFF"
       ],
-      "published": "2026-12-14T23:52:55.000Z"
-    },
-    {
-      "id": "bd333cb29006a72d",
-      "title": "Quoting Sarah Drasner",
-      "source": "Simon Willison's Weblog",
-      "source_url": "http://simonwillison.net/",
-      "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
-      "pacer": "C",
-      "keywords": [
-        "WebAssembly",
-        "WASM",
-        "AI",
-        "sandboxing",
-        "edge computing"
-      ],
-      "published": "2026-12-14T23:01:10.000Z"
+      "published": "2026-12-15T00:00:00.000Z"
     },
     {
       "id": "908c7c37548eab37",
@@ -161,22 +353,6 @@
       "published": "2026-12-14T22:47:00.000Z"
     },
     {
-      "id": "b578db562ab91744",
-      "title": "sqlite-utils 4.4",
-      "source": "Simon Willison's Weblog",
-      "source_url": "http://simonwillison.net/",
-      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
-      "pacer": "R",
-      "keywords": [
-        "sqlite-utils",
-        "python",
-        "sqlite",
-        "database",
-        "software release"
-      ],
-      "published": "2026-12-14T22:41:58.000Z"
-    },
-    {
       "id": "50fb57c5314af2ef",
       "title": "Pluralistic: Daddy-Daughter podcast, 2026 edition (14 Dec 2026)",
       "source": "Pluralistic: Daily links from Cory Doctorow",
@@ -193,20 +369,20 @@
       "published": "2026-12-14T15:54:20.000Z"
     },
     {
-      "id": "3c817aab5ac281f9",
-      "title": "Asymptotic of Asymptotic Coefficients",
-      "source": "John D. Cook",
-      "source_url": "https://www.johndcook.com/blog",
-      "url": "https://www.johndcook.com/blog/2026/12/14/log-gamma-coefficients/",
+      "id": "cfd39dc921c9adae",
+      "title": "Why didn’t Explorer automatically clean up broken notification icons?",
+      "source": "The Old New Thing",
+      "source_url": "https://devblogs.microsoft.com/oldnewthing/",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20261214-00/?p=112949/",
       "pacer": "C",
       "keywords": [
-        "asymptotics",
-        "Bernoulli numbers",
-        "mathematics",
-        "coefficients",
-        "number theory"
+        "Windows Explorer",
+        "Notification Icons",
+        "Software Design",
+        "Technical Debt",
+        "The Old New Thing"
       ],
-      "published": "2026-12-14T14:30:54.000Z"
+      "published": "2026-12-14T15:00:00.000Z"
     },
     {
       "id": "14f3fdab3fcb4efb",
@@ -287,38 +463,6 @@
         "internet design"
       ],
       "published": "2026-12-14T00:00:00.000Z"
-    },
-    {
-      "id": "c7705fb4ece042b3",
-      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
-      "source": "Simon Willison's Weblog",
-      "source_url": "http://simonwillison.net/",
-      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
-      "pacer": "P",
-      "keywords": [
-        "shot-scraper",
-        "CLI",
-        "automation",
-        "video recording",
-        "YAML"
-      ],
-      "published": "2026-12-13T23:45:15.000Z"
-    },
-    {
-      "id": "e778e8e8502a35e8",
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "source": "Simon Willison's Weblog",
-      "source_url": "http://simonwillison.net/",
-      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "pacer": "E",
-      "keywords": [
-        "GPT-6.3 Astra",
-        "OpenAI",
-        "AI Video",
-        "3D Modeling",
-        "Generative AI"
-      ],
-      "published": "2026-12-13T22:16:51.000Z"
     },
     {
       "id": "8f11c2da09494dea",
@@ -1137,22 +1281,6 @@
       "published": "2026-12-08T00:00:00.000Z"
     },
     {
-      "id": "fb47b52340cb160f",
-      "title": "Out and About",
-      "source": "Anil Dash",
-      "source_url": "https://anildash.com/",
-      "url": "https://anildash.com/2026/12/08/out-and-about/",
-      "pacer": "R",
-      "keywords": [
-        "Anil Dash",
-        "Tech Ethics",
-        "AI",
-        "Media",
-        "Silicon Valley"
-      ],
-      "published": "2026-12-08T00:00:00.000Z"
-    },
-    {
       "id": "68fb9c6b6e942c36",
       "title": "He drew from the heaven the strange, fierce fire",
       "source": "Entropic Thoughts",
@@ -1167,22 +1295,6 @@
         "perception"
       ],
       "published": "2026-12-07T23:00:00.000Z"
-    },
-    {
-      "id": "3dc505646f402718",
-      "title": "The Raspberry Pi 5 can FINALLY go to sleep",
-      "source": "Jeff Geerling",
-      "source_url": "https://www.jeffgeerling.com/",
-      "url": "https://www.jeffgeerling.com/blog/2026/pi-5-suspend-to-ram/",
-      "pacer": "E",
-      "keywords": [
-        "Raspberry Pi 5",
-        "Suspend to RAM",
-        "BCM2712",
-        "Firmware",
-        "Power Management"
-      ],
-      "published": "2026-12-07T20:50:00.000Z"
     },
     {
       "id": "422dd61c3e6f2cc4",
@@ -1231,22 +1343,6 @@
         "best practices"
       ],
       "published": "2026-12-07T15:00:00.000Z"
-    },
-    {
-      "id": "e704fac7043402f7",
-      "title": "Pluralistic: Ben Hatke's \"Home/World\" (07 Dec 2026)",
-      "source": "Pluralistic: Daily links from Cory Doctorow",
-      "source_url": "https://pluralistic.net/",
-      "url": "https://pluralistic.net/2026/12/07/phineas-fogged/",
-      "pacer": "R",
-      "keywords": [
-        "Ben Hatke",
-        "Graphic Memoir",
-        "Home/World",
-        "Cory Doctorow",
-        "Literature"
-      ],
-      "published": "2026-12-07T10:01:18.000Z"
     },
     {
       "id": "08a14fab374b4663",
@@ -1425,22 +1521,6 @@
       "published": "2026-12-04T16:54:37.000Z"
     },
     {
-      "id": "9b2fefa00d90ad05",
-      "title": "Fun fact: HTML DOM addEventListener discards duplicates",
-      "source": "The Old New Thing",
-      "source_url": "https://devblogs.microsoft.com/oldnewthing/",
-      "url": "https://devblogs.microsoft.com/oldnewthing/20261204-32/?p=112926/",
-      "pacer": "C",
-      "keywords": [
-        "HTML DOM",
-        "addEventListener",
-        "JavaScript",
-        "web development",
-        "event handling"
-      ],
-      "published": "2026-12-04T15:00:32.000Z"
-    },
-    {
       "id": "26edf30278d560a7",
       "title": "Why Did Big Pharmaceutical Companies Abandon Antibiotics?",
       "source": "Construction Physics",
@@ -1551,22 +1631,6 @@
         "AI safety"
       ],
       "published": "2026-12-02T19:23:03.000Z"
-    },
-    {
-      "id": "f292bba85ea8274b",
-      "title": "A(I)rt-Directed Blog Posts",
-      "source": "Jim Nielsen’s Blog",
-      "source_url": "https://blog.jim-nielsen.com/",
-      "url": "https://blog.jim-nielsen.com/2026/art-directed-blog-posts/",
-      "pacer": "E",
-      "keywords": [
-        "AI",
-        "blogging",
-        "web design",
-        "art direction",
-        "LLM"
-      ],
-      "published": "2026-12-02T19:00:00.000Z"
     },
     {
       "id": "4e6919e6e1281dd9",
@@ -1953,22 +2017,6 @@
       "published": "2026-11-27T17:48:35.000Z"
     },
     {
-      "id": "5852ef19247f3fa2",
-      "title": "Het succesvolle Fieldlab van de Nederlandse Digitale Dienst deze week",
-      "source": "Bert Hubert's writings",
-      "source_url": "https://berthub.eu/articles/",
-      "url": "https://berthub.eu/articles/posts/fieldlab-is-van-de-it/",
-      "pacer": "C",
-      "keywords": [
-        "Digitale autonomie",
-        "Overheid",
-        "IT-infrastructuur",
-        "Cloud",
-        "Nederland"
-      ],
-      "published": "2026-11-27T11:35:00.000Z"
-    },
-    {
       "id": "2601716bbfd9fad3",
       "title": "The agent tax has arrived: Google Workspace's MCP pricing",
       "source": "Martin Alderson",
@@ -2209,22 +2257,6 @@
       "published": "2026-11-22T16:00:00.000Z"
     },
     {
-      "id": "641c843ae8e473b7",
-      "title": "Weekly Update 531: Optimizely. Script Dependencies & Third Parties",
-      "source": "Troy Hunt",
-      "source_url": "https://www.troyhunt.com/",
-      "url": "https://www.troyhunt.com/weekly-update-531/",
-      "pacer": "C",
-      "keywords": [
-        "security",
-        "accountability",
-        "third-party",
-        "data privacy",
-        "incident response"
-      ],
-      "published": "2026-11-22T05:24:12.000Z"
-    },
-    {
       "id": "e0e6f4639044a70b",
       "title": "Notes on the discrete Fourier transform (DFT)",
       "source": "Eli Bendersky's website",
@@ -2417,22 +2449,6 @@
       "published": "2026-11-19T00:00:00.000Z"
     },
     {
-      "id": "e010dc913600f8d7",
-      "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
-      "source": "Krebs on Security",
-      "source_url": "https://krebsonsecurity.com/",
-      "url": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
-      "pacer": "E",
-      "keywords": [
-        "cybersecurity",
-        "malware",
-        "Optimizely",
-        "third-party risk",
-        "data breach"
-      ],
-      "published": "2026-11-18T02:52:04.000Z"
-    },
-    {
       "id": "3af01553d0558db3",
       "title": "Are vibe-coded games making me a substance dualist?",
       "source": "Rakhim's blog",
@@ -2463,22 +2479,6 @@
         "tech culture"
       ],
       "published": "2026-11-18T00:00:00.000Z"
-    },
-    {
-      "id": "a2883eff0fadbb48",
-      "title": "My Empire of Sunshine and Roses",
-      "source": "the singularity is nearer",
-      "source_url": "https://geohot.github.io//blog/",
-      "url": "https://geohot.github.io//blog/jekyll/update/2026/11/18/my-empire-of-sunshine-and-roses.html",
-      "pacer": "C",
-      "keywords": [
-        "counterfactuals",
-        "AI development",
-        "determinism",
-        "technological landscape",
-        "agency"
-      ],
-      "published": "2026-11-17T16:00:00.000Z"
     },
     {
       "id": "c0b32b4b52db4221",
@@ -5313,6 +5313,17 @@
     }
   ],
   "links": [
+    {
+      "source": "03c9bd64c7051991",
+      "target": "8835fa7d5363f277",
+      "shared_keywords": [
+        "discrete logarithm",
+        "finite fields",
+        "cryptography",
+        "algorithms"
+      ],
+      "strength": 0.8
+    },
     {
       "source": "8835fa7d5363f277",
       "target": "1747448e162be7ad",
