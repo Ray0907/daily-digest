@@ -1,6 +1,186 @@
 {
-  "last_updated": "2026-12-16T09:39:45.550Z",
+  "last_updated": "2026-12-17T01:57:44.279Z",
   "articles": [
+    {
+      "id": "dfa8dbe51b96c363",
+      "title": "Anthropic has a new remote browser in Claude",
+      "url": "https://martinalderson.com/posts/anthropic-has-a-new-remote-browser-in-claude/?utm_source=rss&utm_medium=rss&utm_campaign=feed",
+      "source": "Martin Alderson",
+      "source_url": "https://martinalderson.com/",
+      "published": "2026-12-16T00:00:00.000Z",
+      "summary_en": "Anthropic has introduced a new feature allowing Claude to operate a remote browser and use user credentials. This advancement highlights the growing tension between autonomous agent capabilities and existing web security measures like bot detection.",
+      "summary_zh": "Anthropic 推出了一項新功能，允許 Claude 操作遠端瀏覽器並使用用戶憑證。這項進展突顯了自動化 AI 代理與現有網站安全機制（如機器人防護）之間日益激烈的衝突。",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "AI Agents",
+        "Browser Automation",
+        "Web Security"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article explains the conceptual shift and potential security implications of AI agents interacting with web browsers.",
+      "pacer_reason_zh": "本文解釋了 AI 代理與網路瀏覽器互動的概念轉變及其潛在的安全影響。"
+    },
+    {
+      "id": "904038a4f33e7c5b",
+      "title": "This Week in Source Control: 16 December 2026",
+      "url": "https://nesbitt.io/2026/12/16/this-week-in-source-control.html",
+      "source": "Andrew Nesbitt",
+      "source_url": "https://nesbitt.io/",
+      "published": "2026-12-16T10:00:00.000Z",
+      "summary_en": "This update covers recent developments in version control software, including critical security fixes for Git v2.98.0-rc2 and GitHub Desktop. It also details the findings of GitHub’s internal security investigation into a May 2026 breach caused by a compromised VS Code extension.",
+      "summary_zh": "本期摘要涵蓋了版本控制軟體的最新動態，包括 Git v2.98.0-rc2 與 GitHub Desktop 的關鍵安全修復。此外，內容也詳細說明了 GitHub 針對 2026 年 5 月因惡意 VS Code 擴充套件導致的安全事故所進行的內部調查結果。",
+      "keywords": [
+        "Git",
+        "GitHub",
+        "Security",
+        "Version Control",
+        "Source Control"
+      ],
+      "pacer": "R",
+      "pacer_reason_en": "The content acts as a recurring news digest and reference list for source control updates and security bulletins.",
+      "pacer_reason_zh": "此內容屬於週期性的新聞摘要，並作為版本控制更新與安全公告的參考資料。"
+    },
+    {
+      "id": "5b83771c113800cc",
+      "title": "The case of the bug that caused network cards to catch fire, literally",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/",
+      "source": "The Old New Thing",
+      "source_url": "https://devblogs.microsoft.com/oldnewthing/",
+      "published": "2026-12-15T15:00:00.000Z",
+      "summary_en": "This post recounts a unique technical anomaly where a specific software bug caused network hardware to physically overheat and catch fire. It highlights the rare intersection of software errors and catastrophic hardware failure.",
+      "summary_zh": "這篇文章講述了一個罕見的技術異常，指出一個特定的軟體錯誤導致網卡硬體過熱甚至起火燃燒。這凸顯了軟體錯誤與災難性硬體故障之間罕見的關聯性。",
+      "keywords": [
+        "debugging",
+        "hardware",
+        "network cards",
+        "catastrophic failure",
+        "The Old New Thing"
+      ],
+      "pacer": "E",
+      "pacer_reason_en": "The content describes a specific case study or historical account of a bug resulting in a physical failure.",
+      "pacer_reason_zh": "該內容描述了一個關於軟體錯誤導致硬體故障的具體案例研究或歷史軼事。"
+    },
+    {
+      "id": "81460fdccd766947",
+      "title": "Variable Tab Widths in Pure CSS",
+      "url": "https://shkspr.mobi/blog/2026/12/variable-tab-widths-in-pure-css/",
+      "source": "Terence Eden’s Blog",
+      "source_url": "https://shkspr.mobi/blog",
+      "published": "2026-12-16T12:34:01.000Z",
+      "summary_en": "This article explores the use of the CSS 'tab-size' property to control the rendering of tab characters in code blocks. It demonstrates how developers can customize tab widths to fit specific styling preferences or readability requirements.",
+      "summary_zh": "這篇文章介紹了如何利用 CSS 的 'tab-size' 屬性來控制程式碼區塊中 tab 字元的呈現寬度。開發者可以根據個人偏好或排版規範，靈活調整 tab 的顯示長度以提升閱讀體驗。",
+      "keywords": [
+        "CSS",
+        "tab-size",
+        "web development",
+        "coding standards",
+        "frontend"
+      ],
+      "pacer": "P",
+      "pacer_reason_en": "The post functions as a technical tutorial explaining how to use a specific CSS property to achieve a desired visual result.",
+      "pacer_reason_zh": "該文章屬於技術教學性質，說明如何使用特定的 CSS 屬性來達成視覺效果。"
+    },
+    {
+      "id": "f62a50479ca50cd1",
+      "title": "Pluralistic: More of something worse (16 Dec 2026)",
+      "url": "https://pluralistic.net/2026/12/16/see-you-in-2027/",
+      "source": "Pluralistic: Daily links from Cory Doctorow",
+      "source_url": "https://pluralistic.net/",
+      "published": "2026-12-16T22:54:32.000Z",
+      "summary_en": "Cory Doctorow argues that automation driven by management serves to reduce labor costs rather than improve work quality, leading to the process he calls 'enshittification.' He criticizes the tech industry's attempts to frame AI as a revolutionary positive force by drawing flawed analogies to the early web.",
+      "summary_zh": "Cory Doctorow 指出，由資方推動的自動化旨在降低勞動成本而非提升工作品質，這導致了他所稱的「網路平台腐敗」（enshittification）。他同時批評科技界試圖透過將 AI 與早期網路發展進行錯誤類比，來粉飾 AI 的發展願景。",
+      "keywords": [
+        "enshittification",
+        "automation",
+        "AI",
+        "labor",
+        "Cory Doctorow"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article explains the underlying conceptual dynamics between corporate power, labor, and the negative consequences of technology-driven automation.",
+      "pacer_reason_zh": "本文旨在闡述企業權力、勞動力與技術驅動自動化帶來的負面後果之間的潛在概念邏輯。"
+    },
+    {
+      "id": "3c7778c1c260bd4c",
+      "title": "Datasette Enrichments (Datasette Advent Day 16)",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-16T23:54:15.000Z",
+      "summary_en": "Datasette Enrichments allows users to perform row-by-row data transformations such as geocoding or regex extraction. The latest update integrates Datasette Agent, enabling AI-powered suggestions and configuration for these data enrichment processes.",
+      "summary_zh": "Datasette Enrichments 提供了一種針對資料表進行逐列轉換的功能，例如地理編碼或正規表達式提取。最新版本支援 Datasette Agent，讓 AI 代理能夠自動建議並設定資料增強任務。",
+      "keywords": [
+        "Datasette",
+        "Enrichments",
+        "Datasette Agent",
+        "Data Transformation",
+        "Geocoding"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The content explains the concept and functionality of the Datasette Enrichments feature and its new integration with AI agents.",
+      "pacer_reason_zh": "內容解釋了 Datasette Enrichments 功能的概念與運作方式，以及其與 AI 代理整合的新特性。"
+    },
+    {
+      "id": "3c7778c1c260bd4c",
+      "title": "datasette-enrichments 0.7a0",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-16T22:37:40.000Z",
+      "summary_en": "Datasette Enrichments 0.7a0 introduces an updated UI that uses modal dialogs for performing row-level data transformations. The release also adds integration with Datasette Agent, allowing for smarter, automated form population when modifying table data.",
+      "summary_zh": "Datasette Enrichments 0.7a0 更新了使用者介面，改用彈出視窗（modal）來執行逐列的資料轉換操作。此版本同時整合了 Datasette Agent，支援在修改表格資料時自動預填表單欄位。",
+      "keywords": [
+        "Datasette",
+        "enrichments",
+        "data transformation",
+        "modal UI",
+        "Datasette Agent"
+      ],
+      "pacer": "R",
+      "pacer_reason_en": "This is a release announcement describing new features and interface updates for a software tool.",
+      "pacer_reason_zh": "這是軟體工具的新版本發佈公告，說明了功能更新與介面調整。"
+    },
+    {
+      "id": "97b54fc9f57a3373",
+      "title": "xkcd 3338: Internet Friends",
+      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-16T22:17:40.000Z",
+      "summary_en": "Simon Willison shares a recommendation for the latest long-form xkcd comic, 'Internet Friends'. The post highlights the comic's thematic focus on internet history and the evolution of artificial intelligence.",
+      "summary_zh": "Simon Willison 分享了對最新長篇 xkcd 漫畫《網路好友》（Internet Friends）的推薦。該文強調了這部作品對網際網路歷史及人工智慧演變的深刻探討。",
+      "keywords": [
+        "xkcd",
+        "internet-history",
+        "ai",
+        "generative-ai",
+        "webcomic"
+      ],
+      "pacer": "R",
+      "pacer_reason_en": "The post serves primarily as a pointer or reference to an external piece of content.",
+      "pacer_reason_zh": "該文章主要作為外部內容的連結指引與參考。"
+    },
+    {
+      "id": "7ba05cd5e5d14979",
+      "title": "California Brown Pelican",
+      "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-16T16:35:00.000Z",
+      "summary_en": "Simon Willison highlights the concerning presence of California Brown Pelicans at local beaches, which indicates poor ocean conditions for their migration and breeding. The post directs readers to support the International Bird Rescue, which is currently managing an influx of distressed seabirds.",
+      "summary_zh": "Simon Willison 指出加州褐鵜鶘在不該出現的季節滯留於當地海灘，顯示海洋環境惡劣影響了牠們的遷徙與繁殖。文章呼籲讀者支持國際鳥類救援組織（International Bird Rescue），該組織正協助處理大量受困的候鳥。",
+      "keywords": [
+        "California Brown Pelican",
+        "wildlife",
+        "ocean conditions",
+        "International Bird Rescue",
+        "conservation"
+      ],
+      "pacer": "E",
+      "pacer_reason_en": "The post functions as a report based on real-world observations and data from an animal rescue organization.",
+      "pacer_reason_zh": "該文章基於對現實觀察以及動物救援組織提供的數據資訊進行報導。"
+    },
     {
       "id": "125571b4f0f8a0db",
       "title": "You can have power over AI’s presence in your life",

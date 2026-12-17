@@ -1,6 +1,118 @@
 {
   "nodes": [
     {
+      "id": "3c7778c1c260bd4c",
+      "title": "Datasette Enrichments (Datasette Advent Day 16)",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "pacer": "C",
+      "keywords": [
+        "Datasette",
+        "Enrichments",
+        "Datasette Agent",
+        "Data Transformation",
+        "Geocoding"
+      ],
+      "published": "2026-12-16T23:54:15.000Z"
+    },
+    {
+      "id": "f62a50479ca50cd1",
+      "title": "Pluralistic: More of something worse (16 Dec 2026)",
+      "source": "Pluralistic: Daily links from Cory Doctorow",
+      "source_url": "https://pluralistic.net/",
+      "url": "https://pluralistic.net/2026/12/16/see-you-in-2027/",
+      "pacer": "C",
+      "keywords": [
+        "enshittification",
+        "automation",
+        "AI",
+        "labor",
+        "Cory Doctorow"
+      ],
+      "published": "2026-12-16T22:54:32.000Z"
+    },
+    {
+      "id": "3c7778c1c260bd4c",
+      "title": "datasette-enrichments 0.7a0",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "pacer": "R",
+      "keywords": [
+        "Datasette",
+        "enrichments",
+        "data transformation",
+        "modal UI",
+        "Datasette Agent"
+      ],
+      "published": "2026-12-16T22:37:40.000Z"
+    },
+    {
+      "id": "97b54fc9f57a3373",
+      "title": "xkcd 3338: Internet Friends",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+      "pacer": "R",
+      "keywords": [
+        "xkcd",
+        "internet-history",
+        "ai",
+        "generative-ai",
+        "webcomic"
+      ],
+      "published": "2026-12-16T22:17:40.000Z"
+    },
+    {
+      "id": "7ba05cd5e5d14979",
+      "title": "California Brown Pelican",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
+      "pacer": "E",
+      "keywords": [
+        "California Brown Pelican",
+        "wildlife",
+        "ocean conditions",
+        "International Bird Rescue",
+        "conservation"
+      ],
+      "published": "2026-12-16T16:35:00.000Z"
+    },
+    {
+      "id": "81460fdccd766947",
+      "title": "Variable Tab Widths in Pure CSS",
+      "source": "Terence Eden’s Blog",
+      "source_url": "https://shkspr.mobi/blog",
+      "url": "https://shkspr.mobi/blog/2026/12/variable-tab-widths-in-pure-css/",
+      "pacer": "P",
+      "keywords": [
+        "CSS",
+        "tab-size",
+        "web development",
+        "coding standards",
+        "frontend"
+      ],
+      "published": "2026-12-16T12:34:01.000Z"
+    },
+    {
+      "id": "904038a4f33e7c5b",
+      "title": "This Week in Source Control: 16 December 2026",
+      "source": "Andrew Nesbitt",
+      "source_url": "https://nesbitt.io/",
+      "url": "https://nesbitt.io/2026/12/16/this-week-in-source-control.html",
+      "pacer": "R",
+      "keywords": [
+        "Git",
+        "GitHub",
+        "Security",
+        "Version Control",
+        "Source Control"
+      ],
+      "published": "2026-12-16T10:00:00.000Z"
+    },
+    {
       "id": "88d95fea3b9c0691",
       "title": "IT, gehacked worden via AI, digitale autonomie",
       "source": "Bert Hubert's writings",
@@ -81,68 +193,20 @@
       "published": "2026-12-16T00:25:31.000Z"
     },
     {
-      "id": "9ffe27ef094a6aa3",
-      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
-      "source": "Simon Willison's Weblog",
-      "source_url": "http://simonwillison.net/",
-      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
-      "pacer": "P",
+      "id": "dfa8dbe51b96c363",
+      "title": "Anthropic has a new remote browser in Claude",
+      "source": "Martin Alderson",
+      "source_url": "https://martinalderson.com/",
+      "url": "https://martinalderson.com/posts/anthropic-has-a-new-remote-browser-in-claude/?utm_source=rss&utm_medium=rss&utm_campaign=feed",
+      "pacer": "C",
       "keywords": [
-        "sandboxing",
-        "Datasette Agent",
-        "Fly.io",
-        "Sprites",
-        "code execution"
+        "Anthropic",
+        "Claude",
+        "AI Agents",
+        "Browser Automation",
+        "Web Security"
       ],
-      "published": "2026-12-15T23:54:07.000Z"
-    },
-    {
-      "id": "4f2db7d58c6615c9",
-      "title": "datasette-agent-sandbox-sprites 0.1a0",
-      "source": "Simon Willison's Weblog",
-      "source_url": "http://simonwillison.net/",
-      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
-      "pacer": "R",
-      "keywords": [
-        "datasette",
-        "agent",
-        "fly.io",
-        "sandboxing",
-        "plugin"
-      ],
-      "published": "2026-12-15T22:58:14.000Z"
-    },
-    {
-      "id": "a6468020bf9802ab",
-      "title": "datasette-agent-sandbox 0.1a0",
-      "source": "Simon Willison's Weblog",
-      "source_url": "http://simonwillison.net/",
-      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
-      "pacer": "R",
-      "keywords": [
-        "datasette-agent-sandbox",
-        "Simon Willison",
-        "sandboxing",
-        "datasette",
-        "software-release"
-      ],
-      "published": "2026-12-15T22:50:58.000Z"
-    },
-    {
-      "id": "185080442fe29985",
-      "title": "datasette-secrets 0.3a1",
-      "source": "Simon Willison's Weblog",
-      "source_url": "http://simonwillison.net/",
-      "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
-      "pacer": "R",
-      "keywords": [
-        "datasette",
-        "plugin",
-        "API keys",
-        "security",
-        "software release"
-      ],
-      "published": "2026-12-15T22:27:05.000Z"
+      "published": "2026-12-16T00:00:00.000Z"
     },
     {
       "id": "f30b970c08f36744",
@@ -223,6 +287,22 @@
         "Kevin Li"
       ],
       "published": "2026-12-15T15:03:44.000Z"
+    },
+    {
+      "id": "5b83771c113800cc",
+      "title": "The case of the bug that caused network cards to catch fire, literally",
+      "source": "The Old New Thing",
+      "source_url": "https://devblogs.microsoft.com/oldnewthing/",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/",
+      "pacer": "E",
+      "keywords": [
+        "debugging",
+        "hardware",
+        "network cards",
+        "catastrophic failure",
+        "The Old New Thing"
+      ],
+      "published": "2026-12-15T15:00:00.000Z"
     },
     {
       "id": "15f25914b6cb8c1c",
@@ -753,22 +833,6 @@
       "published": "2026-12-11T13:07:34.000Z"
     },
     {
-      "id": "1417da3a074b478c",
-      "title": "Simple Self-Sovereign OpenBadges (V3)",
-      "source": "Terence Eden’s Blog",
-      "source_url": "https://shkspr.mobi/blog",
-      "url": "https://shkspr.mobi/blog/2026/12/simple-self-sovereign-openbadges-v3/",
-      "pacer": "P",
-      "keywords": [
-        "OpenBadges",
-        "V3",
-        "Cryptography",
-        "Digital Credentials",
-        "Self-Sovereign"
-      ],
-      "published": "2026-12-11T12:34:23.000Z"
-    },
-    {
       "id": "ce7bc2762ef8ec13",
       "title": "Package Management Devroom at FOSDEM 2027: Schedule Announced",
       "source": "Andrew Nesbitt",
@@ -1039,22 +1103,6 @@
         "instruction set"
       ],
       "published": "2026-12-09T15:00:00.000Z"
-    },
-    {
-      "id": "fb31d18a34d50fa1",
-      "title": "Pluralistic: 2027's public domain is a MONSTER (09 Dec 2026)",
-      "source": "Pluralistic: Daily links from Cory Doctorow",
-      "source_url": "https://pluralistic.net/",
-      "url": "https://pluralistic.net/2026/12/09/drac-frank-jek/",
-      "pacer": "C",
-      "keywords": [
-        "copyright",
-        "public domain",
-        "Sonny Bono Act",
-        "cultural heritage",
-        "Cory Doctorow"
-      ],
-      "published": "2026-12-09T10:24:35.000Z"
     },
     {
       "id": "e5ce4aa7ebc42482",
@@ -1329,22 +1377,6 @@
       "published": "2026-12-07T18:00:00.000Z"
     },
     {
-      "id": "937ba0856f33b86f",
-      "title": "API design note: Avoiding the mutex trap",
-      "source": "The Old New Thing",
-      "source_url": "https://devblogs.microsoft.com/oldnewthing/",
-      "url": "https://devblogs.microsoft.com/oldnewthing/20261207-00/?p=112931/",
-      "pacer": "C",
-      "keywords": [
-        "API design",
-        "software architecture",
-        "user experience",
-        "API development",
-        "best practices"
-      ],
-      "published": "2026-12-07T15:00:00.000Z"
-    },
-    {
       "id": "08a14fab374b4663",
       "title": "We Are Still Trying to Hire Software Engineers ",
       "source": "Software and Tech stories from an Insider - iDiallo.com",
@@ -1487,22 +1519,6 @@
         "geopolitics"
       ],
       "published": "2026-12-05T13:02:24.000Z"
-    },
-    {
-      "id": "be52e7136d14c2f0",
-      "title": "This Week in Package Management: 5 December 2026",
-      "source": "Andrew Nesbitt",
-      "source_url": "https://nesbitt.io/",
-      "url": "https://nesbitt.io/2026/12/05/this-week-in-package-management.html",
-      "pacer": "R",
-      "keywords": [
-        "package management",
-        "security",
-        "pnpm",
-        "NixOS",
-        "software updates"
-      ],
-      "published": "2026-12-05T10:00:00.000Z"
     },
     {
       "id": "c9df8b9552bf0f63",
@@ -2911,22 +2927,6 @@
         "Link's Awakening"
       ],
       "published": "2026-11-01T11:00:00.000Z"
-    },
-    {
-      "id": "5e396018eb1a2135",
-      "title": "Making agents fast - what I've learnt over the last 12 months",
-      "source": "Martin Alderson",
-      "source_url": "https://martinalderson.com/",
-      "url": "https://martinalderson.com/posts/making-agents-fast/?utm_source=rss&utm_medium=rss&utm_campaign=feed",
-      "pacer": "P",
-      "keywords": [
-        "AI agents",
-        "inference speed",
-        "performance optimization",
-        "tooling",
-        "software engineering"
-      ],
-      "published": "2026-10-29T00:00:00.000Z"
     },
     {
       "id": "b192f23f67f3551e",
@@ -5314,6 +5314,16 @@
   ],
   "links": [
     {
+      "source": "904038a4f33e7c5b",
+      "target": "e5ce4aa7ebc42482",
+      "shared_keywords": [
+        "Version Control",
+        "Git",
+        "Security"
+      ],
+      "strength": 0.6
+    },
+    {
       "source": "03c9bd64c7051991",
       "target": "8835fa7d5363f277",
       "shared_keywords": [
@@ -5372,16 +5382,6 @@
         "Intel 8087",
         "CORDIC",
         "microcode"
-      ],
-      "strength": 0.6
-    },
-    {
-      "source": "5e396018eb1a2135",
-      "target": "227dc8c9205b1aff",
-      "shared_keywords": [
-        "AI agents",
-        "performance optimization",
-        "software engineering"
       ],
       "strength": 0.6
     },
