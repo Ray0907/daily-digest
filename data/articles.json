@@ -1,6 +1,226 @@
 {
-  "last_updated": "2026-12-17T01:57:44.279Z",
+  "last_updated": "2026-12-18T01:03:15.752Z",
   "articles": [
+    {
+      "id": "fcac719b15c62977",
+      "title": "A Lean introduction to dependent types",
+      "url": "https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/",
+      "source": "Eli Bendersky's website",
+      "source_url": "https://eli.thegreenplace.net/",
+      "published": "2026-12-17T01:56:00.000Z",
+      "summary_en": "This article provides a concise introduction to dependent types using the Lean 4 programming language. It aims to offer a brief overview and motivation for why dependent typing is a powerful and useful capability in formal verification and programming.",
+      "summary_zh": "本文簡要介紹了 Lean 4 程式語言中的依賴類型（Dependent types）。文章旨在提供初步概念，並說明為何這類功能在程式設計與形式驗證中極具價值。",
+      "keywords": [
+        "Lean 4",
+        "dependent types",
+        "functional programming",
+        "type theory",
+        "formal verification"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article is a conceptual introduction to a specific programming language feature, explaining what dependent types are and their purpose.",
+      "pacer_reason_zh": "本文是對特定程式語言功能的觀念性介紹，旨在解釋依賴類型的定義及其應用目的。"
+    },
+    {
+      "id": "7e33c38ff75232b8",
+      "title": "I’M COMING WITH YOU",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/12/17/coming-with-you.html",
+      "source": "the singularity is nearer",
+      "source_url": "https://geohot.github.io//blog/",
+      "published": "2026-12-17T05:00:00.000Z",
+      "summary_en": "The author reflects on the human desire to transcend obsolescence in the face of rapid AI advancement, expressing a determination to participate in the inevitable emergence of superior intelligence. By blending artistic expression with a futurist mindset, the post explores the complex emotional state of embracing a transformative, potentially post-human future.",
+      "summary_zh": "作者反思了人類在面對人工智慧快速發展時，對於被淘汰的恐懼與渴望超越自我的矛盾心理，並表達了參與未來演化的堅定決心。透過藝術創作與未來主義思維，文章探討了擁抱這種潛在的後人類變革時所產生的複雜情感。",
+      "keywords": [
+        "AI",
+        "Futurism",
+        "Transhumanism",
+        "Technology",
+        "Singularity"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The content is primarily a conceptual reflection on the philosophical and existential implications of technological advancement and human obsolescence.",
+      "pacer_reason_zh": "本文主要針對技術進步與人類過時問題，進行哲學與存在主義層面的概念性反思。"
+    },
+    {
+      "id": "dd306109e76e9b5c",
+      "title": "Superintelligence Is Not a Useful Concept",
+      "url": "https://borretti.me/article/superintelligence-is-not-a-useful-concept",
+      "source": "Fernando Borretti",
+      "source_url": "https://borretti.me/",
+      "published": "2026-12-17T00:00:00.000Z",
+      "summary_en": "The author argues that 'superintelligence' is an inadequate framework for understanding the future of AI. Instead, they call for a more nuanced and accurate ontology to better analyze the capabilities and risks of advanced systems.",
+      "summary_zh": "作者認為「超級智慧」並不足以作為思考人工智慧未來的框架。文章主張我們需要一套更精確且細緻的本體論，才能妥善分析先進 AI 系統的能力與風險。",
+      "keywords": [
+        "superintelligence",
+        "AI ontology",
+        "AI safety",
+        "artificial intelligence",
+        "framework"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article focuses on critiquing a conceptual framework and proposes the need for a new theoretical ontology for AI.",
+      "pacer_reason_zh": "本文重點在於批判現有的概念框架，並主張應建立一套新的 AI 理論本體論。"
+    },
+    {
+      "id": "fe4fb3ade2cc7ba4",
+      "title": "Pell’s equation and Chebyshev’s polynomials",
+      "url": "https://www.johndcook.com/blog/2026/12/17/pell-chebyshev/",
+      "source": "John D. Cook",
+      "source_url": "https://www.johndcook.com/blog",
+      "published": "2026-12-17T17:09:41.000Z",
+      "summary_en": "This article explores the historical context of Pell’s equation, a classical Diophantine equation, and examines its mathematical relationship with Chebyshev polynomials. It provides a brief overview of the equation's long-standing research history spanning from ancient mathematicians to Fermat.",
+      "summary_zh": "本文探討了經典丟番圖方程「佩爾方程」（Pell’s equation）的歷史背景，並分析其與切比雪夫多項式之間的數學關聯。文章簡要介紹了該方程從古希臘時期到費馬時代的悠久研究歷史。",
+      "keywords": [
+        "Pell's equation",
+        "Chebyshev polynomials",
+        "number theory",
+        "Diophantine equation",
+        "mathematics history"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article provides a conceptual explanation of a specific mathematical equation and its theoretical connections to another field.",
+      "pacer_reason_zh": "本文針對特定的數學方程進行概念性解釋，並探討其與另一領域的理論聯繫。"
+    },
+    {
+      "id": "5b5b1d257dadb619",
+      "title": "Theatre Review: Choir of Man ★★☆☆☆",
+      "url": "https://shkspr.mobi/blog/2026/12/theatre-review-choir-of-man/",
+      "source": "Terence Eden’s Blog",
+      "source_url": "https://shkspr.mobi/blog",
+      "published": "2026-12-17T12:34:47.000Z",
+      "summary_en": "This theatre review provides a critical assessment of the stage show 'Choir of Man', characterizing it as a dull performance that relies on cheap gimmicks like free drinks to entertain the audience. The author ultimately gives the production a low rating, suggesting it lacks genuine substance.",
+      "summary_zh": "這篇劇評對舞台劇《Choir of Man》給出了負面評價，認為演出內容沉悶，僅依賴派發免費啤酒等噱頭來討好觀眾。作者最終給予該劇低分，認為其缺乏實質性的娛樂價值。",
+      "keywords": [
+        "theatre review",
+        "Choir of Man",
+        "critique",
+        "performance",
+        "entertainment"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article is a critical opinion piece that conceptualizes the show's artistic quality and overall experience for the audience.",
+      "pacer_reason_zh": "本文是一篇評論性文章，旨在探討演出品質並闡述觀眾體驗的概念。"
+    },
+    {
+      "id": "ac56995a57c51b97",
+      "title": "Quoting Gilad Edelman",
+      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-18T00:27:27.000Z",
+      "summary_en": "This post highlights concerns regarding the impact of AI-generated content on the literary world, specifically how it disadvantages human writers and erodes reader trust. It suggests that the widespread adoption of automated writing threatens the credibility of traditional publishing gatekeepers.",
+      "summary_zh": "本文探討了人工智慧生成內容對文學界的影響，特別是它如何損害人類作家的權益並削弱讀者的信任。文章指出，廣泛使用自動化寫作可能會摧毀傳統出版體系的公信力。",
+      "keywords": [
+        "AI ethics",
+        "literary credibility",
+        "generative AI",
+        "publishing",
+        "writing"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The content explores the conceptual and ethical implications of AI in literature rather than providing tutorials, data, or references.",
+      "pacer_reason_zh": "內容探討人工智慧在文學應用中的概念與倫理影響，而非教學、數據或參考資料。"
+    },
+    {
+      "id": "73d42aebec9febe0",
+      "title": "UK mountains in the Grand Canyon",
+      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-17T22:32:19.000Z",
+      "summary_en": "Simon Willison developed a tool using AI to visualize whether the Brecon Beacons mountain range would fit inside the Grand Canyon. The project demonstrates the capabilities of generative AI and geospatial data processing, humorously revealing that the mountains would fit if flipped upside down.",
+      "summary_zh": "Simon Willison 開發了一項 AI 工具，用於視覺化英國布雷肯比肯斯山脈是否能放入大峽谷中。該專案展示了生成式 AI 與地理空間數據處理的能力，並幽默地揭示了若將山脈倒置即可放入大峽谷。",
+      "keywords": [
+        "AI",
+        "geospatial",
+        "vibe-coding",
+        "visualization",
+        "generative-ai"
+      ],
+      "pacer": "E",
+      "pacer_reason_en": "The article presents a specific experimental application of AI tools to visualize spatial data and answer a hypothetical question.",
+      "pacer_reason_zh": "本文展示了 AI 工具在視覺化空間數據與回答假設性問題方面的具體實驗性應用。"
+    },
+    {
+      "id": "fc91640e9e6e4ffc",
+      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-17T21:14:21.000Z",
+      "summary_en": "This post highlights the Datasette Paper plugin, a collaborative tool for editing markdown documents directly within Datasette. It features real-time multi-user editing, embedded data widgets, and support for custom SQL queries or interactive views.",
+      "summary_zh": "本文介紹了 Datasette Paper 外掛程式，這是一款能在 Datasette 內部協作編輯 Markdown 文件的新工具。該功能支援多人同步編輯，並可嵌入資料表小工具及自訂 SQL 查詢或互動式檢視。",
+      "keywords": [
+        "Datasette",
+        "Markdown",
+        "Collaborative editing",
+        "Plugin",
+        "Data visualization"
+      ],
+      "pacer": "P",
+      "pacer_reason_en": "The article demonstrates and introduces a specific tool/plugin for software, functioning as a practical guide or showcase for its capabilities.",
+      "pacer_reason_zh": "本文介紹並展示了一款特定的軟體外掛程式，屬於教學與功能演示性質。"
+    },
+    {
+      "id": "f04031cd102b196c",
+      "title": "datasette-enrichments-re2 0.2a0",
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-17T01:02:01.000Z",
+      "summary_en": "Simon Willison released version 0.2a0 of the datasette-enrichments-re2 plugin, which allows users to perform regular expression transformations on SQLite data. This update includes support for Datasette Agent hints, edit previews, and integration with the re2-pyodide library for browser-based usage via WebAssembly.",
+      "summary_zh": "Simon Willison 發布了 datasette-enrichments-re2 外掛程式的 0.2a0 版本，允許使用者對 SQLite 資料執行正規表示式轉換。此次更新加入了對 Datasette Agent 的支援、編輯預覽功能，以及透過 re2-pyodide 函式庫實現的 WebAssembly 瀏覽器端運行能力。",
+      "keywords": [
+        "datasette",
+        "sqlite",
+        "regular-expressions",
+        "pyodide",
+        "data-enrichment"
+      ],
+      "pacer": "R",
+      "pacer_reason_en": "The post serves as a release note and reference for a software update, documenting new features and library integration.",
+      "pacer_reason_zh": "本文為軟體更新的發布說明與參考資料，記錄了新功能與函式庫整合的資訊。"
+    },
+    {
+      "id": "2cab766c5d6e1464",
+      "title": "re2-pyodide v1.1.20261208",
+      "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-17T00:42:42.000Z",
+      "summary_en": "Simon Willison has released re2-pyodide, a wheel that brings Google's secure RE2 regular expression library to the Pyodide/WebAssembly environment. This package acts as a temporary bridge for developers until official support is added to the main google-re2 project.",
+      "summary_zh": "Simon Willison 發布了 re2-pyodide，為 Pyodide/WebAssembly 環境提供了 Google 的 RE2 正則表達式函式庫支援。此套件作為過渡方案，填補了官方尚未支援此環境的空缺，直到未來官方發布正式版本。",
+      "keywords": [
+        "re2",
+        "pyodide",
+        "webassembly",
+        "python",
+        "regular-expressions"
+      ],
+      "pacer": "P",
+      "pacer_reason_en": "The article provides a specific solution and configuration steps (using environment markers) for developers to integrate a missing dependency into their project.",
+      "pacer_reason_zh": "本文提供了具體的解決方案與設定步驟（使用環境標記），引導開發者將缺失的套件整合至其專案中。"
+    },
+    {
+      "id": "63f469cfddb6328f",
+      "title": "The internet didn't get worse, you just got old",
+      "url": "https://seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/",
+      "source": "seangoedecke.com RSS feed",
+      "source_url": "https://seangoedecke.com",
+      "published": "2026-12-18T00:00:00.000Z",
+      "summary_en": "This article explores the phenomenon of why long-term internet users often perceive the web as deteriorating over time. It suggests that this shift in perspective is primarily a result of personal maturation rather than an objective decline in the quality of the internet itself.",
+      "summary_zh": "本文探討了為什麼長期網路使用者常感覺網際網路正在惡化。作者認為這種感知上的轉變，主要是源於個人的心智成熟，而非網際網路品質本身的客觀下降。",
+      "keywords": [
+        "internet culture",
+        "digital nostalgia",
+        "user perception",
+        "aging",
+        "web evolution"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article presents a conceptual framework to explain a social phenomenon and personal perception.",
+      "pacer_reason_zh": "本文提出了一個概念性框架來解釋一種社會現象與個人的感知變化。"
+    },
     {
       "id": "dfa8dbe51b96c363",
       "title": "Anthropic has a new remote browser in Claude",

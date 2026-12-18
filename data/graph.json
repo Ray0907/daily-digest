@@ -1,20 +1,180 @@
 {
   "nodes": [
     {
-      "id": "3c7778c1c260bd4c",
-      "title": "Datasette Enrichments (Datasette Advent Day 16)",
+      "id": "ac56995a57c51b97",
+      "title": "Quoting Gilad Edelman",
       "source": "Simon Willison's Weblog",
       "source_url": "http://simonwillison.net/",
-      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
       "pacer": "C",
       "keywords": [
-        "Datasette",
-        "Enrichments",
-        "Datasette Agent",
-        "Data Transformation",
-        "Geocoding"
+        "AI ethics",
+        "literary credibility",
+        "generative AI",
+        "publishing",
+        "writing"
       ],
-      "published": "2026-12-16T23:54:15.000Z"
+      "published": "2026-12-18T00:27:27.000Z"
+    },
+    {
+      "id": "63f469cfddb6328f",
+      "title": "The internet didn't get worse, you just got old",
+      "source": "seangoedecke.com RSS feed",
+      "source_url": "https://seangoedecke.com",
+      "url": "https://seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/",
+      "pacer": "C",
+      "keywords": [
+        "internet culture",
+        "digital nostalgia",
+        "user perception",
+        "aging",
+        "web evolution"
+      ],
+      "published": "2026-12-18T00:00:00.000Z"
+    },
+    {
+      "id": "73d42aebec9febe0",
+      "title": "UK mountains in the Grand Canyon",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+      "pacer": "E",
+      "keywords": [
+        "AI",
+        "geospatial",
+        "vibe-coding",
+        "visualization",
+        "generative-ai"
+      ],
+      "published": "2026-12-17T22:32:19.000Z"
+    },
+    {
+      "id": "fc91640e9e6e4ffc",
+      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+      "pacer": "P",
+      "keywords": [
+        "Datasette",
+        "Markdown",
+        "Collaborative editing",
+        "Plugin",
+        "Data visualization"
+      ],
+      "published": "2026-12-17T21:14:21.000Z"
+    },
+    {
+      "id": "fe4fb3ade2cc7ba4",
+      "title": "Pell’s equation and Chebyshev’s polynomials",
+      "source": "John D. Cook",
+      "source_url": "https://www.johndcook.com/blog",
+      "url": "https://www.johndcook.com/blog/2026/12/17/pell-chebyshev/",
+      "pacer": "C",
+      "keywords": [
+        "Pell's equation",
+        "Chebyshev polynomials",
+        "number theory",
+        "Diophantine equation",
+        "mathematics history"
+      ],
+      "published": "2026-12-17T17:09:41.000Z"
+    },
+    {
+      "id": "5b5b1d257dadb619",
+      "title": "Theatre Review: Choir of Man ★★☆☆☆",
+      "source": "Terence Eden’s Blog",
+      "source_url": "https://shkspr.mobi/blog",
+      "url": "https://shkspr.mobi/blog/2026/12/theatre-review-choir-of-man/",
+      "pacer": "C",
+      "keywords": [
+        "theatre review",
+        "Choir of Man",
+        "critique",
+        "performance",
+        "entertainment"
+      ],
+      "published": "2026-12-17T12:34:47.000Z"
+    },
+    {
+      "id": "7e33c38ff75232b8",
+      "title": "I’M COMING WITH YOU",
+      "source": "the singularity is nearer",
+      "source_url": "https://geohot.github.io//blog/",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/12/17/coming-with-you.html",
+      "pacer": "C",
+      "keywords": [
+        "AI",
+        "Futurism",
+        "Transhumanism",
+        "Technology",
+        "Singularity"
+      ],
+      "published": "2026-12-17T05:00:00.000Z"
+    },
+    {
+      "id": "fcac719b15c62977",
+      "title": "A Lean introduction to dependent types",
+      "source": "Eli Bendersky's website",
+      "source_url": "https://eli.thegreenplace.net/",
+      "url": "https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/",
+      "pacer": "C",
+      "keywords": [
+        "Lean 4",
+        "dependent types",
+        "functional programming",
+        "type theory",
+        "formal verification"
+      ],
+      "published": "2026-12-17T01:56:00.000Z"
+    },
+    {
+      "id": "f04031cd102b196c",
+      "title": "datasette-enrichments-re2 0.2a0",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
+      "pacer": "R",
+      "keywords": [
+        "datasette",
+        "sqlite",
+        "regular-expressions",
+        "pyodide",
+        "data-enrichment"
+      ],
+      "published": "2026-12-17T01:02:01.000Z"
+    },
+    {
+      "id": "2cab766c5d6e1464",
+      "title": "re2-pyodide v1.1.20261208",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
+      "pacer": "P",
+      "keywords": [
+        "re2",
+        "pyodide",
+        "webassembly",
+        "python",
+        "regular-expressions"
+      ],
+      "published": "2026-12-17T00:42:42.000Z"
+    },
+    {
+      "id": "dd306109e76e9b5c",
+      "title": "Superintelligence Is Not a Useful Concept",
+      "source": "Fernando Borretti",
+      "source_url": "https://borretti.me/",
+      "url": "https://borretti.me/article/superintelligence-is-not-a-useful-concept",
+      "pacer": "C",
+      "keywords": [
+        "superintelligence",
+        "AI ontology",
+        "AI safety",
+        "artificial intelligence",
+        "framework"
+      ],
+      "published": "2026-12-17T00:00:00.000Z"
     },
     {
       "id": "f62a50479ca50cd1",
@@ -31,54 +191,6 @@
         "Cory Doctorow"
       ],
       "published": "2026-12-16T22:54:32.000Z"
-    },
-    {
-      "id": "3c7778c1c260bd4c",
-      "title": "datasette-enrichments 0.7a0",
-      "source": "Simon Willison's Weblog",
-      "source_url": "http://simonwillison.net/",
-      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-      "pacer": "R",
-      "keywords": [
-        "Datasette",
-        "enrichments",
-        "data transformation",
-        "modal UI",
-        "Datasette Agent"
-      ],
-      "published": "2026-12-16T22:37:40.000Z"
-    },
-    {
-      "id": "97b54fc9f57a3373",
-      "title": "xkcd 3338: Internet Friends",
-      "source": "Simon Willison's Weblog",
-      "source_url": "http://simonwillison.net/",
-      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
-      "pacer": "R",
-      "keywords": [
-        "xkcd",
-        "internet-history",
-        "ai",
-        "generative-ai",
-        "webcomic"
-      ],
-      "published": "2026-12-16T22:17:40.000Z"
-    },
-    {
-      "id": "7ba05cd5e5d14979",
-      "title": "California Brown Pelican",
-      "source": "Simon Willison's Weblog",
-      "source_url": "http://simonwillison.net/",
-      "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
-      "pacer": "E",
-      "keywords": [
-        "California Brown Pelican",
-        "wildlife",
-        "ocean conditions",
-        "International Bird Rescue",
-        "conservation"
-      ],
-      "published": "2026-12-16T16:35:00.000Z"
     },
     {
       "id": "81460fdccd766947",
@@ -127,22 +239,6 @@
         "Infrastructure"
       ],
       "published": "2026-12-16T08:45:00.000Z"
-    },
-    {
-      "id": "b84ea4c7f761c909",
-      "title": "datasette 1.0a49",
-      "source": "Simon Willison's Weblog",
-      "source_url": "http://simonwillison.net/",
-      "url": "https://simonwillison.net/2026/Dec/16/datasette/",
-      "pacer": "R",
-      "keywords": [
-        "Datasette",
-        "SQL",
-        "API",
-        "software release",
-        "database"
-      ],
-      "published": "2026-12-16T05:30:37.000Z"
     },
     {
       "id": "b0c7c451e8732056",
@@ -367,22 +463,6 @@
         "power dynamics"
       ],
       "published": "2026-12-15T05:00:00.000Z"
-    },
-    {
-      "id": "1747448e162be7ad",
-      "title": "New discrete logarithm algorithm",
-      "source": "John D. Cook",
-      "source_url": "https://www.johndcook.com/blog",
-      "url": "https://www.johndcook.com/blog/2026/12/14/binary-field-discrete-log/",
-      "pacer": "C",
-      "keywords": [
-        "discrete logarithm",
-        "cryptography",
-        "algorithm",
-        "mathematics",
-        "field theory"
-      ],
-      "published": "2026-12-15T02:00:05.000Z"
     },
     {
       "id": "125571b4f0f8a0db",
@@ -671,22 +751,6 @@
         "Space Industry"
       ],
       "published": "2026-12-12T13:02:22.000Z"
-    },
-    {
-      "id": "fb76b47029ba23c3",
-      "title": "Book Review: 81 Jokes for the ZX-81 by Rob Manuel ★★★★★",
-      "source": "Terence Eden’s Blog",
-      "source_url": "https://shkspr.mobi/blog",
-      "url": "https://shkspr.mobi/blog/2026/12/book-review-81-jokes-for-the-zx-81-by-rob-manuel/",
-      "pacer": "A",
-      "keywords": [
-        "ZX-81",
-        "Rob Manuel",
-        "Book Review",
-        "Computer Art",
-        "Minimalism"
-      ],
-      "published": "2026-12-12T12:34:39.000Z"
     },
     {
       "id": "344e4e1d8aa51070",
@@ -1569,22 +1633,6 @@
       "published": "2026-12-04T12:07:37.000Z"
     },
     {
-      "id": "b3ff4e792e59e6a2",
-      "title": "AI mathematics does not rely on brute force",
-      "source": "seangoedecke.com RSS feed",
-      "source_url": "https://seangoedecke.com",
-      "url": "https://seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/",
-      "pacer": "C",
-      "keywords": [
-        "AI",
-        "Mathematics",
-        "Computation",
-        "Logic",
-        "Artificial Intelligence"
-      ],
-      "published": "2026-12-04T00:00:00.000Z"
-    },
-    {
       "id": "966dc54030769c5d",
       "title": "Jensen Huang’s timeline may be falling apart",
       "source": "Marcus on AI",
@@ -2257,22 +2305,6 @@
       "published": "2026-11-23T00:00:00.000Z"
     },
     {
-      "id": "37c418a013e851b7",
-      "title": "slopcore",
-      "source": "the singularity is nearer",
-      "source_url": "https://geohot.github.io//blog/",
-      "url": "https://geohot.github.io//blog/jekyll/update/2026/11/23/slopcore.html",
-      "pacer": "C",
-      "keywords": [
-        "AI",
-        "accelerationism",
-        "slopcore",
-        "techno-optimism",
-        "doomerism"
-      ],
-      "published": "2026-11-22T16:00:00.000Z"
-    },
-    {
       "id": "e0e6f4639044a70b",
       "title": "Notes on the discrete Fourier transform (DFT)",
       "source": "Eli Bendersky's website",
@@ -2367,22 +2399,6 @@
         "tech trends"
       ],
       "published": "2026-11-20T14:20:06.000Z"
-    },
-    {
-      "id": "75849af9873330dd",
-      "title": "Re: Riemann",
-      "source": "Fernando Borretti",
-      "source_url": "https://borretti.me/",
-      "url": "https://borretti.me/article/re-riemann",
-      "pacer": "C",
-      "keywords": [
-        "Nietzsche",
-        "Philosophy",
-        "Existentialism",
-        "Humanity",
-        "Metaphor"
-      ],
-      "published": "2026-11-20T13:00:00.000Z"
     },
     {
       "id": "d9af8902cca988a1",
@@ -3519,22 +3535,6 @@
         "American culture"
       ],
       "published": "2026-10-01T11:00:00.000Z"
-    },
-    {
-      "id": "245a9ce608a8c159",
-      "title": "Summary of reading: July - September 2026",
-      "source": "Eli Bendersky's website",
-      "source_url": "https://eli.thegreenplace.net/",
-      "url": "https://eli.thegreenplace.net/2026/summary-of-reading-july-september-2026/",
-      "pacer": "R",
-      "keywords": [
-        "book reviews",
-        "reading list",
-        "literature",
-        "history",
-        "Eli Bendersky"
-      ],
-      "published": "2026-10-01T00:05:00.000Z"
     },
     {
       "id": "9260fbee6d07d79e",
@@ -5333,16 +5333,6 @@
         "algorithms"
       ],
       "strength": 0.8
-    },
-    {
-      "source": "8835fa7d5363f277",
-      "target": "1747448e162be7ad",
-      "shared_keywords": [
-        "discrete logarithm",
-        "cryptography",
-        "mathematics"
-      ],
-      "strength": 0.6
     },
     {
       "source": "4a556f532d07338a",
