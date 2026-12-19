@@ -1,20 +1,100 @@
 {
   "nodes": [
     {
-      "id": "ac56995a57c51b97",
-      "title": "Quoting Gilad Edelman",
+      "id": "33c5e0af4795b598",
+      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
       "source": "Simon Willison's Weblog",
       "source_url": "http://simonwillison.net/",
-      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+      "pacer": "P",
+      "keywords": [
+        "Datasette",
+        "open-data",
+        "plugins",
+        "Socrata",
+        "data-import"
+      ],
+      "published": "2026-12-18T21:31:00.000Z"
+    },
+    {
+      "id": "d4285496f8e413a4",
+      "title": "datasette-import-from-url 0.1a1",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+      "pacer": "R",
+      "keywords": [
+        "datasette",
+        "plugin",
+        "data",
+        "import",
+        "software release"
+      ],
+      "published": "2026-12-18T19:58:31.000Z"
+    },
+    {
+      "id": "dfed14ff9fe8d32f",
+      "title": "datasette-open-data-search 0.1a0",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+      "pacer": "R",
+      "keywords": [
+        "datasette",
+        "open-data",
+        "plugin",
+        "software-release",
+        "simon-willison"
+      ],
+      "published": "2026-12-18T19:54:46.000Z"
+    },
+    {
+      "id": "d93f4de4d095be2d",
+      "title": "ijson-pyodide 3.6.0.post1",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+      "pacer": "P",
+      "keywords": [
+        "ijson",
+        "pyodide",
+        "webassembly",
+        "python",
+        "datasette-lite"
+      ],
+      "published": "2026-12-18T17:30:39.000Z"
+    },
+    {
+      "id": "a1d5156aea52d709",
+      "title": "datasette-unsafe-root-for-all 0.1a0",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+      "pacer": "P",
+      "keywords": [
+        "datasette",
+        "plugin",
+        "development",
+        "root-access",
+        "python"
+      ],
+      "published": "2026-12-18T15:33:37.000Z"
+    },
+    {
+      "id": "a0bdc5e37f01a376",
+      "title": "Stumbling into an interesting problem",
+      "source": "John D. Cook",
+      "source_url": "https://www.johndcook.com/blog",
+      "url": "https://www.johndcook.com/blog/2026/12/18/stumbling-into-an-interesting-problem/",
       "pacer": "C",
       "keywords": [
-        "AI ethics",
-        "literary credibility",
-        "generative AI",
-        "publishing",
-        "writing"
+        "Pell's equation",
+        "mathematics",
+        "number theory",
+        "John D. Cook",
+        "mathematical writing"
       ],
-      "published": "2026-12-18T00:27:27.000Z"
+      "published": "2026-12-18T12:09:47.000Z"
     },
     {
       "id": "63f469cfddb6328f",
@@ -33,36 +113,20 @@
       "published": "2026-12-18T00:00:00.000Z"
     },
     {
-      "id": "73d42aebec9febe0",
-      "title": "UK mountains in the Grand Canyon",
-      "source": "Simon Willison's Weblog",
-      "source_url": "http://simonwillison.net/",
-      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
-      "pacer": "E",
+      "id": "164162e8cf9b192e",
+      "title": "If We’re Not Being Honest, This Whole Thing Is Stupid",
+      "source": "Jim Nielsen’s Blog",
+      "source_url": "https://blog.jim-nielsen.com/",
+      "url": "https://blog.jim-nielsen.com/2026/be-honest-or-this-is-stupid/",
+      "pacer": "C",
       "keywords": [
         "AI",
-        "geospatial",
-        "vibe-coding",
-        "visualization",
-        "generative-ai"
+        "Transparency",
+        "Tech Culture",
+        "Content Quality",
+        "Context"
       ],
-      "published": "2026-12-17T22:32:19.000Z"
-    },
-    {
-      "id": "fc91640e9e6e4ffc",
-      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
-      "source": "Simon Willison's Weblog",
-      "source_url": "http://simonwillison.net/",
-      "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
-      "pacer": "P",
-      "keywords": [
-        "Datasette",
-        "Markdown",
-        "Collaborative editing",
-        "Plugin",
-        "Data visualization"
-      ],
-      "published": "2026-12-17T21:14:21.000Z"
+      "published": "2026-12-17T19:00:00.000Z"
     },
     {
       "id": "fe4fb3ade2cc7ba4",
@@ -127,38 +191,6 @@
         "formal verification"
       ],
       "published": "2026-12-17T01:56:00.000Z"
-    },
-    {
-      "id": "f04031cd102b196c",
-      "title": "datasette-enrichments-re2 0.2a0",
-      "source": "Simon Willison's Weblog",
-      "source_url": "http://simonwillison.net/",
-      "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
-      "pacer": "R",
-      "keywords": [
-        "datasette",
-        "sqlite",
-        "regular-expressions",
-        "pyodide",
-        "data-enrichment"
-      ],
-      "published": "2026-12-17T01:02:01.000Z"
-    },
-    {
-      "id": "2cab766c5d6e1464",
-      "title": "re2-pyodide v1.1.20261208",
-      "source": "Simon Willison's Weblog",
-      "source_url": "http://simonwillison.net/",
-      "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
-      "pacer": "P",
-      "keywords": [
-        "re2",
-        "pyodide",
-        "webassembly",
-        "python",
-        "regular-expressions"
-      ],
-      "published": "2026-12-17T00:42:42.000Z"
     },
     {
       "id": "dd306109e76e9b5c",
@@ -399,22 +431,6 @@
         "The Old New Thing"
       ],
       "published": "2026-12-15T15:00:00.000Z"
-    },
-    {
-      "id": "15f25914b6cb8c1c",
-      "title": "Major Generalization of Fermat’s Theorem",
-      "source": "John D. Cook",
-      "source_url": "https://www.johndcook.com/blog",
-      "url": "https://www.johndcook.com/blog/2026/12/15/beal-conjecture-proved/",
-      "pacer": "C",
-      "keywords": [
-        "Fermat's Last Theorem",
-        "Beal's Conjecture",
-        "Mathematics",
-        "Number Theory",
-        "OpenAI"
-      ],
-      "published": "2026-12-15T14:38:31.000Z"
     },
     {
       "id": "420cb118974bfd99",
@@ -1407,22 +1423,6 @@
         "perception"
       ],
       "published": "2026-12-07T23:00:00.000Z"
-    },
-    {
-      "id": "422dd61c3e6f2cc4",
-      "title": "Netlitics: Mentions for My Netlify Sites",
-      "source": "Jim Nielsen’s Blog",
-      "source_url": "https://blog.jim-nielsen.com/",
-      "url": "https://blog.jim-nielsen.com/2026/netlitics/",
-      "pacer": "P",
-      "keywords": [
-        "Netlify",
-        "Analytics",
-        "Web App",
-        "Traffic",
-        "Monitoring"
-      ],
-      "published": "2026-12-07T19:00:00.000Z"
     },
     {
       "id": "9e283df69321e9d3",

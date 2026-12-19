@@ -1,6 +1,186 @@
 {
-  "last_updated": "2026-12-18T01:03:15.752Z",
+  "last_updated": "2026-12-19T01:01:42.591Z",
   "articles": [
+    {
+      "id": "164162e8cf9b192e",
+      "title": "If We’re Not Being Honest, This Whole Thing Is Stupid",
+      "url": "https://blog.jim-nielsen.com/2026/be-honest-or-this-is-stupid/",
+      "source": "Jim Nielsen’s Blog",
+      "source_url": "https://blog.jim-nielsen.com/",
+      "published": "2026-12-17T19:00:00.000Z",
+      "summary_en": "The article critiques the trend of omitting critical context and transparency in the tech industry, particularly regarding AI-driven achievements. It advocates for honest, substantive reporting over superficial success stories, highlighting the need for real-world details to ensure credibility.",
+      "summary_zh": "本文批判了科技產業中常見的誇大敘事，特別是 AI 領域中缺乏透明度與關鍵背景的現象。作者主張應提供誠實且具實質性的細節，而非為了博取關注而捨棄真實情況，並強調資訊透明對於建立信任的重要性。",
+      "keywords": [
+        "AI",
+        "Transparency",
+        "Tech Culture",
+        "Content Quality",
+        "Context"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article is a conceptual piece reflecting on the nature of discourse, honesty, and the value of contextual information in tech content.",
+      "pacer_reason_zh": "本文屬於概念性論述，探討技術領域中的論述本質、誠信價值以及背景資訊的重要性。"
+    },
+    {
+      "id": "a0bdc5e37f01a376",
+      "title": "Stumbling into an interesting problem",
+      "url": "https://www.johndcook.com/blog/2026/12/18/stumbling-into-an-interesting-problem/",
+      "source": "John D. Cook",
+      "source_url": "https://www.johndcook.com/blog",
+      "published": "2026-12-18T12:09:47.000Z",
+      "summary_en": "The author discusses the mathematical tradition of using the current year as a parameter in equations, specifically exploring Pell's equation with n = 2026. This reveals how arbitrary numerical choices can lead to unexpected and interesting mathematical complexities.",
+      "summary_zh": "作者討論了在數學寫作中將當前年份作為參數的習慣，並以佩爾方程（Pell's equation）n = 2026 為例進行探討。這說明了看似隨意的數值選擇有時會引發出乎意料且有趣的數學問題。",
+      "keywords": [
+        "Pell's equation",
+        "mathematics",
+        "number theory",
+        "John D. Cook",
+        "mathematical writing"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The post explains a mathematical concept and the thought process behind choosing specific parameters for equations.",
+      "pacer_reason_zh": "該文章解釋了一個數學概念，以及在選擇方程式參數背後的思考過程。"
+    },
+    {
+      "id": "33c5e0af4795b598",
+      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-18T21:31:00.000Z",
+      "summary_en": "This post introduces two new Datasette plugins that simplify the process of importing external data. The tools allow users to import CSV, TSV, and JSON files via URL and search Socrata government open data portals directly from the Datasette interface.",
+      "summary_zh": "這篇文章介紹了兩款新的 Datasette 外掛程式，旨在簡化外部資料的匯入流程。使用者可以透過 URL 匯入 CSV、TSV 和 JSON 檔案，並能直接在 Datasette 介面中搜尋 Socrata 政府開放資料入口網站。",
+      "keywords": [
+        "Datasette",
+        "open-data",
+        "plugins",
+        "Socrata",
+        "data-import"
+      ],
+      "pacer": "P",
+      "pacer_reason_en": "The article demonstrates how to use new plugins to perform specific tasks, serving as a tutorial for Datasette users.",
+      "pacer_reason_zh": "本文展示了如何使用新的外掛程式來執行特定任務，為 Datasette 使用者提供了操作教學。"
+    },
+    {
+      "id": "d4285496f8e413a4",
+      "title": "datasette-import-from-url 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-18T19:58:31.000Z",
+      "summary_en": "Simon Willison has released version 0.1a1 of the datasette-import-from-url plugin. This tool allows users to import data directly from a URL into a Datasette instance.",
+      "summary_zh": "Simon Willison 發布了 datasette-import-from-url 外掛程式的 0.1a1 版本。此工具讓使用者能夠直接從網址將資料匯入 Datasette 實例中。",
+      "keywords": [
+        "datasette",
+        "plugin",
+        "data",
+        "import",
+        "software release"
+      ],
+      "pacer": "R",
+      "pacer_reason_en": "The content acts as a brief reference or announcement for a specific software release.",
+      "pacer_reason_zh": "內容主要作為特定軟體發布的簡短參考或公告。"
+    },
+    {
+      "id": "dfed14ff9fe8d32f",
+      "title": "datasette-open-data-search 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-18T19:54:46.000Z",
+      "summary_en": "Simon Willison has released version 0.1a0 of the datasette-open-data-search plugin. This tool was recently featured in an advent video showcasing new Datasette ecosystem developments.",
+      "summary_zh": "Simon Willison 發布了 datasette-open-data-search 外掛程式的 0.1a0 版本。該工具在最近的技術演示影片中首次亮相，展示了 Datasette 生態系統的最新功能。",
+      "keywords": [
+        "datasette",
+        "open-data",
+        "plugin",
+        "software-release",
+        "simon-willison"
+      ],
+      "pacer": "R",
+      "pacer_reason_en": "The post acts as a brief release announcement or reference for a new software plugin version.",
+      "pacer_reason_zh": "該文章作為軟體外掛程式新版本的發布公告或參考資料。"
+    },
+    {
+      "id": "d93f4de4d095be2d",
+      "title": "ijson-pyodide 3.6.0.post1",
+      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-18T17:30:39.000Z",
+      "summary_en": "Simon Willison has released ijson-pyodide, a stop-gap WebAssembly wheel for the ijson library to support Pyodide environments. This utility allows developers to seamlessly integrate JSON streaming capabilities into Pyodide projects like Datasette Lite by using conditional dependencies in their pyproject.toml.",
+      "summary_zh": "Simon Willison 發布了 ijson-pyodide，這是一個為 ijson 函式庫提供的臨時 WebAssembly wheel，旨在支援 Pyodide 環境。開發者可以透過在 pyproject.toml 中設定條件依賴，將 JSON 串流功能整合進 Datasette Lite 等 Pyodide 專案中。",
+      "keywords": [
+        "ijson",
+        "pyodide",
+        "webassembly",
+        "python",
+        "datasette-lite"
+      ],
+      "pacer": "P",
+      "pacer_reason_en": "The post provides a specific release and a code snippet demonstrating how to implement the library as a dependency in a project.",
+      "pacer_reason_zh": "該文章發布了特定軟體版本，並提供了程式碼片段，示範如何在專案中將該函式庫設定為依賴項。"
+    },
+    {
+      "id": "a1d5156aea52d709",
+      "title": "datasette-unsafe-root-for-all 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-18T15:33:37.000Z",
+      "summary_en": "Simon Willison has released a new Datasette plugin called 'datasette-unsafe-root-for-all', which forces a root session for all requests. This tool is designed specifically to simplify local development and testing of new plugins.",
+      "summary_zh": "Simon Willison 發布了一個名為 'datasette-unsafe-root-for-all' 的 Datasette 外掛，該外掛會強制將所有請求設定為 root 權限。此工具旨在簡化本地開發環境並便於測試新的外掛程式。",
+      "keywords": [
+        "datasette",
+        "plugin",
+        "development",
+        "root-access",
+        "python"
+      ],
+      "pacer": "P",
+      "pacer_reason_en": "The post provides a specific tool and instructions on how to use it for local development tasks.",
+      "pacer_reason_zh": "該文章提供了一個特定的工具，並說明了如何在本地開發任務中使用它。"
+    },
+    {
+      "id": "e80cb4a54bf6eb10",
+      "title": "Quoting Hang Xu",
+      "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-18T08:03:51.000Z",
+      "summary_en": "This post highlights a paradigm shift in AI-assisted development where designers act as de-constructors rather than builders. By using generative AI, the workflow changes from building up an MVP to refining and removing excess features from overly complex initial outputs.",
+      "summary_zh": "這篇文章探討了人工智慧輔助開發的典範轉移，設計師的角色從「構建者」轉變為「解構者」。透過生成式 AI，開發流程從原本的從小規模 MVP 擴展，轉變為從過度複雜的初步產出中進行刪減與精簡。",
+      "keywords": [
+        "AI",
+        "generative-ai",
+        "coding-agents",
+        "product-design",
+        "workflow"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article explains a new conceptual framework for software development under the influence of AI tools.",
+      "pacer_reason_zh": "這篇文章解釋了在 AI 工具影響下，軟體開發的一種新的概念性框架。"
+    },
+    {
+      "id": "b08a8c21b977119f",
+      "title": "llm-openai-via-codex 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-18T07:10:13.000Z",
+      "summary_en": "Simon Willison has released version 0.1a1 of the llm-openai-via-codex plugin. This update ensures compatibility with the latest LLM releases, allowing users to access models using their existing OpenAI sessions and billing.",
+      "summary_zh": "Simon Willison 發布了 llm-openai-via-codex 外掛程式的 0.1a1 版本。此更新確保了與最新 LLM 版本的相容性，讓使用者能透過現有的 OpenAI 帳號來使用模型並進行計費。",
+      "keywords": [
+        "LLM",
+        "OpenAI",
+        "plugin",
+        "software release",
+        "Codex"
+      ],
+      "pacer": "P",
+      "pacer_reason_en": "This is a software release announcement providing a tool for users to implement a specific functionality.",
+      "pacer_reason_zh": "這是一篇軟體發布公告，為使用者提供實作特定功能的工具。"
+    },
     {
       "id": "fcac719b15c62977",
       "title": "A Lean introduction to dependent types",
