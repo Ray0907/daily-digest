@@ -1,6 +1,186 @@
 {
-  "last_updated": "2026-12-19T01:01:42.591Z",
+  "last_updated": "2026-12-20T00:12:56.142Z",
   "articles": [
+    {
+      "id": "6701adee8b717446",
+      "title": "Baldur’s Gate II",
+      "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+      "source": "The Digital Antiquarian",
+      "source_url": "https://www.filfre.net/",
+      "published": "2026-12-18T17:06:53.000Z",
+      "summary_en": "This article explores the development history of the iconic RPG Baldur’s Gate II, focusing on the challenges of managing scope creep during the production of Infinity Engine games. It highlights how the team continuously expanded content, leading to a massive and detailed final product.",
+      "summary_zh": "本文探討了經典角色扮演遊戲《柏德之門 2》的開發歷程，重點分析了「無限引擎」遊戲在製作過程中如何應對範圍蔓延（scope creep）的挑戰。文章描述了開發團隊不斷填充內容的過程，最終打造出極其龐大且細緻的遊戲世界。",
+      "keywords": [
+        "Baldur’s Gate II",
+        "Infinity Engine",
+        "Game Development",
+        "Scope Creep",
+        "RPG"
+      ],
+      "pacer": "E",
+      "pacer_reason_en": "The article functions as a historical case study regarding game development practices and project management challenges.",
+      "pacer_reason_zh": "本文作為關於遊戲開發實務與專案管理挑戰的歷史案例研究。"
+    },
+    {
+      "id": "9eeb7ef326f15310",
+      "title": "Reading List 12/19/26",
+      "url": "https://www.construction-physics.com/p/reading-list-121926",
+      "source": "Construction Physics",
+      "source_url": "https://www.construction-physics.com/",
+      "published": "2026-12-19T13:02:24.000Z",
+      "summary_en": "This digest covers a diverse range of industrial and economic topics, including the current state of the US housing market and China's automotive manufacturing surplus. It also highlights future energy outlooks and significant financial developments in the geothermal sector.",
+      "summary_zh": "本篇摘要涵蓋了多項產業與經濟議題，包括美國房地產市場現況與中國汽車製造產能過剩問題。同時亦探討了能源市場的未來需求，以及地熱能源領域獲得的重大財務挹注。",
+      "keywords": [
+        "housing market",
+        "manufacturing capacity",
+        "geothermal energy",
+        "oil and gas",
+        "economic trends"
+      ],
+      "pacer": "R",
+      "pacer_reason_en": "The article serves as a curated list of links and topics acting as reference material for current industry developments.",
+      "pacer_reason_zh": "本文作為一系列連結與主題的整理清單，旨在提供當前產業發展的參考資訊。"
+    },
+    {
+      "id": "da2d6ab50ca05669",
+      "title": "This Week in Package Management: 19 December 2026",
+      "url": "https://nesbitt.io/2026/12/19/this-week-in-package-management.html",
+      "source": "Andrew Nesbitt",
+      "source_url": "https://nesbitt.io/",
+      "published": "2026-12-19T10:00:00.000Z",
+      "summary_en": "This update covers recent developments in package management, highlighting security deprecations for npm tokens and new GitHub security features for Python packages. It also notes critical security patches for OpenTofu and infrastructure improvements, such as OIDC-based GitHub App authentication and the release of Bun 1.5.",
+      "summary_zh": "本週重點報導套件管理領域的動態，包括 npm 移除直接發布權限的時程以及 GitHub 針對 Python 套件推出的安全防火牆功能。此外，OpenTofu 修復了路徑遍歷漏洞，GitHub 引入了基於 OIDC 的應用程式驗證，Bun 1.5 版本則加入了編譯器與工具鏈等重大更新。",
+      "keywords": [
+        "package management",
+        "npm",
+        "OpenTofu",
+        "security",
+        "Bun"
+      ],
+      "pacer": "R",
+      "pacer_reason_en": "The article functions as a periodic reference digest, curating news and updates across the package management ecosystem.",
+      "pacer_reason_zh": "本文屬於定期匯整的產業快訊，彙整了套件管理生態系中的最新消息與更新內容，屬於參考資料性質。"
+    },
+    {
+      "id": "f3d91d99b09a86a7",
+      "title": "Fermat’s Latest Theorem",
+      "url": "https://www.johndcook.com/blog/2026/12/19/fermats-latest-theorem/",
+      "source": "John D. Cook",
+      "source_url": "https://www.johndcook.com/blog",
+      "published": "2026-12-19T16:52:15.000Z",
+      "summary_en": "The article clarifies a common misconception regarding Fermat's Last Theorem, noting that it was not actually Fermat's final mathematical problem. It highlights that Fermat continued to propose new challenges, such as a specific problem posed in 1641, well after his famous conjecture.",
+      "summary_zh": "本文釐清了關於費馬最後定理的常見誤解，指出該定理並非費馬一生中最後提出的數學問題。文中說明在 1637 年提出該猜想後，費馬在 1641 年仍持續提出新的數學挑戰。",
+      "keywords": [
+        "Fermat's Last Theorem",
+        "Mathematics",
+        "History of Math",
+        "Pierre de Fermat",
+        "Andrew Wiles"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The content explains the historical context and conceptual correction of a mathematical theory.",
+      "pacer_reason_zh": "內容旨在解釋數學理論的歷史背景並修正相關概念。"
+    },
+    {
+      "id": "104e83013e8fdd63",
+      "title": "Connecting statistics and complex analysis",
+      "url": "https://www.johndcook.com/blog/2026/12/19/r-variance/",
+      "source": "John D. Cook",
+      "source_url": "https://www.johndcook.com/blog",
+      "published": "2026-12-19T15:48:25.000Z",
+      "summary_en": "This article discusses a recent paper by Teng Zhang that explores the mathematical relationship between basic statistics and complex analysis. It focuses on the concept of 'r-variance' for polynomial zeros, highlighting how statistical metrics can provide new insights into complex function theory.",
+      "summary_zh": "本文介紹了張騰（Teng Zhang）的一篇論文，探討了基礎統計學與複分析之間的數學聯繫。文章重點介紹了多項式零點的「r-變異數」（r-variance）概念，展示了統計指標如何為複變函數理論提供新的視角。",
+      "keywords": [
+        "statistics",
+        "complex analysis",
+        "polynomials",
+        "r-variance",
+        "mathematics"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article explains a theoretical connection between two mathematical fields and defines new conceptual mathematical terms.",
+      "pacer_reason_zh": "本文解釋了兩個數學領域之間的理論聯繫，並定義了新的數學概念術語。"
+    },
+    {
+      "id": "ef6a4e393de341ce",
+      "title": "Brilliant Computer Chip Diné Weaving",
+      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+      "source": "Ken Shirriff's blog",
+      "source_url": "http://www.righto.com/",
+      "published": "2026-12-19T17:56:10.252Z",
+      "summary_en": "Navajo weaver Marilou Schultz creates intricate textile art inspired by silicon chips, blending traditional indigenous techniques with modern electronic history. Her latest work, the 'Brilliant Computer Chip Diné Weaving,' commemorates the 1967 LM100 voltage regulator, highlighting the intersection of cultural heritage and technological evolution.",
+      "summary_zh": "納瓦荷族編織藝術家 Marilou Schultz 將傳統編織工藝與現代積體電路設計相結合，創作出以矽晶片為靈感的藝術作品。她最新的編織作品展現了 1967 年歷史性的 LM100 電壓調節器，呈現了文化傳統與科技演進之間的獨特交匯。",
+      "keywords": [
+        "Navajo weaving",
+        "Marilou Schultz",
+        "LM100",
+        "textile art",
+        "semiconductor history"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article provides a conceptual exploration of how traditional art forms can be used to interpret and preserve the history of modern technology.",
+      "pacer_reason_zh": "本文提供了概念性的探討，說明如何透過傳統藝術形式來詮釋並保存現代科技的歷史。"
+    },
+    {
+      "id": "f9e4a8e9a516b77c",
+      "title": "Book Review: The End of Everything by M. John Harrison ★⯪☆☆☆",
+      "url": "https://shkspr.mobi/blog/2026/12/book-review-the-end-of-everything-by-m-john-harrison/",
+      "source": "Terence Eden’s Blog",
+      "source_url": "https://shkspr.mobi/blog",
+      "published": "2026-12-19T12:34:11.000Z",
+      "summary_en": "The author provides a harsh review of M. John Harrison's 'The End of Everything,' describing it as a disappointing work filled with tired science fiction clichés. The critique highlights the book's poor pacing, lack of substance, and failure to evoke interest or atmosphere.",
+      "summary_zh": "作者對 M. John Harrison 的《The End of Everything》給予了負面評價，認為這是一部充滿科幻老套情節的平庸之作。評論指出該書節奏混亂、內容缺乏深度，且未能成功營造出吸引讀者的氛圍。",
+      "keywords": [
+        "book review",
+        "science fiction",
+        "literary criticism",
+        "The End of Everything",
+        "M. John Harrison"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article is a critical essay providing a subjective evaluation and conceptual breakdown of the book's narrative style.",
+      "pacer_reason_zh": "本文是一篇評論文章，針對書籍的敘事風格提供了主觀的評估與觀念分析。"
+    },
+    {
+      "id": "b56803ea069f393b",
+      "title": "Crossing the unread book event horizon",
+      "url": "https://shkspr.mobi/blog/2026/12/crossing-the-unread-book-event-horizon/",
+      "source": "Terence Eden’s Blog",
+      "source_url": "https://shkspr.mobi/blog",
+      "published": "2026-12-18T12:34:16.000Z",
+      "summary_en": "The author reflects on the childhood ambition of reading every book in their local library, illustrating the gap between naive optimism and the reality of exponential knowledge growth. The piece uses this personal anecdote as a metaphor for the 'unread book event horizon,' where the sheer volume of information makes exhaustive consumption impossible.",
+      "summary_zh": "作者回憶起兒時想讀遍當地圖書館所有藏書的天真夢想，以此比喻知識成長超越個人閱讀能力的「未讀書籍事件視界」。文章探討了面對海量資訊時，人類從無窮抱負到承認限制的心理變化。",
+      "keywords": [
+        "reading",
+        "books",
+        "literacy",
+        "ambition",
+        "knowledge"
+      ],
+      "pacer": "A",
+      "pacer_reason_en": "The article uses the author's childhood library anecdote as an analogy for the broader concept of information overload.",
+      "pacer_reason_zh": "文章利用作者童年的圖書館軼事，作為對資訊超載這一廣泛概念的類比。"
+    },
+    {
+      "id": "c67c8d9b0a496c7d",
+      "title": "Quoting Maciej Cegłowski",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-19T21:53:24.000Z",
+      "summary_en": "The article highlights a significant disconnect in how different professions perceive generative AI. Practitioners who use AI for coding and data tasks view it as transformative, whereas those in humanities often dismiss it as an overhyped tool for generating low-quality content.",
+      "summary_zh": "本文指出不同專業領域對生成式 AI 的認知存在顯著落差。將 AI 用於編程與數據處理的從業者認為其具備變革性，而人文學科領域則傾向於將其視為過度炒作的低品質內容生成工具。",
+      "keywords": [
+        "AI",
+        "generative-ai",
+        "coding-agents",
+        "LLMs",
+        "perspective-gap"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The content explains the conceptual divide in public perception of AI based on practical experience versus theoretical observation.",
+      "pacer_reason_zh": "內容解釋了基於實務經驗與理論觀察，大眾對 AI 認知的概念性分歧。"
+    },
     {
       "id": "164162e8cf9b192e",
       "title": "If We’re Not Being Honest, This Whole Thing Is Stupid",
