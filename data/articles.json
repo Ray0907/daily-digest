@@ -1,6 +1,206 @@
 {
-  "last_updated": "2026-12-20T00:12:56.142Z",
+  "last_updated": "2026-12-21T00:49:07.302Z",
   "articles": [
+    {
+      "id": "f9cc8a9285ede187",
+      "title": "Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly (plus: the Tomy Tutor schematic!)",
+      "url": "https://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html",
+      "source": "Old Vintage Computing Research",
+      "source_url": "https://oldvcr.blogspot.com/",
+      "published": "2026-12-20T03:36:54.475Z",
+      "summary_en": "This article explores a nostalgic project to reverse-engineer the Tomy Tutor's cassette interface to create a functional serial port. By using TMS9995 assembly and the original hardware schematics, the author successfully creates a custom communication link for the vintage computer.",
+      "summary_zh": "這篇文章紀錄了作者利用 TMS9995 組語與原始電路圖，將 Tomy Tutor 復古電腦的卡帶錄音機介面改造為串列埠的技術過程。作者透過硬體駭入與軟體實作，為這台經典電腦實現了原廠未提供的通訊功能。",
+      "keywords": [
+        "Tomy Tutor",
+        "TMS9995",
+        "Retrocomputing",
+        "Bitbanging",
+        "Serial Port"
+      ],
+      "pacer": "P",
+      "pacer_reason_en": "The article functions as a technical how-to guide describing the process of repurposing a cassette interface into a serial port.",
+      "pacer_reason_zh": "本文屬於技術實作指南，詳細描述了將卡帶介面改裝為串列埠的操作過程。"
+    },
+    {
+      "id": "c98798dac129daff",
+      "title": "It’s already too late",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+      "source": "the singularity is nearer",
+      "source_url": "https://geohot.github.io//blog/",
+      "published": "2026-12-20T05:00:00.000Z",
+      "summary_en": "The author argues that AI companies are intentionally manufacturing public fear and outrage to manipulate market sentiment and protect their competitive advantage. Meanwhile, the rapid advancement of AI capabilities is rapidly devaluing digital labor and intellectual property, signaling a massive shift for the modern economy.",
+      "summary_zh": "作者認為AI公司正刻意製造公眾恐懼與憤怒，以操縱市場情緒並鞏固其競爭優勢。同時，AI能力的快速發展正迅速降低數位勞動力與知識產權的價值，預示著現代經濟將面臨巨大的變革。",
+      "keywords": [
+        "AI",
+        "Anthropic",
+        "Artificial Intelligence",
+        "FUD",
+        "Economic Impact"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article offers a conceptual critique of AI industry tactics and explores the theoretical impact of AI on the future labor market and economic structures.",
+      "pacer_reason_zh": "本文對AI產業策略進行了概念性的批判，並探討了AI對未來勞動力市場與經濟結構的理論影響。"
+    },
+    {
+      "id": "88b585d98d21605d",
+      "title": "Nano Banana 3 can reliably generate images that are not “AI Slop”",
+      "url": "https://minimaxir.com/2026/12/nano-banana-3/",
+      "source": "Max Woolf's Blog",
+      "source_url": "https://minimaxir.com/",
+      "published": "2026-12-20T21:15:00.000Z",
+      "summary_en": "The article explores the capabilities of Nano Banana 3 in producing high-quality images that avoid the generic aesthetic often associated with 'AI slop.' It emphasizes a commitment to creative integrity and quality control in AI-generated content.",
+      "summary_zh": "本文探討了 Nano Banana 3 在生成高品質影像方面的能力，強調其能避免產生常見的「AI 垃圾內容」（AI Slop）。文章強調了在 AI 生成內容中保持創意完整性與品質控管的重要性。",
+      "keywords": [
+        "Nano Banana 3",
+        "AI",
+        "Generative Art",
+        "AI Slop",
+        "Digital Content"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The content focuses on defining and conceptualizing the quality standards of AI-generated imagery versus 'AI slop'.",
+      "pacer_reason_zh": "內容側重於定義並探討 AI 生成影像與所謂「AI 垃圾內容」之間的品質標準概念。"
+    },
+    {
+      "id": "32c9ae94169c5324",
+      "title": "Winter solstice",
+      "url": "https://www.johndcook.com/blog/2026/12/20/winter-solstice/",
+      "source": "John D. Cook",
+      "source_url": "https://www.johndcook.com/blog",
+      "published": "2026-12-20T13:32:44.000Z",
+      "summary_en": "This post explains the astronomical timing of the 2026 winter solstice and its differing effects based on the observer's hemisphere. It aims to clarify common misconceptions regarding what the solstice actually represents.",
+      "summary_zh": "本文介紹了 2026 年冬至的具體天文時間，並解釋了南、北半球季節差異的成因。文章旨在釐清關於冬至定義的常見誤解。",
+      "keywords": [
+        "winter solstice",
+        "astronomy",
+        "seasons",
+        "northern hemisphere",
+        "calendar"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article is primarily conceptual, explaining the definition and astronomical timing of the winter solstice.",
+      "pacer_reason_zh": "文章屬於概念性內容，旨在解釋冬至的定義與天文時間。"
+    },
+    {
+      "id": "65759ca087e9203a",
+      "title": "Tensor rank",
+      "url": "https://www.johndcook.com/blog/2026/12/20/tensor-rank/",
+      "source": "John D. Cook",
+      "source_url": "https://www.johndcook.com/blog",
+      "published": "2026-12-20T13:25:55.000Z",
+      "summary_en": "This article discusses the mathematical challenges of calculating tensor rank, noting that unlike matrix rank, there is no equivalent to Gaussian elimination for tensors. It defines tensor rank as the minimum number of rank-1 tensors required to represent a given tensor through decomposition.",
+      "summary_zh": "本文探討了計算張量秩（tensor rank）的數學挑戰，指出與矩陣秩不同，張量沒有類似於高斯消去法的計算方式。文中定義張量秩為將張量分解為秩為 1 的張量和所需的最少數量。",
+      "keywords": [
+        "tensor",
+        "rank",
+        "mathematics",
+        "linear algebra",
+        "decomposition"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article explains the mathematical concept of tensor rank and distinguishes it from matrix rank.",
+      "pacer_reason_zh": "本文解釋了張量秩的數學概念，並將其與矩陣秩進行了區分。"
+    },
+    {
+      "id": "5788c3ae7d4c623c",
+      "title": "Finding hay in a haystack",
+      "url": "https://www.johndcook.com/blog/2026/12/19/finding-hay-in-a-haystack/",
+      "source": "John D. Cook",
+      "source_url": "https://www.johndcook.com/blog",
+      "published": "2026-12-20T02:09:08.000Z",
+      "summary_en": "The article explores the counterintuitive concept of 'finding hay in a haystack,' where the most common cases are the hardest to construct. It uses the mathematical example of normal numbers to illustrate that while almost all numbers are normal, constructing a specific instance of one is remarkably difficult.",
+      "summary_zh": "本文探討了「大海撈針」的反直覺概念，即最常見的情況反而最難構造。作者以「正規數」為例，說明儘管幾乎所有數字都是正規數，但要明確構造出一個實例卻極其困難。",
+      "keywords": [
+        "normal numbers",
+        "mathematics",
+        "logic",
+        "probability",
+        "hay in a haystack"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The post explains a mathematical concept and a specific logical problem through theory and examples.",
+      "pacer_reason_zh": "該文章通過理論與範例，解釋了一個數學概念及特定的邏輯問題。"
+    },
+    {
+      "id": "492abe4ad8a805aa",
+      "title": "Two Years of FIRE - what's worked, what hasn't",
+      "url": "https://shkspr.mobi/blog/2026/12/two-years-of-fire-whats-worked-what-hasnt/",
+      "source": "Terence Eden’s Blog",
+      "source_url": "https://shkspr.mobi/blog",
+      "published": "2026-12-20T12:34:32.000Z",
+      "summary_en": "The author reflects on their two-year journey since achieving Financial Independence, Retire Early (FIRE). They examine the practical realities of this lifestyle change, evaluating what strategies succeeded and which ones proved ineffective during their transition from traditional employment.",
+      "summary_zh": "作者回顧了自己實現「財務獨立，提早退休」（FIRE）兩年來的生活轉變。文中分享了這段期間的心路歷程，並剖析了哪些實踐策略奏效，以及哪些在實際執行中未能達到預期效果。",
+      "keywords": [
+        "FIRE",
+        "Financial Independence",
+        "Retirement",
+        "Lifestyle Design",
+        "Personal Finance"
+      ],
+      "pacer": "E",
+      "pacer_reason_en": "The article functions as a personal case study, sharing the author's individual experience and reflections after two years of living the FIRE lifestyle.",
+      "pacer_reason_zh": "本文屬於個人案例研究，作者分享了自身實踐 FIRE 生活方式兩年後的親身經驗與反思。"
+    },
+    {
+      "id": "2c43bffb1ea02bf0",
+      "title": "Write What You Understood, Don't Send a Copy and Paste ",
+      "url": "https://idiallo.com/byte-size/write-what-you-understood-not-a-copy-and-paste",
+      "source": "Software and Tech stories from an Insider - iDiallo.com",
+      "source_url": "https://idiallo.com/",
+      "published": "2026-12-20T17:58:45.000Z",
+      "summary_en": "The article critiques the habit of copying and pasting raw AI-generated text into professional conversations without personal reflection. It advocates for using AI as a tool to aid understanding rather than a substitute for original thought and communication.",
+      "summary_zh": "本文批評了在專業對話中直接複製貼上 AI 生成內容，而不經過個人思考的行為。作者提倡應將 AI 視為協助理解問題的工具，而非取代個人思考與溝通的替代品。",
+      "keywords": [
+        "AI ethics",
+        "communication",
+        "critical thinking",
+        "productivity",
+        "LLM usage"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article presents a conceptual argument regarding the philosophy of communication and the proper integration of AI tools in human interaction.",
+      "pacer_reason_zh": "本文提出了一種關於溝通哲學以及如何將 AI 工具正確融入人際互動的概念性論述。"
+    },
+    {
+      "id": "e006ff0f05c8082c",
+      "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-20T22:50:17.000Z",
+      "summary_en": "Simon Willison has released a new datasette-lite npm package that simplifies the process of embedding Datasette into websites as a reusable Web Component. The post includes a configuration tool that generates the necessary HTML to easily display data directly within a browser.",
+      "summary_zh": "Simon Willison 發布了全新的 datasette-lite npm 套件，讓開發者能更輕鬆地將 Datasette 作為 Web Component 嵌入至網站中。文中介紹了一款配置工具，使用者可透過它產生 HTML 代碼，直接在瀏覽器中展示數據。",
+      "keywords": [
+        "datasette",
+        "web-components",
+        "npm",
+        "webassembly",
+        "pyodide"
+      ],
+      "pacer": "P",
+      "pacer_reason_en": "The article introduces a new tool and provides instructions on how to use the npm package and configuration tool to implement the feature.",
+      "pacer_reason_zh": "本文介紹了一項新工具，並說明如何透過 npm 套件與配置工具來實作該功能，屬於操作教學類內容。"
+    },
+    {
+      "id": "09f4f39bbaa4d32c",
+      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-19T23:56:01.000Z",
+      "summary_en": "This post provides a behind-the-scenes look at the technical architecture of datasette.io and its Advent calendar. It explains how the site leverages the Datasette tool alongside modern AI workflows like MacWhisper and Claude Code to manage content.",
+      "summary_zh": "本文揭示了 datasette.io 及其 Advent calendar 的幕後技術架構。作者解釋了網站如何結合 Datasette 工具與 MacWhisper 和 Claude Code 等現代 AI 工作流程來構建內容。",
+      "keywords": [
+        "Datasette",
+        "Baked Data",
+        "Web Development",
+        "AI Tools",
+        "Architecture"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article explains the architectural concept and design philosophy behind how the specific website is built.",
+      "pacer_reason_zh": "本文解釋了該網站構建背後的架構概念與設計理念。"
+    },
     {
       "id": "6701adee8b717446",
       "title": "Baldur’s Gate II",
