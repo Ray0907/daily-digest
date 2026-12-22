@@ -1,6 +1,306 @@
 {
-  "last_updated": "2026-12-21T00:49:07.302Z",
+  "last_updated": "2026-12-22T02:56:09.883Z",
   "articles": [
+    {
+      "id": "6de873c2704499e2",
+      "title": "Weekly Update 535: Live From Oslo With Stefán",
+      "url": "https://www.troyhunt.com/weekly-update-535/",
+      "source": "Troy Hunt",
+      "source_url": "https://www.troyhunt.com/",
+      "published": "2026-12-21T17:40:04.000Z",
+      "summary_en": "Troy Hunt shares updates from his annual planning session in Oslo with Stefán regarding the future of 'Have I Been Pwned'. The team is focusing heavily on integrating AI tools into their development workflow to streamline code generation.",
+      "summary_zh": "Troy Hunt 分享了他與 Stefán 在奧斯陸進行的年度規劃會議，討論「Have I Been Pwned」的未來發展。團隊目前的核心重點在於如何將 AI 工具導入開發流程以優化程式碼編寫。",
+      "keywords": [
+        "Have I Been Pwned",
+        "Troy Hunt",
+        "AI Development",
+        "Software Engineering",
+        "Tech Update"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The content provides a conceptual overview of the team's strategic direction and high-level shift toward AI-assisted development.",
+      "pacer_reason_zh": "內容概述了團隊的策略方向，屬於針對開發策略與 AI 應用的概念性說明。"
+    },
+    {
+      "id": "a9da4103bed90ac1",
+      "title": "The NetBSD Underneath: Xen, NVMM and ZFS",
+      "url": "https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/",
+      "source": "IT Notes",
+      "source_url": "https://it-notes.dragas.net/",
+      "published": "2026-12-21T08:35:00.000Z",
+      "summary_en": "The author reflects on the reliability of a long-running NetBSD server, which operated for nearly a decade without a reboot. The article also contrasts early virtualization methods using Xen with modern, flexible approaches on NetBSD like NVMM and QEMU.",
+      "summary_zh": "作者回顧了一台 NetBSD 伺服器驚人的穩定性，該伺服器在無需重新啟動的情況下運作了近十年。文章同時對比了早期基於 Xen 的虛擬化技術，以及現代 NetBSD 上使用 NVMM 與 QEMU 等更靈活的解決方案。",
+      "keywords": [
+        "NetBSD",
+        "Xen",
+        "NVMM",
+        "Virtualization",
+        "System Administration"
+      ],
+      "pacer": "E",
+      "pacer_reason_en": "The article uses a personal case study to illustrate the reliability of NetBSD and compare different virtualization technologies.",
+      "pacer_reason_zh": "文章透過個人的伺服器案例研究，說明了 NetBSD 的穩定性並比較了不同的虛擬化技術。"
+    },
+    {
+      "id": "c8977c49b0dd894d",
+      "title": "lean-vs-cubical-type-theory",
+      "url": "https://chadnauseam.com/coding/pltd/lean-vs-cubical-type-theory",
+      "source": "Chad Nauseam Home",
+      "source_url": "https://chadnauseam.com/",
+      "published": "2026-12-22T02:55:24.381Z",
+      "summary_en": "This article explores the technical distinctions and theoretical foundations comparing Lean and Cubical Type Theory. It examines how these frameworks handle formal verification, univalence, and the architectural differences in their respective proof assistant implementations.",
+      "summary_zh": "本文探討了 Lean 與 Cubical Type Theory 之間的技術差異與理論基礎。內容分析了這兩套框架在形式驗證、單價公理 (univalence) 以及證明助理實作架構上的區別。",
+      "keywords": [
+        "Lean",
+        "Cubical Type Theory",
+        "Formal Verification",
+        "Type Theory",
+        "Proof Assistants"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article focuses on explaining the conceptual differences and theoretical underpinnings of two distinct type theory frameworks.",
+      "pacer_reason_zh": "本文側重於解釋兩種不同類型理論框架的概念差異與理論基礎。"
+    },
+    {
+      "id": "7b750b5d22f8e421",
+      "title": "A Link To Links About Links",
+      "url": "https://blog.jim-nielsen.com/2026/links-links-links/",
+      "source": "Jim Nielsen’s Blog",
+      "source_url": "https://blog.jim-nielsen.com/",
+      "published": "2026-12-21T19:00:00.000Z",
+      "summary_en": "This post celebrates the fundamental power of hyperlinks on the web, reflecting on their social, technical, and personal significance. The author shares their passion for curation and highlights the effective use of embedded links as a storytelling tool in modern prose.",
+      "summary_zh": "這篇文章探討了超連結在網路中的基礎地位，並反思了它們在社會、技術與個人層面的影響力。作者分享了對內容策展的熱情，並強調了在文章中巧妙嵌入連結作為敘事工具的重要性。",
+      "keywords": [
+        "hyperlinks",
+        "web culture",
+        "content curation",
+        "internet history",
+        "blogging"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article explores the conceptual significance of links and reflects on their role in digital communication rather than providing a tutorial or data set.",
+      "pacer_reason_zh": "本文探討了超連結的概念性意義，並反思其在數位傳播中的角色，而非提供教學或數據分析。"
+    },
+    {
+      "id": "125be3f3abccccb1",
+      "title": "Human Knowledge and Misuse Risk",
+      "url": "https://borretti.me/article/human-knowledge-and-misuse-risk",
+      "source": "Fernando Borretti",
+      "source_url": "https://borretti.me/",
+      "published": "2026-12-21T00:00:00.000Z",
+      "summary_en": "The article explores the geopolitical and social implications of advanced AI on education. It argues that states may face incentives to limit public knowledge and formal education in an AI-driven future.",
+      "summary_zh": "本文探討了人工智慧發展對教育體系帶來的地緣政治與社會影響。作者指出，在 AI 技術普及的未來，國家可能會出於特定動機而限制公眾知識與正規教育的獲取。",
+      "keywords": [
+        "AI",
+        "education",
+        "governance",
+        "geopolitics",
+        "human knowledge"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The content focuses on theoretical analysis and conceptual exploration of the societal impact of AI on education.",
+      "pacer_reason_zh": "內容側重於 AI 對教育體系社會影響的理論分析與概念探討。"
+    },
+    {
+      "id": "a848e996ff3a7a5e",
+      "title": "Nothing’s A Lost Cause",
+      "url": "https://feed.tedium.co/link/15204/17574624/google-search-ftc-public-reaction",
+      "source": "Tedium: The Dull Side of the Internet.",
+      "source_url": "https://tedium.co/",
+      "published": "2026-12-20T00:00:00.000Z",
+      "summary_en": "This piece discusses the enduring effectiveness of public pressure in influencing corporate behavior, citing Google's retreat from forcing AI into classrooms. It also highlights how in-depth critical content, such as Hbomberguy's analysis, can successfully challenge corporate practices.",
+      "summary_zh": "本文探討了公眾輿論對企業行為的影響力，並以 Google 撤回強迫學校使用 AI 搜尋的功能為例。同時提到，透過如 Hbomberguy 等深入的批判性內容，大眾得以清楚審視並挑戰企業的錯誤決策。",
+      "keywords": [
+        "Google",
+        "AI",
+        "Hbomberguy",
+        "Public Pressure",
+        "Corporate Accountability"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The content provides a conceptual commentary on corporate trends and the effectiveness of public discourse.",
+      "pacer_reason_zh": "內容針對企業趨勢與公共論述的影響力提供了概念性的評論與觀點。"
+    },
+    {
+      "id": "bd08b735d629db4c",
+      "title": "Shape vs Position",
+      "url": "https://www.johndcook.com/blog/2026/12/21/shape-vs-position/",
+      "source": "John D. Cook",
+      "source_url": "https://www.johndcook.com/blog",
+      "published": "2026-12-21T15:09:10.000Z",
+      "summary_en": "This article discusses Kepler's first law of planetary motion, arguing that the significance lies not just in the elliptical shape of orbits, but in the specific positioning of the sun at a focal point. It challenges the conventional focus on shape over spatial orientation.",
+      "summary_zh": "這篇文章探討了克卜勒第一運動定律，認為其核心重點不僅在於軌道呈現橢圓形，更在於太陽位於焦點的特殊位置。文章強調我們應重新審視形狀與位置在行星運動中的重要性。",
+      "keywords": [
+        "Kepler",
+        "Astronomy",
+        "Geometry",
+        "Orbits",
+        "Physics"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article explains a conceptual misunderstanding of a scientific law and shifts the perspective on how we define orbital mechanics.",
+      "pacer_reason_zh": "本文解釋了對科學定律的概念性誤解，並轉變了我們對軌道力學定義的觀點。"
+    },
+    {
+      "id": "7e12b24143872c6e",
+      "title": "Before coming up with a solution to a problem, make sure it’s the right problem: Point clustering",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20261221-00/?p=112968/",
+      "source": "The Old New Thing",
+      "source_url": "https://devblogs.microsoft.com/oldnewthing/",
+      "published": "2026-12-21T15:00:00.000Z",
+      "summary_en": "This post highlights the importance of problem framing before attempting a solution, specifically in the context of point clustering. It emphasizes that selecting the correct coordinate space is a critical step in solving technical challenges effectively.",
+      "summary_zh": "本文強調在著手解決問題前，先釐清問題本質的重要性，並以點群集（Point clustering）為例。文章指出，選擇正確的座標空間是有效解決技術問題的關鍵步驟。",
+      "keywords": [
+        "problem solving",
+        "point clustering",
+        "coordinate space",
+        "software engineering",
+        "logic"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article focuses on conceptual strategy and the theoretical importance of identifying the correct problem parameters.",
+      "pacer_reason_zh": "本文側重於概念策略，探討在解決問題前釐清問題參數的理論重要性。"
+    },
+    {
+      "id": "835ea6c94a78f383",
+      "title": "Proposal for Anubis v2's configuration parser via HCL",
+      "url": "https://xeiaso.net/blog/2026/anubis-v2-hcl/",
+      "source": "Xe Iaso's blog",
+      "source_url": "https://xeiaso.net/",
+      "published": "2026-12-21T00:00:00.000Z",
+      "summary_en": "The author discusses the process of refining a design for the Anubis v2 configuration parser by using HCL. They emphasize the value of public feedback, noting that sharing ideas on a blog often invites critical community input that helps uncover design flaws.",
+      "summary_zh": "作者探討了透過 HCL 改進 Anubis v2 配置解析器設計的過程。文章強調公開發布設計方案的價值，指出透過部落格收集網路社群的批評與回饋，能有效發現並修正設計中的潛在問題。",
+      "keywords": [
+        "Anubis v2",
+        "HCL",
+        "configuration parser",
+        "software design",
+        "feedback"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The post discusses the conceptual design approach for a configuration parser and the philosophy of public design iteration.",
+      "pacer_reason_zh": "文章探討了配置解析器的概念性設計方法，以及透過公開討論進行設計迭代的思維。"
+    },
+    {
+      "id": "5723f149184671f3",
+      "title": "Gadget Review: Cheap ZigBee Presence Detector ★★★★☆",
+      "url": "https://shkspr.mobi/blog/2026/12/gadget-review-cheap-zigbee-presence-detector/",
+      "source": "Terence Eden’s Blog",
+      "source_url": "https://shkspr.mobi/blog",
+      "published": "2026-12-21T12:34:42.000Z",
+      "summary_en": "This review evaluates a budget-friendly ZigBee passive infrared presence detector, the AOYAN AY-204Z. The author highlights its impressive affordability and seamless integration with HomeAssistant, noting its compatibility with various configuration settings.",
+      "summary_zh": "這篇評論評測了一款價格極其實惠的 ZigBee 被動式紅外線人體感應器 AOYAN AY-204Z。作者強調了其低廉的成本以及與 HomeAssistant 的無縫連接能力，並指出該設備支援多種靈敏度與功能配置。",
+      "keywords": [
+        "ZigBee",
+        "HomeAssistant",
+        "SmartHome",
+        "Sensors",
+        "IoT"
+      ],
+      "pacer": "E",
+      "pacer_reason_en": "The article functions as a hands-on review providing a real-world evaluation and user experience of a specific hardware device.",
+      "pacer_reason_zh": "本文屬於實測評論，針對特定硬體設備提供了真實的使用體驗與評估結果。"
+    },
+    {
+      "id": "b5adacb2321c57a3",
+      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+      "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+      "source": "Krebs on Security",
+      "source_url": "https://krebsonsecurity.com/",
+      "published": "2026-12-21T23:05:56.000Z",
+      "summary_en": "Two French nationals linked to the ShinyHunters cybercrime group have been indicted by the U.S. Department of Justice for data theft and extortion. Simultaneously, the group's leader faces separate murder-for-hire charges in the Netherlands for plotting to kill an associate and a Google security researcher.",
+      "summary_zh": "美國司法部近日起訴了兩名與知名駭客組織 ShinyHunters 有關的法國籍嫌疑人，指控其涉及資料竊取與網路勒索。與此同時，該組織的領導人在荷蘭面臨謀殺委託罪的審判，指控他曾企圖謀殺一名同夥及一名 Google 安全研究人員。",
+      "keywords": [
+        "ShinyHunters",
+        "cybercrime",
+        "indictment",
+        "DOJ",
+        "cybersecurity"
+      ],
+      "pacer": "E",
+      "pacer_reason_en": "The article reports on specific legal developments, indictments, and criminal proceedings, functioning as a news report based on evidence from justice departments.",
+      "pacer_reason_zh": "本文報導了具體的法律進展、起訴書及刑事訴訟案件，屬於基於司法部門證據所進行的新聞報導。"
+    },
+    {
+      "id": "77021dadb6f519a8",
+      "title": "Quoting Artificial Analysis",
+      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-21T23:59:32.000Z",
+      "summary_en": "Anthropic's latest Claude 3.5 models, specifically Opus 5.6 and Sonnet 5.6, have achieved the top position on the Artificial Analysis Intelligence Index. The findings highlight significant performance gains and improved cost-efficiency compared to previous models.",
+      "summary_zh": "Anthropic 最新發布的 Claude 3.5 模型（Opus 5.6 與 Sonnet 5.6）在 Artificial Analysis 的智力指數中排名第一。數據顯示，這些新模型在效能提升的同時，大幅降低了每項任務的運算成本。",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "Artificial Analysis",
+        "LLM",
+        "AI Pricing"
+      ],
+      "pacer": "E",
+      "pacer_reason_en": "The post provides specific benchmarks and performance data comparing different versions of LLMs.",
+      "pacer_reason_zh": "這篇文章提供了具體的基準測試數據，用以比較不同版本大型語言模型的效能與價格。"
+    },
+    {
+      "id": "c4be88a329f7690a",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-21T23:47:39.000Z",
+      "summary_en": "Anthropic has released updated Claude 5.6 Sonnet and Opus models while simultaneously introducing new restrictions on research related to LLM pretraining. The company claims these safeguards are necessary to prevent recursive self-improvement risks, though critics view this as a move to maintain their competitive advantage.",
+      "summary_zh": "Anthropic 發布了 Claude 5.6 Sonnet 與 Opus 模型，但同時針對 LLM 預訓練研究實施了新的限制。官方稱此舉是為了防範遞迴自我改進帶來的風險，但外界亦認為這是 Anthropic 為了維持競爭優勢而築起的護城河。",
+      "keywords": [
+        "Anthropic",
+        "Claude 5.6",
+        "LLM",
+        "AI Safety",
+        "Recursive Self-Improvement"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article discusses the conceptual implications and motives behind Anthropic's new AI safety policies and model release strategy.",
+      "pacer_reason_zh": "本文探討 Anthropic 新發布的 AI 安全政策及其模型發布策略背後的概念意義與動機。"
+    },
+    {
+      "id": "3dfe39ce7564497d",
+      "title": "Datasette Files (Datasette Advent Day 21)",
+      "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-21T20:27:51.000Z",
+      "summary_en": "This post introduces the datasette-files plugin, which enables file storage and management within Datasette. It explains how the plugin handles files through BLOB tables or object storage and demonstrates how users can attach files to rows or automate uploads.",
+      "summary_zh": "本文介紹了 datasette-files 外掛程式，該外掛程式為 Datasette 增加了檔案儲存與管理功能。內容說明了該外掛如何透過 BLOB 資料表或物件儲存處理檔案，並展示了如何將檔案附加至資料列或自動化批次上傳流程。",
+      "keywords": [
+        "Datasette",
+        "datasette-files",
+        "plugin",
+        "file-storage",
+        "BLOB"
+      ],
+      "pacer": "P",
+      "pacer_reason_en": "The article serves as a practical guide/tutorial for a specific software tool, explaining its functionality and how to use its features.",
+      "pacer_reason_zh": "該文章作為特定軟體工具的實作指南與教學，說明了其功能以及如何使用這些特性。"
+    },
+    {
+      "id": "5dcff24983cf9341",
+      "title": "2026 was another great year for this blog",
+      "url": "https://seangoedecke.com/2026-wrapup/",
+      "source": "seangoedecke.com RSS feed",
+      "source_url": "https://seangoedecke.com",
+      "published": "2026-12-22T00:00:00.000Z",
+      "summary_en": "This post serves as a year-end review for the author's blog, highlighting the content and milestones achieved throughout 2026. It reflects on the site's ongoing progress and growth over the past year.",
+      "summary_zh": "這篇文章是對作者部落格在 2026 年的年度回顧，重點介紹了該年度所產出的內容與達成的重要里程碑。文中反思了部落格在過去一年中的持續進展與成長。",
+      "keywords": [
+        "blog",
+        "review",
+        "2026",
+        "retrospective",
+        "milestones"
+      ],
+      "pacer": "R",
+      "pacer_reason_en": "The article functions as a record or archive of personal/blog activity for the year.",
+      "pacer_reason_zh": "該文章作為年度部落格活動的紀錄或歸檔。"
+    },
     {
       "id": "f9cc8a9285ede187",
       "title": "Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly (plus: the Tomy Tutor schematic!)",
