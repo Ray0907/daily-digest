@@ -4,8 +4,107 @@
     <title>Daily Digest</title>
     <link>https://YOUR_USERNAME.github.io/daily-digest</link>
     <description>Curated tech blog summaries, inspired by Andrej Karpathy's reading list</description>
-    <lastBuildDate>Tue, 22 Dec 2026 02:56:10 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 01:50:41 GMT</lastBuildDate>
     
+    <item>
+      <title>Sergey Levine – Will we unlock general-purpose robotics in 2027? </title>
+      <link>https://www.dwarkesh.com/p/sergey-levine-2</link>
+      <guid>https://www.dwarkesh.com/p/sergey-levine-2</guid>
+      <pubDate>Tue, 22 Dec 2026 17:17:06 GMT</pubDate>
+      <source url="https://www.dwarkesh.com/">Dwarkesh Podcast</source>
+      <description>Sergey Levine discusses the current state and future prospects of robotics, questioning whether general-purpose robots will become a reality by 2027. The conversation highlights key technical trends and neglected developments in the AI space that are shaping the future of autonomous systems.</description>
+    </item>
+
+    <item>
+      <title>My challenge to everyone making TLA+ model checkers</title>
+      <link>https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/</link>
+      <guid>https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/</guid>
+      <pubDate>Tue, 22 Dec 2026 17:07:43 GMT</pubDate>
+      <source url="https://buttondown.com/hillelwayne">Computer Things</source>
+      <description>The article critiques the recent surge in TLA+ model checkers, arguing that most are merely faster versions of existing tools that rely on differential testing against TLC. The author challenges developers to push beyond performance benchmarks by implementing advanced features like existential quantification for refinement mappings.</description>
+    </item>
+
+    <item>
+      <title>VC time travelling in Emacs</title>
+      <link>https://entropicthoughts.com/time-travelling-with-vc-mode</link>
+      <guid>https://entropicthoughts.com/time-travelling-with-vc-mode</guid>
+      <pubDate>Mon, 21 Dec 2026 23:00:00 GMT</pubDate>
+      <source url="https://entropicthoughts.com/">Entropic Thoughts</source>
+      <description>This article explains how to use Emacs' built-in Version Control (VC) commands to navigate through file history. It demonstrates using `vc-annotate` to step through previous versions of code, replacing the need for external packages like git-timemachine.</description>
+    </item>
+
+    <item>
+      <title>Dec '26 Notes</title>
+      <link>https://susam.net/26l.html</link>
+      <guid>https://susam.net/26l.html</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://susam.net/">Susam Pal</source>
+      <description>The author returns to blogging after a six-month hiatus, during which they improved their website's Common Lisp rendering engine. The post provides a technical snippet for LaTeX users to customize the vertical spacing of chapter headings when using the A5 paper size.</description>
+    </item>
+
+    <item>
+      <title>Post-quantum digital signatures</title>
+      <link>https://www.johndcook.com/blog/2026/12/22/post-quantum-digital-signatures/</link>
+      <guid>https://www.johndcook.com/blog/2026/12/22/post-quantum-digital-signatures/</guid>
+      <pubDate>Tue, 22 Dec 2026 12:42:33 GMT</pubDate>
+      <source url="https://www.johndcook.com/blog">John D. Cook</source>
+      <description>Current digital signatures rely on integer factorization and discrete logarithms, which are vulnerable to future quantum computers. This article introduces the need for post-quantum cryptographic standards to secure digital communications against potential quantum threats.</description>
+    </item>
+
+    <item>
+      <title>Gadget Review: Cheap ZigBee Lux Sensor ★★★★☆</title>
+      <link>https://shkspr.mobi/blog/2026/12/gadget-review-cheap-zigbee-lux-sensor/</link>
+      <guid>https://shkspr.mobi/blog/2026/12/gadget-review-cheap-zigbee-lux-sensor/</guid>
+      <pubDate>Tue, 22 Dec 2026 12:34:30 GMT</pubDate>
+      <source url="https://shkspr.mobi/blog">Terence Eden’s Blog</source>
+      <description>This review evaluates the affordable HOBEIAN ZG-106Z ZigBee light sensor, a budget-friendly device found on AliExpress. The author details its simple setup process, including battery installation and basic functionality as an illuminance reporter.</description>
+    </item>
+
+    <item>
+      <title>What's that file on your computer? </title>
+      <link>https://idiallo.com/blog/whats-that-file-on-your-computer</link>
+      <guid>https://idiallo.com/blog/whats-that-file-on-your-computer</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 GMT</pubDate>
+      <source url="https://idiallo.com/">Software and Tech stories from an Insider - iDiallo.com</source>
+      <description>The article discusses the privacy concerns surrounding advanced AI assistants like OpenAI's Skydive, which have deep, autonomous access to a user's local files. Through the scenario of an AI agent discovering pirated software, the author highlights the dangers of granting third-party AI omniscient control over personal machines.</description>
+    </item>
+
+    <item>
+      <title>datasette-export-database 0.3a3</title>
+      <link>https://simonwillison.net/2026/Dec/22/datasette-export-database/</link>
+      <guid>https://simonwillison.net/2026/Dec/22/datasette-export-database/</guid>
+      <pubDate>Tue, 22 Dec 2026 23:57:20 GMT</pubDate>
+      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
+      <description>Simon Willison has released version 0.3a3 of the datasette-export-database plugin. This update addresses a critical security vulnerability that could have allowed for remote code execution via malicious filenames.</description>
+    </item>
+
+    <item>
+      <title>llm-anthropic 0.32</title>
+      <link>https://simonwillison.net/2026/Dec/22/llm-anthropic/</link>
+      <guid>https://simonwillison.net/2026/Dec/22/llm-anthropic/</guid>
+      <pubDate>Tue, 22 Dec 2026 23:53:09 GMT</pubDate>
+      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
+      <description>Simon Willison released version 0.32 of the llm-anthropic plugin. This update adds support for the latest Claude models, specifically claude-opus-5.6 and claude-sonnet-5.6.</description>
+    </item>
+
+    <item>
+      <title>asgi-gzip 0.4</title>
+      <link>https://simonwillison.net/2026/Dec/22/asgi-gzip/</link>
+      <guid>https://simonwillison.net/2026/Dec/22/asgi-gzip/</guid>
+      <pubDate>Tue, 22 Dec 2026 23:49:26 GMT</pubDate>
+      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
+      <description>Simon Willison has released version 0.4 of his asgi-gzip library, which mirrors gzip compression functionality from Starlette. This update aligns the library with Starlette's latest implementation and adds support for background threading on supported platforms.</description>
+    </item>
+
+    <item>
+      <title>Fetching and streaming user-provided URLs with safehttpx</title>
+      <link>https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/</link>
+      <guid>https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/</guid>
+      <pubDate>Mon, 21 Dec 2026 04:55:00 GMT</pubDate>
+      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
+      <description>This post highlights the security challenges of fetching user-provided URLs in web applications, specifically focusing on SSRF, DNS rebinding, and malicious response handling. The author explores the 'safehttpx' library as a robust solution and provides a research report evaluating its effectiveness.</description>
+    </item>
+
     <item>
       <title>Weekly Update 535: Live From Oslo With Stefán</title>
       <link>https://www.troyhunt.com/weekly-update-535/</link>
@@ -805,105 +904,6 @@
       <pubDate>Tue, 15 Dec 2026 12:34:56 GMT</pubDate>
       <source url="https://shkspr.mobi/blog">Terence Eden’s Blog</source>
       <description>This blog post provides a hands-on review of the Thermal Master THOR thermal camera. The author highlights the device's substantial physical size, unique design, and includes a promotional discount code for readers.</description>
-    </item>
-
-    <item>
-      <title>Book Review: The Wizard of the Kremlin by Giuliano da Empoli ★★★☆☆</title>
-      <link>https://shkspr.mobi/blog/2026/12/book-review-the-wizard-of-the-kremlin-by-giuliano-da-empoli/</link>
-      <guid>https://shkspr.mobi/blog/2026/12/book-review-the-wizard-of-the-kremlin-by-giuliano-da-empoli/</guid>
-      <pubDate>Mon, 14 Dec 2026 12:34:44 GMT</pubDate>
-      <source url="https://shkspr.mobi/blog">Terence Eden’s Blog</source>
-      <description>The author reviews 'The Wizard of the Kremlin,' a novel exploring recent Russian history through a fictional perspective. While the book offers an entertaining narrative and attempts to justify Russian geopolitical behavior, the reviewer concludes that it falls short of its full potential.</description>
-    </item>
-
-    <item>
-      <title>Pluralistic: Daddy-Daughter podcast, 2026 edition (14 Dec 2026)</title>
-      <link>https://pluralistic.net/2026/12/14/filial-piety-2/</link>
-      <guid>https://pluralistic.net/2026/12/14/filial-piety-2/</guid>
-      <pubDate>Mon, 14 Dec 2026 15:54:20 GMT</pubDate>
-      <source url="https://pluralistic.net/">Pluralistic: Daily links from Cory Doctorow</source>
-      <description>Cory Doctorow reflects on his long-running tradition of recording an annual podcast with his daughter, which began in 2012. He describes the ritual as a sentimental 'time-series' that captures her growth and their evolving relationship over the years.</description>
-    </item>
-
-    <item>
-      <title>Refactoring tables in Datasette with &quot;extract columns&quot; (Datasette Advent Day 14)</title>
-      <link>https://simonwillison.net/2026/Dec/14/refactoring-tables/</link>
-      <guid>https://simonwillison.net/2026/Dec/14/refactoring-tables/</guid>
-      <pubDate>Mon, 14 Dec 2026 23:52:55 GMT</pubDate>
-      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
-      <description>This post introduces a new 'extract columns' feature for Datasette, which provides a user interface for refactoring denormalized tables into normalized structures with foreign keys. The feature leverages the existing sqlite-utils library to simplify data cleaning workflows.</description>
-    </item>
-
-    <item>
-      <title>Quoting Sarah Drasner</title>
-      <link>https://simonwillison.net/2026/Dec/14/sarah-drasner/</link>
-      <guid>https://simonwillison.net/2026/Dec/14/sarah-drasner/</guid>
-      <pubDate>Mon, 14 Dec 2026 23:01:10 GMT</pubDate>
-      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
-      <description>Sarah Drasner argues that the integration of AI has reduced the technical barriers to using WebAssembly, making it more accessible for smaller teams. She suggests that developers should re-evaluate WebAssembly for use cases like sandboxing, plugin systems, and edge computing.</description>
-    </item>
-
-    <item>
-      <title>sqlite-utils 4.4</title>
-      <link>https://simonwillison.net/2026/Dec/14/sqlite-utils/</link>
-      <guid>https://simonwillison.net/2026/Dec/14/sqlite-utils/</guid>
-      <pubDate>Mon, 14 Dec 2026 22:41:58 GMT</pubDate>
-      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
-      <description>The sqlite-utils 4.4 release introduces a new before_swap callback for the table.transform() and table.extract() methods. This feature allows developers to inspect or modify a replacement table before it swaps with the original, addressing specific edge cases in database refactoring.</description>
-    </item>
-
-    <item>
-      <title>The Xserve RAID Battery Module has an iBook G3 battery inside</title>
-      <link>https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/</link>
-      <guid>https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/</guid>
-      <pubDate>Mon, 14 Dec 2026 22:47:00 GMT</pubDate>
-      <source url="https://www.jeffgeerling.com/">Jeff Geerling</source>
-      <description>Jeff Geerling documents his acquisition and partial restoration of an Xserve RAID system, revealing that the internal battery module shares parts with an iBook G3 battery. He shares his experience troubleshooting hardware errors and replacing faulty components.</description>
-    </item>
-
-    <item>
-      <title>I Already Had OpenSSH</title>
-      <link>https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/</link>
-      <guid>https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/</guid>
-      <pubDate>Mon, 14 Dec 2026 08:30:00 GMT</pubDate>
-      <source url="https://it-notes.dragas.net/">IT Notes</source>
-      <description>The article explores the versatility of OpenSSH for tasks beyond standard remote login, such as accessing private web interfaces via SSH tunneling. It also praises the OpenBSD project's proactive security philosophy, which prioritizes hardening code before vulnerabilities are actively exploited.</description>
-    </item>
-
-    <item>
-      <title>A Brief History of Modern AI Systems</title>
-      <link>https://www.abortretry.fail/p/a-brief-history-of-modern-ai-systems</link>
-      <guid>https://www.abortretry.fail/p/a-brief-history-of-modern-ai-systems</guid>
-      <pubDate>Mon, 14 Dec 2026 03:24:44 GMT</pubDate>
-      <source url="https://www.abortretry.fail/">Abort Retry Fail</source>
-      <description>This article explores the origins of modern artificial intelligence, specifically focusing on Frank Rosenblatt's Perceptron. It examines how this early neural network model laid the foundational framework for contemporary machine learning architectures.</description>
-    </item>
-
-    <item>
-      <title>Rust needs to decentralize</title>
-      <link>https://jyn.dev/rust-needs-to-decentralize/</link>
-      <guid>https://jyn.dev/rust-needs-to-decentralize/</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-      <source url="https://jyn.dev/">the website of jyn</source>
-      <description>The article critiques the Rust programming language's centralized structure, arguing that it creates stagnation similar to early GCC. The author advocates for decentralizing the ecosystem, noting that current progress is hampered by monolithic design and a slow pace of innovation.</description>
-    </item>
-
-    <item>
-      <title>Absorbing Friction For Others</title>
-      <link>https://blog.jim-nielsen.com/2026/absorbing-friction/</link>
-      <guid>https://blog.jim-nielsen.com/2026/absorbing-friction/</guid>
-      <pubDate>Sun, 13 Dec 2026 19:00:00 GMT</pubDate>
-      <source url="https://blog.jim-nielsen.com/">Jim Nielsen’s Blog</source>
-      <description>This post argues that good design is an invisible process of absorbing friction so that users do not have to encounter it. It emphasizes that great software is the result of designers choosing to endure complexity themselves to ensure a seamless experience for the end user.</description>
-    </item>
-
-    <item>
-      <title>Bound a function, bound its series coefficients</title>
-      <link>https://www.johndcook.com/blog/2026/12/13/krzyz/</link>
-      <guid>https://www.johndcook.com/blog/2026/12/13/krzyz/</guid>
-      <pubDate>Mon, 14 Dec 2026 01:32:00 GMT</pubDate>
-      <source url="https://www.johndcook.com/blog">John D. Cook</source>
-      <description>This post discusses a classic result in complex analysis regarding the relationship between the bounds of a holomorphic function on the unit disk and its Taylor series coefficients. It explores how constraining the magnitude of a function directly limits its coefficients, referencing specific mathematical theorems.</description>
     </item>
   </channel>
 </rss>

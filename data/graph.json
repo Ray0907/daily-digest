@@ -1,6 +1,150 @@
 {
   "nodes": [
     {
+      "id": "c7728613848b88fe",
+      "title": "Dec '26 Notes",
+      "source": "Susam Pal",
+      "source_url": "https://susam.net/",
+      "url": "https://susam.net/26l.html",
+      "pacer": "P",
+      "keywords": [
+        "LaTeX",
+        "Common Lisp",
+        "A5 paper",
+        "Typesetting",
+        "Weblog"
+      ],
+      "published": "2026-12-28T00:00:00.000Z"
+    },
+    {
+      "id": "eb850db32ab8532e",
+      "title": "datasette-export-database 0.3a3",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+      "pacer": "R",
+      "keywords": [
+        "datasette",
+        "plugin",
+        "security",
+        "bugfix",
+        "python"
+      ],
+      "published": "2026-12-22T23:57:20.000Z"
+    },
+    {
+      "id": "9a919a35cbf83acc",
+      "title": "llm-anthropic 0.32",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "pacer": "R",
+      "keywords": [
+        "llm",
+        "anthropic",
+        "claude",
+        "software-release",
+        "plugin"
+      ],
+      "published": "2026-12-22T23:53:09.000Z"
+    },
+    {
+      "id": "f4b33855187dd6d1",
+      "title": "asgi-gzip 0.4",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+      "pacer": "R",
+      "keywords": [
+        "asgi-gzip",
+        "Starlette",
+        "gzip",
+        "Python",
+        "Web Development"
+      ],
+      "published": "2026-12-22T23:49:26.000Z"
+    },
+    {
+      "id": "ace2951800772577",
+      "title": "Sergey Levine – Will we unlock general-purpose robotics in 2027? ",
+      "source": "Dwarkesh Podcast",
+      "source_url": "https://www.dwarkesh.com/",
+      "url": "https://www.dwarkesh.com/p/sergey-levine-2",
+      "pacer": "C",
+      "keywords": [
+        "Robotics",
+        "AI",
+        "General-purpose robots",
+        "Technology trends",
+        "Sergey Levine"
+      ],
+      "published": "2026-12-22T17:17:06.000Z"
+    },
+    {
+      "id": "ddc79daef4490be2",
+      "title": "My challenge to everyone making TLA+ model checkers",
+      "source": "Computer Things",
+      "source_url": "https://buttondown.com/hillelwayne",
+      "url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
+      "pacer": "C",
+      "keywords": [
+        "TLA+",
+        "model checking",
+        "TLC",
+        "formal methods",
+        "software verification"
+      ],
+      "published": "2026-12-22T17:07:43.000Z"
+    },
+    {
+      "id": "2a2f913f13e2ddab",
+      "title": "Post-quantum digital signatures",
+      "source": "John D. Cook",
+      "source_url": "https://www.johndcook.com/blog",
+      "url": "https://www.johndcook.com/blog/2026/12/22/post-quantum-digital-signatures/",
+      "pacer": "C",
+      "keywords": [
+        "Post-quantum cryptography",
+        "Digital signatures",
+        "Quantum computing",
+        "Cybersecurity",
+        "Mathematics"
+      ],
+      "published": "2026-12-22T12:42:33.000Z"
+    },
+    {
+      "id": "c04804c5089605fa",
+      "title": "Gadget Review: Cheap ZigBee Lux Sensor ★★★★☆",
+      "source": "Terence Eden’s Blog",
+      "source_url": "https://shkspr.mobi/blog",
+      "url": "https://shkspr.mobi/blog/2026/12/gadget-review-cheap-zigbee-lux-sensor/",
+      "pacer": "E",
+      "keywords": [
+        "ZigBee",
+        "Smart Home",
+        "Sensor",
+        "Gadget Review",
+        "IoT"
+      ],
+      "published": "2026-12-22T12:34:30.000Z"
+    },
+    {
+      "id": "1269be2c082d2b93",
+      "title": "What's that file on your computer? ",
+      "source": "Software and Tech stories from an Insider - iDiallo.com",
+      "source_url": "https://idiallo.com/",
+      "url": "https://idiallo.com/blog/whats-that-file-on-your-computer",
+      "pacer": "A",
+      "keywords": [
+        "AI Privacy",
+        "OpenAI",
+        "Skydive",
+        "Data Security",
+        "Autonomous Systems"
+      ],
+      "published": "2026-12-22T08:00:00.000Z"
+    },
+    {
       "id": "c8977c49b0dd894d",
       "title": "lean-vs-cubical-type-theory",
       "source": "Chad Nauseam Home",
@@ -81,20 +225,20 @@
       "published": "2026-12-21T23:05:56.000Z"
     },
     {
-      "id": "3dfe39ce7564497d",
-      "title": "Datasette Files (Datasette Advent Day 21)",
-      "source": "Simon Willison's Weblog",
-      "source_url": "http://simonwillison.net/",
-      "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+      "id": "4760ea28ca4547f4",
+      "title": "VC time travelling in Emacs",
+      "source": "Entropic Thoughts",
+      "source_url": "https://entropicthoughts.com/",
+      "url": "https://entropicthoughts.com/time-travelling-with-vc-mode",
       "pacer": "P",
       "keywords": [
-        "Datasette",
-        "datasette-files",
-        "plugin",
-        "file-storage",
-        "BLOB"
+        "Emacs",
+        "VC",
+        "git-annotate",
+        "code archaeology",
+        "version control"
       ],
-      "published": "2026-12-21T20:27:51.000Z"
+      "published": "2026-12-21T23:00:00.000Z"
     },
     {
       "id": "7b750b5d22f8e421",
@@ -223,22 +367,6 @@
         "feedback"
       ],
       "published": "2026-12-21T00:00:00.000Z"
-    },
-    {
-      "id": "e006ff0f05c8082c",
-      "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
-      "source": "Simon Willison's Weblog",
-      "source_url": "http://simonwillison.net/",
-      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
-      "pacer": "P",
-      "keywords": [
-        "datasette",
-        "web-components",
-        "npm",
-        "webassembly",
-        "pyodide"
-      ],
-      "published": "2026-12-20T22:50:17.000Z"
     },
     {
       "id": "88b585d98d21605d",
@@ -385,22 +513,6 @@
       "published": "2026-12-20T00:00:00.000Z"
     },
     {
-      "id": "09f4f39bbaa4d32c",
-      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
-      "source": "Simon Willison's Weblog",
-      "source_url": "http://simonwillison.net/",
-      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
-      "pacer": "C",
-      "keywords": [
-        "Datasette",
-        "Baked Data",
-        "Web Development",
-        "AI Tools",
-        "Architecture"
-      ],
-      "published": "2026-12-19T23:56:01.000Z"
-    },
-    {
       "id": "ef6a4e393de341ce",
       "title": "Brilliant Computer Chip Diné Weaving",
       "source": "Ken Shirriff's blog",
@@ -415,22 +527,6 @@
         "semiconductor history"
       ],
       "published": "2026-12-19T17:56:10.252Z"
-    },
-    {
-      "id": "f3d91d99b09a86a7",
-      "title": "Fermat’s Latest Theorem",
-      "source": "John D. Cook",
-      "source_url": "https://www.johndcook.com/blog",
-      "url": "https://www.johndcook.com/blog/2026/12/19/fermats-latest-theorem/",
-      "pacer": "C",
-      "keywords": [
-        "Fermat's Last Theorem",
-        "Mathematics",
-        "History of Math",
-        "Pierre de Fermat",
-        "Andrew Wiles"
-      ],
-      "published": "2026-12-19T16:52:15.000Z"
     },
     {
       "id": "9eeb7ef326f15310",
@@ -543,22 +639,6 @@
         "Context"
       ],
       "published": "2026-12-17T19:00:00.000Z"
-    },
-    {
-      "id": "5b5b1d257dadb619",
-      "title": "Theatre Review: Choir of Man ★★☆☆☆",
-      "source": "Terence Eden’s Blog",
-      "source_url": "https://shkspr.mobi/blog",
-      "url": "https://shkspr.mobi/blog/2026/12/theatre-review-choir-of-man/",
-      "pacer": "C",
-      "keywords": [
-        "theatre review",
-        "Choir of Man",
-        "critique",
-        "performance",
-        "entertainment"
-      ],
-      "published": "2026-12-17T12:34:47.000Z"
     },
     {
       "id": "7e33c38ff75232b8",
@@ -1681,22 +1761,6 @@
       "published": "2026-12-07T23:00:00.000Z"
     },
     {
-      "id": "08a14fab374b4663",
-      "title": "We Are Still Trying to Hire Software Engineers ",
-      "source": "Software and Tech stories from an Insider - iDiallo.com",
-      "source_url": "https://idiallo.com/",
-      "url": "https://idiallo.com/blog/we-are-still-hiring-software-engineers",
-      "pacer": "C",
-      "keywords": [
-        "Software Engineering",
-        "AI",
-        "Hiring",
-        "Productivity",
-        "Management"
-      ],
-      "published": "2026-12-07T09:00:00.000Z"
-    },
-    {
       "id": "e3e8c2d497f6c5fd",
       "title": "The Tech Stack for My First Book",
       "source": "Refactoring English",
@@ -2401,22 +2465,6 @@
       "published": "2026-11-24T07:16:00.000Z"
     },
     {
-      "id": "2c90749c7d86e256",
-      "title": "Do-it-yourself meta-analysis",
-      "source": "Entropic Thoughts",
-      "source_url": "https://entropicthoughts.com/",
-      "url": "https://entropicthoughts.com/diy-meta-analysis",
-      "pacer": "E",
-      "keywords": [
-        "vitamin D",
-        "meta-analysis",
-        "statistical power",
-        "clinical trials",
-        "health research"
-      ],
-      "published": "2026-11-23T23:00:00.000Z"
-    },
-    {
       "id": "ee829d17eb18fb54",
       "title": "Zenith Data Systems, Part II",
       "source": "Abort Retry Fail",
@@ -2719,22 +2767,6 @@
         "urban planning"
       ],
       "published": "2026-11-14T00:00:00.000Z"
-    },
-    {
-      "id": "579aa129bfed87fd",
-      "title": "The avalanche that hit math is coming for AI development",
-      "source": "Dwarkesh Podcast",
-      "source_url": "https://www.dwarkesh.com/",
-      "url": "https://www.dwarkesh.com/p/rsi",
-      "pacer": "C",
-      "keywords": [
-        "AI",
-        "Superintelligence",
-        "Artificial Intelligence",
-        "Technology Trends",
-        "Future Forecasting"
-      ],
-      "published": "2026-11-13T18:37:51.000Z"
     },
     {
       "id": "5145b2945d317d6d",
@@ -3599,22 +3631,6 @@
         "American culture"
       ],
       "published": "2026-10-01T11:00:00.000Z"
-    },
-    {
-      "id": "9260fbee6d07d79e",
-      "title": "What TLA+ can and can't check",
-      "source": "Computer Things",
-      "source_url": "https://buttondown.com/hillelwayne",
-      "url": "https://buttondown.com/hillelwayne/archive/what-tla-can-and-cant-check/",
-      "pacer": "C",
-      "keywords": [
-        "TLA+",
-        "formal verification",
-        "concurrency",
-        "temporal logic",
-        "software engineering"
-      ],
-      "published": "2026-09-30T13:27:03.000Z"
     },
     {
       "id": "c57dddc5bddff8b8",
@@ -4966,22 +4982,6 @@
         "Philosophy"
       ],
       "published": "2026-05-17T12:00:00.000Z"
-    },
-    {
-      "id": "cad821efb8a09290",
-      "title": "Five Minutes of Prime Time",
-      "source": "Susam Pal",
-      "source_url": "https://susam.net/",
-      "url": "https://susam.net/five-minutes-of-prime-time.html",
-      "pacer": "A",
-      "keywords": [
-        "RSA",
-        "prime numbers",
-        "nerd culture",
-        "workplace anecdotes",
-        "mathematics"
-      ],
-      "published": "2026-05-16T00:00:00.000Z"
     },
     {
       "id": "8d4bd872c2aee8ba",

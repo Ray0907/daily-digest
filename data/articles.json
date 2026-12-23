@@ -1,6 +1,226 @@
 {
-  "last_updated": "2026-12-22T02:56:09.883Z",
+  "last_updated": "2026-12-23T01:50:41.353Z",
   "articles": [
+    {
+      "id": "ace2951800772577",
+      "title": "Sergey Levine – Will we unlock general-purpose robotics in 2027? ",
+      "url": "https://www.dwarkesh.com/p/sergey-levine-2",
+      "source": "Dwarkesh Podcast",
+      "source_url": "https://www.dwarkesh.com/",
+      "published": "2026-12-22T17:17:06.000Z",
+      "summary_en": "Sergey Levine discusses the current state and future prospects of robotics, questioning whether general-purpose robots will become a reality by 2027. The conversation highlights key technical trends and neglected developments in the AI space that are shaping the future of autonomous systems.",
+      "summary_zh": "Sergey Levine 探討了機器人技術的現狀與未來發展，並分析在 2027 年前實現通用機器人的可能性。訪談深入剖析了 AI 領域中關鍵且常被忽視的趨勢，這些趨勢正影響著自主系統的未來走向。",
+      "keywords": [
+        "Robotics",
+        "AI",
+        "General-purpose robots",
+        "Technology trends",
+        "Sergey Levine"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The content focuses on conceptual exploration and expert discussion regarding the trajectory and theory behind the development of future robotics.",
+      "pacer_reason_zh": "內容重點在於探討關於未來機器人發展軌跡與理論的專業觀點與概念分析。"
+    },
+    {
+      "id": "ddc79daef4490be2",
+      "title": "My challenge to everyone making TLA+ model checkers",
+      "url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
+      "source": "Computer Things",
+      "source_url": "https://buttondown.com/hillelwayne",
+      "published": "2026-12-22T17:07:43.000Z",
+      "summary_en": "The article critiques the recent surge in TLA+ model checkers, arguing that most are merely faster versions of existing tools that rely on differential testing against TLC. The author challenges developers to push beyond performance benchmarks by implementing advanced features like existential quantification for refinement mappings.",
+      "summary_zh": "本文批評了近期 TLA+ 模型檢測器數量激增的現象，指出多數新工具僅是透過對比 TLC 來進行效能優化。作者挑戰開發者應跳脫效能競賽，轉而實作如存在量化（existential quantification）等更具深度的規格驗證功能。",
+      "keywords": [
+        "TLA+",
+        "model checking",
+        "TLC",
+        "formal methods",
+        "software verification"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The content explains the state of a technical field (model checking) and proposes a conceptual shift in how developers should approach tool design rather than providing a tutorial or raw data.",
+      "pacer_reason_zh": "內容解釋了技術領域（模型檢測）的現況，並針對開發者應如何設計工具提出概念性的轉變，而非提供教學或純數據。"
+    },
+    {
+      "id": "4760ea28ca4547f4",
+      "title": "VC time travelling in Emacs",
+      "url": "https://entropicthoughts.com/time-travelling-with-vc-mode",
+      "source": "Entropic Thoughts",
+      "source_url": "https://entropicthoughts.com/",
+      "published": "2026-12-21T23:00:00.000Z",
+      "summary_en": "This article explains how to use Emacs' built-in Version Control (VC) commands to navigate through file history. It demonstrates using `vc-annotate` to step through previous versions of code, replacing the need for external packages like git-timemachine.",
+      "summary_zh": "本文介紹如何使用 Emacs 內建的 Version Control (VC) 指令來瀏覽檔案的版本歷史。透過 `vc-annotate` 功能，使用者可以逐步回溯程式碼的舊版本，無需再依賴 git-timemachine 等外部套件。",
+      "keywords": [
+        "Emacs",
+        "VC",
+        "git-annotate",
+        "code archaeology",
+        "version control"
+      ],
+      "pacer": "P",
+      "pacer_reason_en": "The article provides a step-by-step guide on using specific Emacs keyboard shortcuts and commands to perform code archaeology.",
+      "pacer_reason_zh": "文章提供了詳細的操作步驟，說明如何透過特定的 Emacs 快捷鍵與指令來進行程式碼考古。"
+    },
+    {
+      "id": "c7728613848b88fe",
+      "title": "Dec '26 Notes",
+      "url": "https://susam.net/26l.html",
+      "source": "Susam Pal",
+      "source_url": "https://susam.net/",
+      "published": "2026-12-28T00:00:00.000Z",
+      "summary_en": "The author returns to blogging after a six-month hiatus, during which they improved their website's Common Lisp rendering engine. The post provides a technical snippet for LaTeX users to customize the vertical spacing of chapter headings when using the A5 paper size.",
+      "summary_zh": "作者在休息六個月後回歸部落格，期間完成了網站渲染引擎的改進。文章分享了一段 LaTeX 程式碼片段，旨在幫助使用者在 A5 紙張尺寸下調整章節標題的垂直間距，以提高閱讀效率。",
+      "keywords": [
+        "LaTeX",
+        "Common Lisp",
+        "A5 paper",
+        "Typesetting",
+        "Weblog"
+      ],
+      "pacer": "P",
+      "pacer_reason_en": "The article provides a specific, step-by-step technical solution for modifying document layouts in LaTeX.",
+      "pacer_reason_zh": "本文提供了解決 LaTeX 文件排版問題的具體技術操作步驟與代碼範例。"
+    },
+    {
+      "id": "2a2f913f13e2ddab",
+      "title": "Post-quantum digital signatures",
+      "url": "https://www.johndcook.com/blog/2026/12/22/post-quantum-digital-signatures/",
+      "source": "John D. Cook",
+      "source_url": "https://www.johndcook.com/blog",
+      "published": "2026-12-22T12:42:33.000Z",
+      "summary_en": "Current digital signatures rely on integer factorization and discrete logarithms, which are vulnerable to future quantum computers. This article introduces the need for post-quantum cryptographic standards to secure digital communications against potential quantum threats.",
+      "summary_zh": "目前的數位簽章技術多依賴整數分解與離散對數問題，但這些加密機制在未來量子電腦出現後將面臨威脅。本文探討了後量子密碼學的必要性，以確保數位通訊在量子時代的安全性。",
+      "keywords": [
+        "Post-quantum cryptography",
+        "Digital signatures",
+        "Quantum computing",
+        "Cybersecurity",
+        "Mathematics"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article explains the underlying mathematical concepts and the theoretical impact of quantum computing on modern cryptography.",
+      "pacer_reason_zh": "本文解釋了加密技術背後的數學概念，以及量子計算對現代密碼學的理論影響。"
+    },
+    {
+      "id": "c04804c5089605fa",
+      "title": "Gadget Review: Cheap ZigBee Lux Sensor ★★★★☆",
+      "url": "https://shkspr.mobi/blog/2026/12/gadget-review-cheap-zigbee-lux-sensor/",
+      "source": "Terence Eden’s Blog",
+      "source_url": "https://shkspr.mobi/blog",
+      "published": "2026-12-22T12:34:30.000Z",
+      "summary_en": "This review evaluates the affordable HOBEIAN ZG-106Z ZigBee light sensor, a budget-friendly device found on AliExpress. The author details its simple setup process, including battery installation and basic functionality as an illuminance reporter.",
+      "summary_zh": "這篇評測介紹了在 AliExpress 上販售的平價 HOBEIAN ZG-106Z ZigBee 光照感測器。作者詳細說明了該設備的簡單設置過程，包括電池安裝方式及其作為光照監測器的基本功能表現。",
+      "keywords": [
+        "ZigBee",
+        "Smart Home",
+        "Sensor",
+        "Gadget Review",
+        "IoT"
+      ],
+      "pacer": "E",
+      "pacer_reason_en": "The article functions as a hands-on product review and evaluation of a specific hardware device.",
+      "pacer_reason_zh": "這篇文章為特定硬體裝置的實際使用評測與體驗心得。"
+    },
+    {
+      "id": "1269be2c082d2b93",
+      "title": "What's that file on your computer? ",
+      "url": "https://idiallo.com/blog/whats-that-file-on-your-computer",
+      "source": "Software and Tech stories from an Insider - iDiallo.com",
+      "source_url": "https://idiallo.com/",
+      "published": "2026-12-22T08:00:00.000Z",
+      "summary_en": "The article discusses the privacy concerns surrounding advanced AI assistants like OpenAI's Skydive, which have deep, autonomous access to a user's local files. Through the scenario of an AI agent discovering pirated software, the author highlights the dangers of granting third-party AI omniscient control over personal machines.",
+      "summary_zh": "本文探討了像 OpenAI 的 Skydive 這類先進 AI 助理帶來的隱私隱憂，因為它們對用戶的本地檔案擁有極高的自主訪問權。作者透過 AI 代理發現盜版軟體的場景，強調了將個人電腦的控制權交給第三方 AI 可能帶來的風險。",
+      "keywords": [
+        "AI Privacy",
+        "OpenAI",
+        "Skydive",
+        "Data Security",
+        "Autonomous Systems"
+      ],
+      "pacer": "A",
+      "pacer_reason_en": "The article uses an analogy of a family recipe and a personal computer scenario to explain the risks of autonomous AI agents.",
+      "pacer_reason_zh": "本文利用家庭食譜與個人電腦的使用情境作為類比，用以說明自主型 AI 代理所帶來的隱私風險。"
+    },
+    {
+      "id": "eb850db32ab8532e",
+      "title": "datasette-export-database 0.3a3",
+      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-22T23:57:20.000Z",
+      "summary_en": "Simon Willison has released version 0.3a3 of the datasette-export-database plugin. This update addresses a critical security vulnerability that could have allowed for remote code execution via malicious filenames.",
+      "summary_zh": "Simon Willison 發布了 datasette-export-database 插件的 0.3a3 版本。此更新修復了一個嚴重的安全漏洞，該漏洞原可能允許透過惡意檔案名稱執行程式碼。",
+      "keywords": [
+        "datasette",
+        "plugin",
+        "security",
+        "bugfix",
+        "python"
+      ],
+      "pacer": "R",
+      "pacer_reason_en": "The content serves as a release note and reference for a software update.",
+      "pacer_reason_zh": "此內容作為軟體更新的發布說明與參考資料。"
+    },
+    {
+      "id": "9a919a35cbf83acc",
+      "title": "llm-anthropic 0.32",
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-22T23:53:09.000Z",
+      "summary_en": "Simon Willison released version 0.32 of the llm-anthropic plugin. This update adds support for the latest Claude models, specifically claude-opus-5.6 and claude-sonnet-5.6.",
+      "summary_zh": "Simon Willison 發布了 llm-anthropic 外掛程式的 0.32 版本。此次更新增加了對最新 Claude 模型（claude-opus-5.6 與 claude-sonnet-5.6）的支援。",
+      "keywords": [
+        "llm",
+        "anthropic",
+        "claude",
+        "software-release",
+        "plugin"
+      ],
+      "pacer": "R",
+      "pacer_reason_en": "This is a software release announcement serving as a reference for updated model support.",
+      "pacer_reason_zh": "這是一則軟體版本發布公告，作為更新模型支援的參考資料。"
+    },
+    {
+      "id": "f4b33855187dd6d1",
+      "title": "asgi-gzip 0.4",
+      "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-22T23:49:26.000Z",
+      "summary_en": "Simon Willison has released version 0.4 of his asgi-gzip library, which mirrors gzip compression functionality from Starlette. This update aligns the library with Starlette's latest implementation and adds support for background threading on supported platforms.",
+      "summary_zh": "Simon Willison 發布了 asgi-gzip 0.4 版本，該函式庫旨在模擬 Starlette 的 gzip 壓縮功能。此次更新同步了 Starlette 的最新實作，並在支援的平台上增加了背景執行緒處理大型回應的功能。",
+      "keywords": [
+        "asgi-gzip",
+        "Starlette",
+        "gzip",
+        "Python",
+        "Web Development"
+      ],
+      "pacer": "R",
+      "pacer_reason_en": "This post serves as a release announcement and reference for a specific software library update.",
+      "pacer_reason_zh": "此文章為軟體函式庫更新的發布公告與參考資料。"
+    },
+    {
+      "id": "1d365f8435dffefb",
+      "title": "Fetching and streaming user-provided URLs with safehttpx",
+      "url": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-21T04:55:00.000Z",
+      "summary_en": "This post highlights the security challenges of fetching user-provided URLs in web applications, specifically focusing on SSRF, DNS rebinding, and malicious response handling. The author explores the 'safehttpx' library as a robust solution and provides a research report evaluating its effectiveness.",
+      "summary_zh": "本文探討了在 Web 應用程式中處理使用者提供網址時的安全挑戰，特別是針對 SSRF、DNS 重綁定攻擊以及惡意回應的防範。作者介紹了 safehttpx 函式庫作為解決方案，並分享了相關的評估研究報告。",
+      "keywords": [
+        "safehttpx",
+        "SSRF",
+        "security",
+        "python",
+        "web development"
+      ],
+      "pacer": "E",
+      "pacer_reason_en": "The post centers on a research report evaluating the security effectiveness of a specific library against various attack vectors.",
+      "pacer_reason_zh": "本文的核心是一份研究報告，評估了特定函式庫在抵禦多種攻擊向量時的安全有效性。"
+    },
     {
       "id": "6de873c2704499e2",
       "title": "Weekly Update 535: Live From Oslo With Stefán",
