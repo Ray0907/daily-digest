@@ -4,8 +4,89 @@
     <title>Daily Digest</title>
     <link>https://YOUR_USERNAME.github.io/daily-digest</link>
     <description>Curated tech blog summaries, inspired by Andrej Karpathy's reading list</description>
-    <lastBuildDate>Wed, 23 Dec 2026 01:50:41 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 02:00:44 GMT</lastBuildDate>
     
+    <item>
+      <title>An overview of inference economics</title>
+      <link>https://martinalderson.com/posts/inference-economics-overview/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=feed</link>
+      <guid>https://martinalderson.com/posts/inference-economics-overview/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=feed</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://martinalderson.com/">Martin Alderson</source>
+      <description>This article explores the underlying economics of serving large language model (LLM) tokens. It breaks down the cost drivers, including hardware requirements, the impact of active parameters, and the role of batching and utilization in operational efficiency.</description>
+    </item>
+
+    <item>
+      <title>On living well</title>
+      <link>https://danieldelaney.net/cogito/</link>
+      <guid>https://danieldelaney.net/cogito/</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://danieldelaney.net/">Daniel De Laney</source>
+      <description>The author explores the nature of conscious experience, concluding that since external reality is unknowable, the primary purpose of life is to improve one's own consciousness. By practicing gratitude and meditation, individuals can cultivate satisfaction and find meaning regardless of the nature of the universe.</description>
+    </item>
+
+    <item>
+      <title>Is Technological Stagnation Behind Construction’s Poor Productivity?</title>
+      <link>https://www.construction-physics.com/p/is-technological-stagnation-behind</link>
+      <guid>https://www.construction-physics.com/p/is-technological-stagnation-behind</guid>
+      <pubDate>Wed, 23 Dec 2026 14:03:49 GMT</pubDate>
+      <source url="https://www.construction-physics.com/">Construction Physics</source>
+      <description>This article examines the common assertion that construction productivity is stagnant due to a lack of technological advancement. It questions the validity of claims suggesting that building methods and tools have remained unchanged over recent decades.</description>
+    </item>
+
+    <item>
+      <title>This Week in Source Control: 23 December 2026</title>
+      <link>https://nesbitt.io/2026/12/23/this-week-in-source-control.html</link>
+      <guid>https://nesbitt.io/2026/12/23/this-week-in-source-control.html</guid>
+      <pubDate>Wed, 23 Dec 2026 10:00:00 GMT</pubDate>
+      <source url="https://nesbitt.io/">Andrew Nesbitt</source>
+      <description>This weekly digest covers recent updates in version control systems and software forges, focusing on security patches for GitHub Desktop, go-git, and Git. It also highlights a reported security incident involving Forgejo Actions on Codeberg and provides guidance for system administrators.</description>
+    </item>
+
+    <item>
+      <title>Detecting sewage pipe overflows with cheap Zigbee sensors (Z3-SJ / SNZB-05P) ★★★⯪☆</title>
+      <link>https://shkspr.mobi/blog/2026/12/detecting-sewage-pipe-overflows-with-cheap-zigbee-sensors-z3-sj-snzb-05p/</link>
+      <guid>https://shkspr.mobi/blog/2026/12/detecting-sewage-pipe-overflows-with-cheap-zigbee-sensors-z3-sj-snzb-05p/</guid>
+      <pubDate>Wed, 23 Dec 2026 12:34:18 GMT</pubDate>
+      <source url="https://shkspr.mobi/blog">Terence Eden’s Blog</source>
+      <description>The author details a DIY project using affordable Zigbee water leak sensors (Z3-SJ / SNZB-05P) to detect sewage pipe overflows. By installing these sensors, the post explains how to monitor communal pipe blockages and receive early alerts before a backup occurs in the home.</description>
+    </item>
+
+    <item>
+      <title>Mega Pebble software update!</title>
+      <link>https://repebble.com/blog/mega-pebble-software-update</link>
+      <guid>https://repebble.com/blog/mega-pebble-software-update</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="http://github.com/dylang/node-rss">Eric Migicovsky's Blog RSS Feed</source>
+      <description>The Pebble software update introduces new features such as plugins, 'Find My Phone,' larger fonts, and dark mode to improve user experience. Additionally, the update focuses on optimizing battery life, reflecting the ongoing efforts of the community.</description>
+    </item>
+
+    <item>
+      <title>Datasette Edit (Datasette Advent Day 23)</title>
+      <link>https://simonwillison.net/2026/Dec/23/datasette-edit/</link>
+      <guid>https://simonwillison.net/2026/Dec/23/datasette-edit/</guid>
+      <pubDate>Wed, 23 Dec 2026 23:55:15 GMT</pubDate>
+      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
+      <description>Datasette Edit is a browser-based tool built on WebAssembly and Pyodide that enables users to create, modify, and clean SQLite database files locally. It also integrates with OpenRouter to offer AI-powered data exploration and manipulation capabilities.</description>
+    </item>
+
+    <item>
+      <title>Quoting Boris Cherny</title>
+      <link>https://simonwillison.net/2026/Dec/23/boris-cherny/</link>
+      <guid>https://simonwillison.net/2026/Dec/23/boris-cherny/</guid>
+      <pubDate>Wed, 23 Dec 2026 10:29:47 GMT</pubDate>
+      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
+      <description>Boris Cherny reports that Anthropic has reached a point where AI writes nearly 100% of their codebase, rendering traditional long-term roadmapping obsolete. The focus has shifted from manual coding to refining development processes as AI-driven iteration accelerates.</description>
+    </item>
+
+    <item>
+      <title>Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)</title>
+      <link>https://simonwillison.net/2026/Dec/22/opentelemetry-traces/</link>
+      <guid>https://simonwillison.net/2026/Dec/22/opentelemetry-traces/</guid>
+      <pubDate>Tue, 22 Dec 2026 23:58:27 GMT</pubDate>
+      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
+      <description>This post highlights a video tutorial demonstrating how to use OpenTelemetry traces within Datasette to identify and resolve performance bottlenecks in SQL queries. It also introduces several new plugins created by Alex Garcia that facilitate trace debugging and exportation.</description>
+    </item>
+
     <item>
       <title>Sergey Levine – Will we unlock general-purpose robotics in 2027? </title>
       <link>https://www.dwarkesh.com/p/sergey-levine-2</link>
@@ -823,87 +904,6 @@
       <pubDate>Tue, 15 Dec 2026 13:15:56 GMT</pubDate>
       <source url="https://www.troyhunt.com/">Troy Hunt</source>
       <description>This update covers the current unprecedented surge in global data breaches, with a specific focus on the significant impact currently facing Australia. Troy Hunt highlights the unusual frequency of these security incidents and discusses the context behind these widespread attacks.</description>
-    </item>
-
-    <item>
-      <title>What We Learned at the Lean Educator Conference</title>
-      <link>https://steveblank.com/2026/12/14/what-we-learned-at-the-lean-educator-conference/</link>
-      <guid>https://steveblank.com/2026/12/14/what-we-learned-at-the-lean-educator-conference/</guid>
-      <pubDate>Mon, 14 Dec 2026 14:00:10 GMT</pubDate>
-      <source url="https://steveblank.com/">Steve Blank</source>
-      <description>Steve Blank reflects on the Lean Educator Conference, where international experts gathered to discuss the transformative impact of AI on entrepreneurship education. The event explored how AI is disrupting traditional teaching methods and the necessary adaptations for future curricula.</description>
-    </item>
-
-    <item>
-      <title>LLMs set alert thresholds</title>
-      <link>https://entropicthoughts.com/llms-set-alert-thresholds</link>
-      <guid>https://entropicthoughts.com/llms-set-alert-thresholds</guid>
-      <pubDate>Mon, 14 Dec 2026 23:00:00 GMT</pubDate>
-      <source url="https://entropicthoughts.com/">Entropic Thoughts</source>
-      <description>The author investigates how to determine appropriate alert thresholds for system processes by leveraging LLMs. By providing historical execution data, the author evaluates the model's ability to balance sensitivity with a low false-positive rate.</description>
-    </item>
-
-    <item>
-      <title>Discrete logarithm for fields with odd characteristic</title>
-      <link>https://www.johndcook.com/blog/2026/12/15/discrete-log-odd-characteristic/</link>
-      <guid>https://www.johndcook.com/blog/2026/12/15/discrete-log-odd-characteristic/</guid>
-      <pubDate>Tue, 15 Dec 2026 15:46:16 GMT</pubDate>
-      <source url="https://www.johndcook.com/blog">John D. Cook</source>
-      <description>This post highlights recent advancements in algorithms for solving the discrete logarithm problem over finite fields. It specifically contrasts new methods developed for fields with characteristic 2 versus fields with odd prime characteristics.</description>
-    </item>
-
-    <item>
-      <title>New sphere packing result</title>
-      <link>https://www.johndcook.com/blog/2026/12/15/new-sphere-packing-result/</link>
-      <guid>https://www.johndcook.com/blog/2026/12/15/new-sphere-packing-result/</guid>
-      <pubDate>Tue, 15 Dec 2026 15:03:44 GMT</pubDate>
-      <source url="https://www.johndcook.com/blog">John D. Cook</source>
-      <description>A new research paper by Kevin Li claims that the best lattice sphere packing in four dimensions is also the globally optimal packing. This addresses a long-standing question regarding whether irregular, non-lattice packings could outperform lattice structures in certain dimensions.</description>
-    </item>
-
-    <item>
-      <title>Major Generalization of Fermat’s Theorem</title>
-      <link>https://www.johndcook.com/blog/2026/12/15/beal-conjecture-proved/</link>
-      <guid>https://www.johndcook.com/blog/2026/12/15/beal-conjecture-proved/</guid>
-      <pubDate>Tue, 15 Dec 2026 14:38:31 GMT</pubDate>
-      <source url="https://www.johndcook.com/blog">John D. Cook</source>
-      <description>The article discusses a significant mathematical development where a paper from OpenAI proves a generalization of Fermat's Last Theorem, specifically addressing Beal's conjecture. It highlights that for the equation x^i + y^j = z^k, the integers x, y, and z must share a common prime factor when the exponents are three or greater.</description>
-    </item>
-
-    <item>
-      <title>New discrete logarithm algorithm</title>
-      <link>https://www.johndcook.com/blog/2026/12/14/binary-field-discrete-log/</link>
-      <guid>https://www.johndcook.com/blog/2026/12/14/binary-field-discrete-log/</guid>
-      <pubDate>Tue, 15 Dec 2026 02:00:05 GMT</pubDate>
-      <source url="https://www.johndcook.com/blog">John D. Cook</source>
-      <description>A new algorithm has been discovered for solving the discrete logarithm problem within fields of 2n elements in soft polynomial time. Despite the mathematical breakthrough, the author notes that this specific development does not pose a threat to modern cryptographic systems.</description>
-    </item>
-
-    <item>
-      <title>Asymptotic of Asymptotic Coefficients</title>
-      <link>https://www.johndcook.com/blog/2026/12/14/log-gamma-coefficients/</link>
-      <guid>https://www.johndcook.com/blog/2026/12/14/log-gamma-coefficients/</guid>
-      <pubDate>Mon, 14 Dec 2026 14:30:54 GMT</pubDate>
-      <source url="https://www.johndcook.com/blog">John D. Cook</source>
-      <description>The author investigates the mathematical properties and asymptotic behavior of a sequence of denominators found in coefficients. By relating these values to Bernoulli numbers, the post explores the underlying structure of a specific numerical series.</description>
-    </item>
-
-    <item>
-      <title>Feed readers have colossal screaming design issues</title>
-      <link>https://dynomight.net/feed-readers/</link>
-      <guid>https://dynomight.net/feed-readers/</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <source url="https://dynomight.net/">DYNOMIGHT</source>
-      <description>The author explores why feed readers, despite being a superior way to curate content and avoid algorithmic manipulation, fail to gain mainstream adoption. The piece examines the inherent friction and poor user experience of current feed reader designs compared to other consumption methods.</description>
-    </item>
-
-    <item>
-      <title>Gadget Review: Thermal Master's THOR ★★★★☆</title>
-      <link>https://shkspr.mobi/blog/2026/12/gadget-review-thermal-masters-thor/</link>
-      <guid>https://shkspr.mobi/blog/2026/12/gadget-review-thermal-masters-thor/</guid>
-      <pubDate>Tue, 15 Dec 2026 12:34:56 GMT</pubDate>
-      <source url="https://shkspr.mobi/blog">Terence Eden’s Blog</source>
-      <description>This blog post provides a hands-on review of the Thermal Master THOR thermal camera. The author highlights the device's substantial physical size, unique design, and includes a promotional discount code for readers.</description>
     </item>
   </channel>
 </rss>
