@@ -1,6 +1,86 @@
 {
-  "last_updated": "2026-12-24T02:00:43.767Z",
+  "last_updated": "2026-12-25T01:57:23.586Z",
   "articles": [
+    {
+      "id": "23231379e34a6bb3",
+      "title": "Another Southern Hemisphere classic computer Christmas",
+      "url": "https://oldvcr.blogspot.com/2026/12/another-southern-hemisphere-classic.html",
+      "source": "Old Vintage Computing Research",
+      "source_url": "https://oldvcr.blogspot.com/",
+      "published": "2026-12-24T21:17:05.978Z",
+      "summary_en": "This article examines the VTech VZ-300, a successor to the VZ-200, highlighting its design improvements like the better keyboard alongside missed opportunities such as the lack of lowercase support. The author also details the technical process of adapting a high-speed serial autoloader to accommodate the VZ-300's specific PAL-based clock speed.",
+      "summary_zh": "本文探討了 VTech VZ-300 電腦，分析其相較於前代 VZ-200 的硬體改進與設計遺憾，例如鍵盤提升但仍缺乏小寫字元支援。作者同時分享了如何調整硬體，以適應 VZ-300 因 PAL 制式而產生的特殊時脈差異。",
+      "keywords": [
+        "VTech",
+        "VZ-300",
+        "Retrocomputing",
+        "Hardware",
+        "Vintage"
+      ],
+      "pacer": "E",
+      "pacer_reason_en": "The article uses technical analysis, benchmark-style comparisons, and practical experimentation to evaluate the VZ-300's design and performance.",
+      "pacer_reason_zh": "本文透過技術分析、效能比較及實際的硬體實驗，對 VZ-300 的設計與運作進行評估。"
+    },
+    {
+      "id": "fc276215e95555e4",
+      "title": "Feeling the motion - a 4-in-1 Zigbee sensor (_TZE284_gnpflcoq TS0601) ★★⯪☆☆",
+      "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
+      "source": "Terence Eden’s Blog",
+      "source_url": "https://shkspr.mobi/blog",
+      "published": "2026-12-24T12:34:39.000Z",
+      "summary_en": "This blog post reviews a compact 4-in-1 Zigbee sensor that monitors mmWave presence, illuminance, temperature, and humidity. The author notes the device's affordability but highlights configuration challenges when integrating it into Home Assistant.",
+      "summary_zh": "這篇文章評測了一款結合毫米波人體存在偵測、光照、溫度與濕度的四合一 Zigbee 感測器。作者在文中分享了產品的高性價比，同時也指出了將其接入 Home Assistant 時遇到的設定挑戰。",
+      "keywords": [
+        "Zigbee",
+        "HomeAssistant",
+        "SmartHome",
+        "Sensor",
+        "IoT"
+      ],
+      "pacer": "E",
+      "pacer_reason_en": "The article functions as a hands-on review and product assessment, providing empirical feedback on the device's performance and integration.",
+      "pacer_reason_zh": "本文屬於實測評測與產品評估，提供了關於裝置效能與系統整合的經驗回饋。"
+    },
+    {
+      "id": "4cbfdd8eeca26412",
+      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-24T22:58:15.000Z",
+      "summary_en": "This post highlights dbshare.town, a service by Alex Garcia that allows users to publish SQLite databases via the AT Protocol. The article features a video tutorial explaining its integration with Datasette Lite and the benefits of a decentralized hosting model.",
+      "summary_zh": "本文介紹了由 Alex Garcia 開發的 dbshare.town 服務，該服務利用 AT Protocol 發布 SQLite 資料庫。文中透過教學影片展示了其與 Datasette Lite 的整合，並說明了這種去中心化託管模式的運作方式。",
+      "keywords": [
+        "SQLite",
+        "dbshare.town",
+        "Datasette",
+        "AT Protocol",
+        "Bluesky"
+      ],
+      "pacer": "P",
+      "pacer_reason_en": "The content focuses on a video tutorial and demonstration of how to use a specific service to share databases.",
+      "pacer_reason_zh": "內容以教學影片為主，演示如何使用特定服務來共享資料庫。"
+    },
+    {
+      "id": "073f56fa4b20f446",
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "source": "Jeff Geerling",
+      "source_url": "https://www.jeffgeerling.com/",
+      "published": "2026-12-24T15:00:00.000Z",
+      "summary_en": "Tech enthusiast Jeff Geerling demonstrates a project running macOS natively on non-Apple ARM hardware, specifically an Ampere Altra Max workstation and a Raspberry Pi 5. The project features custom Metal drivers that enable hardware acceleration for discrete AMD RDNA3 GPUs and the Pi's internal VideoCore GPU.",
+      "summary_zh": "科技愛好者 Jeff Geerling 展示了一項讓 macOS 在非 Apple ARM 硬體（如 Ampere Altra Max 工作站與 Raspberry Pi 5）上原生運行的專案。該專案透過客製化的 Metal 驅動程式，成功實現了對獨立 AMD RDNA3 顯示卡與 Raspberry Pi 內建 GPU 的硬體加速支援。",
+      "keywords": [
+        "Hackintosh",
+        "ARM",
+        "macOS",
+        "Metal",
+        "GPU"
+      ],
+      "pacer": "E",
+      "pacer_reason_en": "The article functions as an experimental case study showcasing the practical implementation and performance of custom drivers on unconventional hardware.",
+      "pacer_reason_zh": "本文屬於實驗性質的案例研究，展示了在非常規硬體上實作客製化驅動程式的過程與成果。"
+    },
     {
       "id": "9da4b58206e9e513",
       "title": "An overview of inference economics",

@@ -4,8 +4,44 @@
     <title>Daily Digest</title>
     <link>https://YOUR_USERNAME.github.io/daily-digest</link>
     <description>Curated tech blog summaries, inspired by Andrej Karpathy's reading list</description>
-    <lastBuildDate>Thu, 24 Dec 2026 02:00:44 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 01:57:23 GMT</lastBuildDate>
     
+    <item>
+      <title>Another Southern Hemisphere classic computer Christmas</title>
+      <link>https://oldvcr.blogspot.com/2026/12/another-southern-hemisphere-classic.html</link>
+      <guid>https://oldvcr.blogspot.com/2026/12/another-southern-hemisphere-classic.html</guid>
+      <pubDate>Thu, 24 Dec 2026 21:17:05 GMT</pubDate>
+      <source url="https://oldvcr.blogspot.com/">Old Vintage Computing Research</source>
+      <description>This article examines the VTech VZ-300, a successor to the VZ-200, highlighting its design improvements like the better keyboard alongside missed opportunities such as the lack of lowercase support. The author also details the technical process of adapting a high-speed serial autoloader to accommodate the VZ-300's specific PAL-based clock speed.</description>
+    </item>
+
+    <item>
+      <title>Feeling the motion - a 4-in-1 Zigbee sensor (_TZE284_gnpflcoq TS0601) ★★⯪☆☆</title>
+      <link>https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/</link>
+      <guid>https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/</guid>
+      <pubDate>Thu, 24 Dec 2026 12:34:39 GMT</pubDate>
+      <source url="https://shkspr.mobi/blog">Terence Eden’s Blog</source>
+      <description>This blog post reviews a compact 4-in-1 Zigbee sensor that monitors mmWave presence, illuminance, temperature, and humidity. The author notes the device's affordability but highlights configuration challenges when integrating it into Home Assistant.</description>
+    </item>
+
+    <item>
+      <title>Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)</title>
+      <link>https://simonwillison.net/2026/Dec/24/dbshare-town/</link>
+      <guid>https://simonwillison.net/2026/Dec/24/dbshare-town/</guid>
+      <pubDate>Thu, 24 Dec 2026 22:58:15 GMT</pubDate>
+      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
+      <description>This post highlights dbshare.town, a service by Alex Garcia that allows users to publish SQLite databases via the AT Protocol. The article features a video tutorial explaining its integration with Datasette Lite and the benefits of a decentralized hosting model.</description>
+    </item>
+
+    <item>
+      <title>An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs</title>
+      <link>https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/</link>
+      <guid>https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <source url="https://www.jeffgeerling.com/">Jeff Geerling</source>
+      <description>Tech enthusiast Jeff Geerling demonstrates a project running macOS natively on non-Apple ARM hardware, specifically an Ampere Altra Max workstation and a Raspberry Pi 5. The project features custom Metal drivers that enable hardware acceleration for discrete AMD RDNA3 GPUs and the Pi's internal VideoCore GPU.</description>
+    </item>
+
     <item>
       <title>An overview of inference economics</title>
       <link>https://martinalderson.com/posts/inference-economics-overview/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=feed</link>
@@ -868,42 +904,6 @@
       <pubDate>Tue, 15 Dec 2026 22:50:58 GMT</pubDate>
       <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
       <description>Simon Willison has released version 0.1a0 of datasette-agent-sandbox, a new underlying abstraction for his sandboxing projects. This initial release is currently being utilized to support the datasette-agent-sandbox-sprites project.</description>
-    </item>
-
-    <item>
-      <title>datasette-secrets 0.3a1</title>
-      <link>https://simonwillison.net/2026/Dec/15/datasette-secrets/</link>
-      <guid>https://simonwillison.net/2026/Dec/15/datasette-secrets/</guid>
-      <pubDate>Tue, 15 Dec 2026 22:27:05 GMT</pubDate>
-      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
-      <description>The release of datasette-secrets 0.3a1 introduces updates to a plugin that manages encrypted API keys directly within a Datasette instance. This version features an improved user interface and a minor bug fix to enhance the secret management workflow.</description>
-    </item>
-
-    <item>
-      <title>Ask HN: How do I stop getting dumber</title>
-      <link>https://simonwillison.net/2026/Dec/15/hn-50906511/</link>
-      <guid>https://simonwillison.net/2026/Dec/15/hn-50906511/</guid>
-      <pubDate>Tue, 15 Dec 2026 15:58:40 GMT</pubDate>
-      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
-      <description>Simon Willison shares insights on continuous personal and professional growth, emphasizing the importance of staying curious and learning deep technical layers. He suggests leveraging AI as a learning tool and stepping outside one's comfort zone to maintain intellectual development.</description>
-    </item>
-
-    <item>
-      <title>macOS 27 runs on Raspberry Pi 5 (bare metal XNU)</title>
-      <link>https://www.jeffgeerling.com/blog/2026/macos-27-on-raspberry-pi-5/</link>
-      <guid>https://www.jeffgeerling.com/blog/2026/macos-27-on-raspberry-pi-5/</guid>
-      <pubDate>Wed, 16 Dec 2026 03:50:00 GMT</pubDate>
-      <source url="https://www.jeffgeerling.com/">Jeff Geerling</source>
-      <description>Jeff Geerling documents his experiment running macOS 27 natively on a Raspberry Pi 5 using the ProjectMalum initiative. He successfully achieved a functional boot with Metal GPU acceleration, contrasting this bare-metal approach with traditional emulator-based methods.</description>
-    </item>
-
-    <item>
-      <title>Weekly Update 534: Live from Vienna, all the week’s data breaches</title>
-      <link>https://www.troyhunt.com/weekly-update-534/</link>
-      <guid>https://www.troyhunt.com/weekly-update-534/</guid>
-      <pubDate>Tue, 15 Dec 2026 13:15:56 GMT</pubDate>
-      <source url="https://www.troyhunt.com/">Troy Hunt</source>
-      <description>This update covers the current unprecedented surge in global data breaches, with a specific focus on the significant impact currently facing Australia. Troy Hunt highlights the unusual frequency of these security incidents and discusses the context behind these widespread attacks.</description>
     </item>
   </channel>
 </rss>

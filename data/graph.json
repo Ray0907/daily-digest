@@ -17,6 +17,70 @@
       "published": "2026-12-28T00:00:00.000Z"
     },
     {
+      "id": "4cbfdd8eeca26412",
+      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "pacer": "P",
+      "keywords": [
+        "SQLite",
+        "dbshare.town",
+        "Datasette",
+        "AT Protocol",
+        "Bluesky"
+      ],
+      "published": "2026-12-24T22:58:15.000Z"
+    },
+    {
+      "id": "23231379e34a6bb3",
+      "title": "Another Southern Hemisphere classic computer Christmas",
+      "source": "Old Vintage Computing Research",
+      "source_url": "https://oldvcr.blogspot.com/",
+      "url": "https://oldvcr.blogspot.com/2026/12/another-southern-hemisphere-classic.html",
+      "pacer": "E",
+      "keywords": [
+        "VTech",
+        "VZ-300",
+        "Retrocomputing",
+        "Hardware",
+        "Vintage"
+      ],
+      "published": "2026-12-24T21:17:05.978Z"
+    },
+    {
+      "id": "073f56fa4b20f446",
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "source": "Jeff Geerling",
+      "source_url": "https://www.jeffgeerling.com/",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "pacer": "E",
+      "keywords": [
+        "Hackintosh",
+        "ARM",
+        "macOS",
+        "Metal",
+        "GPU"
+      ],
+      "published": "2026-12-24T15:00:00.000Z"
+    },
+    {
+      "id": "fc276215e95555e4",
+      "title": "Feeling the motion - a 4-in-1 Zigbee sensor (_TZE284_gnpflcoq TS0601) ★★⯪☆☆",
+      "source": "Terence Eden’s Blog",
+      "source_url": "https://shkspr.mobi/blog",
+      "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
+      "pacer": "E",
+      "keywords": [
+        "Zigbee",
+        "HomeAssistant",
+        "SmartHome",
+        "Sensor",
+        "IoT"
+      ],
+      "published": "2026-12-24T12:34:39.000Z"
+    },
+    {
       "id": "1fd3e9e09515d2a0",
       "title": "Datasette Edit (Datasette Advent Day 23)",
       "source": "Simon Willison's Weblog",
@@ -159,22 +223,6 @@
         "python"
       ],
       "published": "2026-12-22T23:57:20.000Z"
-    },
-    {
-      "id": "9a919a35cbf83acc",
-      "title": "llm-anthropic 0.32",
-      "source": "Simon Willison's Weblog",
-      "source_url": "http://simonwillison.net/",
-      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
-      "pacer": "R",
-      "keywords": [
-        "llm",
-        "anthropic",
-        "claude",
-        "software-release",
-        "plugin"
-      ],
-      "published": "2026-12-22T23:53:09.000Z"
     },
     {
       "id": "ace2951800772577",
@@ -639,22 +687,6 @@
         "economic trends"
       ],
       "published": "2026-12-19T13:02:24.000Z"
-    },
-    {
-      "id": "f9e4a8e9a516b77c",
-      "title": "Book Review: The End of Everything by M. John Harrison ★⯪☆☆☆",
-      "source": "Terence Eden’s Blog",
-      "source_url": "https://shkspr.mobi/blog",
-      "url": "https://shkspr.mobi/blog/2026/12/book-review-the-end-of-everything-by-m-john-harrison/",
-      "pacer": "C",
-      "keywords": [
-        "book review",
-        "science fiction",
-        "literary criticism",
-        "The End of Everything",
-        "M. John Harrison"
-      ],
-      "published": "2026-12-19T12:34:11.000Z"
     },
     {
       "id": "da2d6ab50ca05669",
@@ -1551,22 +1583,6 @@
         "ecosystem"
       ],
       "published": "2026-12-10T09:20:33.000Z"
-    },
-    {
-      "id": "bb18b251e7fe73bd",
-      "title": "Can we improve macOS System Settings?",
-      "source": "Jeff Geerling",
-      "source_url": "https://www.jeffgeerling.com/",
-      "url": "https://www.jeffgeerling.com/blog/2026/can-we-improve-macos-system-settings/",
-      "pacer": "A",
-      "keywords": [
-        "macOS",
-        "System Settings",
-        "UI/UX",
-        "Apple",
-        "Software Design"
-      ],
-      "published": "2026-12-10T02:39:00.000Z"
     },
     {
       "id": "7beed60255fad8f6",
@@ -3231,22 +3247,6 @@
         "AI Economics"
       ],
       "published": "2026-10-25T21:00:00.000Z"
-    },
-    {
-      "id": "87bb67770936ade6",
-      "title": "MacOS Extensions pack for the Apple Network Server v1.0",
-      "source": "Old Vintage Computing Research",
-      "source_url": "https://oldvcr.blogspot.com/",
-      "url": "https://oldvcr.blogspot.com/2026/10/macos-extensions-pack-for-apple-network.html",
-      "pacer": "E",
-      "keywords": [
-        "Apple Network Server",
-        "Harpoon",
-        "AIX",
-        "Mac OS",
-        "Vintage Computing"
-      ],
-      "published": "2026-10-25T01:21:15.939Z"
     },
     {
       "id": "6f5fa08df216e09d",
@@ -5329,6 +5329,16 @@
     }
   ],
   "links": [
+    {
+      "source": "fc276215e95555e4",
+      "target": "5723f149184671f3",
+      "shared_keywords": [
+        "HomeAssistant",
+        "SmartHome",
+        "IoT"
+      ],
+      "strength": 0.6
+    },
     {
       "source": "15e6d8667b7c2366",
       "target": "904038a4f33e7c5b",
