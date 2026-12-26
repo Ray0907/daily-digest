@@ -1,6 +1,106 @@
 {
-  "last_updated": "2026-12-25T01:57:23.586Z",
+  "last_updated": "2026-12-26T01:53:10.056Z",
   "articles": [
+    {
+      "id": "ff29e14af4239c53",
+      "title": "My vibe-coded Go WiFi supplicant gets me online!",
+      "url": "https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/",
+      "source": "Michael Stapelbergs Website",
+      "source_url": "https://michael.stapelberg.ch/",
+      "published": "2026-12-25T08:36:00.000Z",
+      "summary_en": "The author discusses the evolution of WiFi support on gokrazy, a Go-based Linux appliance platform. After years of relying on Ethernet and unencrypted connections due to the complexity of C-based supplicants, the project is now exploring the use of coding agents to implement robust, Go-native WiFi supplicants.",
+      "summary_zh": "作者探討了基於 Go 的 Linux 應用平台 gokrazy 中 WiFi 支援的演進過程。由於 C 語言編寫的網路驗證程序過於複雜，該平台長期依賴乙太網路或開放 WiFi，目前正嘗試利用 AI 程式碼代理來開發更完善的 Go 原生 WiFi 驗證解決方案。",
+      "keywords": [
+        "gokrazy",
+        "Go",
+        "WiFi",
+        "Linux",
+        "supplicant"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article explains the conceptual history and technical challenges of implementing WiFi support within a Go-only architecture.",
+      "pacer_reason_zh": "本文解釋了在純 Go 架構中實作 WiFi 支援的概念歷史與技術挑戰。"
+    },
+    {
+      "id": "ca5688f1fe1521ee",
+      "title": "This Week on The Analog Antiquarian",
+      "url": "https://www.filfre.net/2026/12/this-week-on-the-analog-antiquarian-2/",
+      "source": "The Digital Antiquarian",
+      "source_url": "https://www.filfre.net/",
+      "published": "2026-12-25T08:16:59.000Z",
+      "summary_en": "The author sends holiday greetings to readers of The Analog Antiquarian and announces a short hiatus. The blog will return in two weeks following a break for the festive season.",
+      "summary_zh": "作者向《The Analog Antiquarian》的讀者致上節日祝福，並宣布將暫停更新兩週。部落格將在假期結束後恢復發文。",
+      "keywords": [
+        "The Analog Antiquarian",
+        "holiday update",
+        "blog hiatus",
+        "digital history",
+        "announcement"
+      ],
+      "pacer": "R",
+      "pacer_reason_en": "This is a brief administrative update regarding the blog's publication schedule.",
+      "pacer_reason_zh": "這是一篇關於部落格發佈時間表的簡短行政公告。"
+    },
+    {
+      "id": "83edb3ce8c7f5875",
+      "title": "Book Review: The Serviceberry - Abundance and Reciprocity in the Natural World by Robin Wall Kimmerer ★★★★☆",
+      "url": "https://shkspr.mobi/blog/2026/12/book-review-the-serviceberry-abundance-and-reciprocity-in-the-natural-world-by-robin-wall-kimmerer/",
+      "source": "Terence Eden’s Blog",
+      "source_url": "https://shkspr.mobi/blog",
+      "published": "2026-12-25T12:34:38.000Z",
+      "summary_en": "This review explores Robin Wall Kimmerer's 'The Serviceberry,' a book that examines the concept of a gift economy through the biological relationship between serviceberry trees and birds. It highlights the author's contemplative approach to natural abundance and the reciprocal systems found in the natural world.",
+      "summary_zh": "這篇書評介紹了 Robin Wall Kimmerer 的《The Serviceberry》，書中透過服務漿果樹與鳥類之間的生物共生關係，探討了「禮物經濟」的概念。文章強調了作者如何以沈思的筆觸，描繪自然界中豐富的資源與互惠系統。",
+      "keywords": [
+        "Robin Wall Kimmerer",
+        "The Serviceberry",
+        "Gift Economy",
+        "Nature",
+        "Book Review"
+      ],
+      "pacer": "A",
+      "pacer_reason_en": "The book uses the natural relationship between trees and birds as an analogy to explain and explore the socio-economic concept of a 'gifting economy.'",
+      "pacer_reason_zh": "本書運用樹木與鳥類之間的自然關係作為類比，藉此解釋並探討「禮物經濟」這一社會經濟概念。"
+    },
+    {
+      "id": "249103414a4ff87b",
+      "title": "Pelican brass band Christmas carols",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-25T15:45:33.000Z",
+      "summary_en": "Simon Willison shares a festive, interactive animation created by Claude 3.5 Sonnet featuring a brass band of pelicans playing Christmas carols for harbor seals. The project showcases creative generative AI capabilities in producing whimsical, thematic visual experiences.",
+      "summary_zh": "Simon Willison 分享了一個由 Claude 3.5 Sonnet 創作的節日互動動畫，內容為一群鵜鶘組成的銅管樂隊為港口海豹演奏聖誕頌歌。此專案展示了生成式 AI 在創造異想天開的視覺體驗方面的應用。",
+      "keywords": [
+        "Claude",
+        "AI Art",
+        "Animation",
+        "Christmas",
+        "Generative AI"
+      ],
+      "pacer": "E",
+      "pacer_reason_en": "The article serves as a practical experiment and demonstration of AI-generated content.",
+      "pacer_reason_zh": "本文作為人工智慧生成內容的實務實驗與演示。"
+    },
+    {
+      "id": "4bb83deed9165c19",
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-25T11:31:54.000Z",
+      "summary_en": "Simon Willison shares his personal workflow for developing and publishing Datasette plugins. He demonstrates the process using a cookiecutter template, GitHub Actions, and AI-assisted coding to build a sparklines visualization plugin.",
+      "summary_zh": "Simon Willison 分享了他開發與發佈 Datasette 外掛程式的個人工作流程。他透過影片展示如何利用 cookiecutter 模板、GitHub Actions 以及 AI 輔助編寫代碼，來開發一個名為 datasette-sparklines 的圖表外掛。",
+      "keywords": [
+        "Datasette",
+        "Plugin Development",
+        "Workflow",
+        "Cookiecutter",
+        "GitHub Actions"
+      ],
+      "pacer": "P",
+      "pacer_reason_en": "The content describes a step-by-step process and practical workflow for building and shipping software plugins.",
+      "pacer_reason_zh": "該內容描述了構建與發布軟體外掛的逐步過程與實踐工作流程。"
+    },
     {
       "id": "23231379e34a6bb3",
       "title": "Another Southern Hemisphere classic computer Christmas",

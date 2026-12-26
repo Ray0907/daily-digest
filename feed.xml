@@ -4,8 +4,53 @@
     <title>Daily Digest</title>
     <link>https://YOUR_USERNAME.github.io/daily-digest</link>
     <description>Curated tech blog summaries, inspired by Andrej Karpathy's reading list</description>
-    <lastBuildDate>Fri, 25 Dec 2026 01:57:23 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 01:53:10 GMT</lastBuildDate>
     
+    <item>
+      <title>My vibe-coded Go WiFi supplicant gets me online!</title>
+      <link>https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/</link>
+      <guid>https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/</guid>
+      <pubDate>Fri, 25 Dec 2026 08:36:00 GMT</pubDate>
+      <source url="https://michael.stapelberg.ch/">Michael Stapelbergs Website</source>
+      <description>The author discusses the evolution of WiFi support on gokrazy, a Go-based Linux appliance platform. After years of relying on Ethernet and unencrypted connections due to the complexity of C-based supplicants, the project is now exploring the use of coding agents to implement robust, Go-native WiFi supplicants.</description>
+    </item>
+
+    <item>
+      <title>This Week on The Analog Antiquarian</title>
+      <link>https://www.filfre.net/2026/12/this-week-on-the-analog-antiquarian-2/</link>
+      <guid>https://www.filfre.net/2026/12/this-week-on-the-analog-antiquarian-2/</guid>
+      <pubDate>Fri, 25 Dec 2026 08:16:59 GMT</pubDate>
+      <source url="https://www.filfre.net/">The Digital Antiquarian</source>
+      <description>The author sends holiday greetings to readers of The Analog Antiquarian and announces a short hiatus. The blog will return in two weeks following a break for the festive season.</description>
+    </item>
+
+    <item>
+      <title>Book Review: The Serviceberry - Abundance and Reciprocity in the Natural World by Robin Wall Kimmerer ★★★★☆</title>
+      <link>https://shkspr.mobi/blog/2026/12/book-review-the-serviceberry-abundance-and-reciprocity-in-the-natural-world-by-robin-wall-kimmerer/</link>
+      <guid>https://shkspr.mobi/blog/2026/12/book-review-the-serviceberry-abundance-and-reciprocity-in-the-natural-world-by-robin-wall-kimmerer/</guid>
+      <pubDate>Fri, 25 Dec 2026 12:34:38 GMT</pubDate>
+      <source url="https://shkspr.mobi/blog">Terence Eden’s Blog</source>
+      <description>This review explores Robin Wall Kimmerer's 'The Serviceberry,' a book that examines the concept of a gift economy through the biological relationship between serviceberry trees and birds. It highlights the author's contemplative approach to natural abundance and the reciprocal systems found in the natural world.</description>
+    </item>
+
+    <item>
+      <title>Pelican brass band Christmas carols</title>
+      <link>https://simonwillison.net/2026/Dec/25/pelican-brass-band/</link>
+      <guid>https://simonwillison.net/2026/Dec/25/pelican-brass-band/</guid>
+      <pubDate>Fri, 25 Dec 2026 15:45:33 GMT</pubDate>
+      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
+      <description>Simon Willison shares a festive, interactive animation created by Claude 3.5 Sonnet featuring a brass band of pelicans playing Christmas carols for harbor seals. The project showcases creative generative AI capabilities in producing whimsical, thematic visual experiences.</description>
+    </item>
+
+    <item>
+      <title>How I build and release Datasette plugins (Datasette Advent Day 25)</title>
+      <link>https://simonwillison.net/2026/Dec/25/building-datasette-plugins/</link>
+      <guid>https://simonwillison.net/2026/Dec/25/building-datasette-plugins/</guid>
+      <pubDate>Fri, 25 Dec 2026 11:31:54 GMT</pubDate>
+      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
+      <description>Simon Willison shares his personal workflow for developing and publishing Datasette plugins. He demonstrates the process using a cookiecutter template, GitHub Actions, and AI-assisted coding to build a sparklines visualization plugin.</description>
+    </item>
+
     <item>
       <title>Another Southern Hemisphere classic computer Christmas</title>
       <link>https://oldvcr.blogspot.com/2026/12/another-southern-hemisphere-classic.html</link>
@@ -859,51 +904,6 @@
       <pubDate>Tue, 15 Dec 2026 21:31:16 GMT</pubDate>
       <source url="https://pluralistic.net/">Pluralistic: Daily links from Cory Doctorow</source>
       <description>Cory Doctorow challenges common misconceptions about boycotts, arguing that they are meant to be collective actions for systemic change rather than moralizing tools for policing individual consumption. He suggests that focusing on 'voting with your dollars' is ineffective and often leads to performative activism that fails to impact corporate behavior.</description>
-    </item>
-
-    <item>
-      <title>AI Attack Tools are Making Margin Calls on Tech Debt</title>
-      <link>https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/</link>
-      <guid>https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/</guid>
-      <pubDate>Wed, 16 Dec 2026 03:00:29 GMT</pubDate>
-      <source url="https://krebsonsecurity.com/">Krebs on Security</source>
-      <description>The rise of AI-powered cyberattack tools is enabling criminals to exploit existing security weaknesses and technical debt more efficiently. Rather than focusing on complex zero-day vulnerabilities, these tools help attackers identify and leverage long-standing organizational security gaps.</description>
-    </item>
-
-    <item>
-      <title>datasette 1.0a49</title>
-      <link>https://simonwillison.net/2026/Dec/16/datasette/</link>
-      <guid>https://simonwillison.net/2026/Dec/16/datasette/</guid>
-      <pubDate>Wed, 16 Dec 2026 05:30:37 GMT</pubDate>
-      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
-      <description>Datasette 1.0a49 introduces column extraction, allowing users to split table columns into separate tables linked by foreign keys. The release also adds an API explorer and improved debugging tools for permission checks, enabling developers to better track and troubleshoot access policies.</description>
-    </item>
-
-    <item>
-      <title>Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)</title>
-      <link>https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/</link>
-      <guid>https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/</guid>
-      <pubDate>Tue, 15 Dec 2026 23:54:07 GMT</pubDate>
-      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
-      <description>Simon Willison demonstrates the use of Fly.io's Sprites 2.0 to implement sandboxed code execution in Datasette Agent. This approach allows for complex data operations that go beyond standard SQL queries.</description>
-    </item>
-
-    <item>
-      <title>datasette-agent-sandbox-sprites 0.1a0</title>
-      <link>https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/</link>
-      <guid>https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/</guid>
-      <pubDate>Tue, 15 Dec 2026 22:58:14 GMT</pubDate>
-      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
-      <description>Simon Willison has released datasette-agent-sandbox-sprites 0.1a0, a new plugin for Datasette Agent. It enables agent sessions to execute code within a secure sandbox environment powered by Fly.io's Sprites 2.0 technology.</description>
-    </item>
-
-    <item>
-      <title>datasette-agent-sandbox 0.1a0</title>
-      <link>https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/</link>
-      <guid>https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/</guid>
-      <pubDate>Tue, 15 Dec 2026 22:50:58 GMT</pubDate>
-      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
-      <description>Simon Willison has released version 0.1a0 of datasette-agent-sandbox, a new underlying abstraction for his sandboxing projects. This initial release is currently being utilized to support the datasette-agent-sandbox-sprites project.</description>
     </item>
   </channel>
 </rss>
