@@ -4,8 +4,80 @@
     <title>Daily Digest</title>
     <link>https://YOUR_USERNAME.github.io/daily-digest</link>
     <description>Curated tech blog summaries, inspired by Andrej Karpathy's reading list</description>
-    <lastBuildDate>Sun, 27 Dec 2026 01:04:34 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 01:45:56 GMT</lastBuildDate>
     
+    <item>
+      <title>Happy Holidays!</title>
+      <link>https://susam.net/fc.html</link>
+      <guid>https://susam.net/fc.html</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://susam.net/">Susam Pal</source>
+      <description>The author shares a holiday greeting while explaining their use of 'feed-only' posts, which appear exclusively in RSS feeds rather than on web pages. This practice is inspired by initiatives like the RSS Club to encourage alternative ways of consuming content.</description>
+    </item>
+
+    <item>
+      <title>Endings and Beginnings</title>
+      <link>https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/</link>
+      <guid>https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://lucumr.pocoo.org/">Armin Ronacher's Thoughts and Writings</source>
+      <description>The author reflects on how AI models have evolved faster than expected, shifting from being a tool for human engineers to a driver of fundamental industry changes. He argues that the new bottleneck in software development is no longer human speed, but the inefficiency of current systems, prompting a move toward faster iteration environments and agent-centric programming.</description>
+    </item>
+
+    <item>
+      <title>&quot;Goodbye, World!&quot; A funeral for coding</title>
+      <link>https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/</link>
+      <guid>https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/</guid>
+      <pubDate>Sun, 27 Dec 2026 12:34:35 GMT</pubDate>
+      <source url="https://shkspr.mobi/blog">Terence Eden’s Blog</source>
+      <description>The author reflects on the lack of rituals in the programming community by contrasting the ubiquitous 'Hello, World!' tradition with a metaphorical funeral for code. The piece explores the need for symbolic practices in technology to mark significant moments and transitions.</description>
+    </item>
+
+    <item>
+      <title>Gadget Review: Portable and Flexible 10W(?) Solar Panel ★★☆☆☆</title>
+      <link>https://shkspr.mobi/blog/2026/12/gadget-review-portable-and-flexible-10w-solar-panel/</link>
+      <guid>https://shkspr.mobi/blog/2026/12/gadget-review-portable-and-flexible-10w-solar-panel/</guid>
+      <pubDate>Sat, 26 Dec 2026 12:34:14 GMT</pubDate>
+      <source url="https://shkspr.mobi/blog">Terence Eden’s Blog</source>
+      <description>The author reviews an inexpensive, portable solar panel purchased from AliExpress, highlighting significant discrepancies between its advertised specifications and actual performance. The device failed to meet its 10W power claim and contained misleading information regarding its port compatibility.</description>
+    </item>
+
+    <item>
+      <title>Publishing Git repos with a static site generator</title>
+      <link>https://simonwillison.net/2026/Dec/27/git-repos-static/</link>
+      <guid>https://simonwillison.net/2026/Dec/27/git-repos-static/</guid>
+      <pubDate>Sun, 27 Dec 2026 12:25:25 GMT</pubDate>
+      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
+      <description>Alex Chan demonstrates how to host public Git repositories using static web hosting by leveraging Git's 'dumb protocol.' This method allows for serving read-only repositories as simple static files over HTTP, reducing reliance on third-party platforms.</description>
+    </item>
+
+    <item>
+      <title>Endings and Beginnings</title>
+      <link>https://simonwillison.net/2026/Dec/27/endings-and-beginnings/</link>
+      <guid>https://simonwillison.net/2026/Dec/27/endings-and-beginnings/</guid>
+      <pubDate>Sun, 27 Dec 2026 11:54:04 GMT</pubDate>
+      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
+      <description>This post discusses Armin Ronacher's analysis of agentic engineering, highlighting the tension between open-source values and the shift toward proprietary AI models. It emphasizes the need for veteran developers to engage with these changes to guide the future of software development.</description>
+    </item>
+
+    <item>
+      <title>You Can't Force People to Fix Things: An Interview with Colin Percival</title>
+      <link>https://simonwillison.net/2026/Dec/27/hn-51072289/</link>
+      <guid>https://simonwillison.net/2026/Dec/27/hn-51072289/</guid>
+      <pubDate>Sun, 27 Dec 2026 10:05:56 GMT</pubDate>
+      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
+      <description>The author reflects on how the rise of AI coding agents has significantly reduced their tolerance for technical debt. By automating refactoring and documentation tasks, agents make it easier to address technical debt as a routine side task rather than a major development project.</description>
+    </item>
+
+    <item>
+      <title>Managers, here's why you should still hire human engineers</title>
+      <link>https://seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/</link>
+      <guid>https://seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://seangoedecke.com">seangoedecke.com RSS feed</source>
+      <description>This article discusses the ongoing importance of human engineers in a landscape increasingly influenced by AI automation. It explores the unique value human judgment and oversight bring to software development processes.</description>
+    </item>
+
     <item>
       <title>Top Construction Physics Posts of 2026, and Suggest a Post Idea</title>
       <link>https://www.construction-physics.com/p/top-construction-physics-posts-of</link>
@@ -832,78 +904,6 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
       <source url="https://seangoedecke.com">seangoedecke.com RSS feed</source>
       <description>This article explores the phenomenon of why long-term internet users often perceive the web as deteriorating over time. It suggests that this shift in perspective is primarily a result of personal maturation rather than an objective decline in the quality of the internet itself.</description>
-    </item>
-
-    <item>
-      <title>Anthropic has a new remote browser in Claude</title>
-      <link>https://martinalderson.com/posts/anthropic-has-a-new-remote-browser-in-claude/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=feed</link>
-      <guid>https://martinalderson.com/posts/anthropic-has-a-new-remote-browser-in-claude/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=feed</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <source url="https://martinalderson.com/">Martin Alderson</source>
-      <description>Anthropic has introduced a new feature allowing Claude to operate a remote browser and use user credentials. This advancement highlights the growing tension between autonomous agent capabilities and existing web security measures like bot detection.</description>
-    </item>
-
-    <item>
-      <title>This Week in Source Control: 16 December 2026</title>
-      <link>https://nesbitt.io/2026/12/16/this-week-in-source-control.html</link>
-      <guid>https://nesbitt.io/2026/12/16/this-week-in-source-control.html</guid>
-      <pubDate>Wed, 16 Dec 2026 10:00:00 GMT</pubDate>
-      <source url="https://nesbitt.io/">Andrew Nesbitt</source>
-      <description>This update covers recent developments in version control software, including critical security fixes for Git v2.98.0-rc2 and GitHub Desktop. It also details the findings of GitHub’s internal security investigation into a May 2026 breach caused by a compromised VS Code extension.</description>
-    </item>
-
-    <item>
-      <title>The case of the bug that caused network cards to catch fire, literally</title>
-      <link>https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/</link>
-      <guid>https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/</guid>
-      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
-      <source url="https://devblogs.microsoft.com/oldnewthing/">The Old New Thing</source>
-      <description>This post recounts a unique technical anomaly where a specific software bug caused network hardware to physically overheat and catch fire. It highlights the rare intersection of software errors and catastrophic hardware failure.</description>
-    </item>
-
-    <item>
-      <title>Variable Tab Widths in Pure CSS</title>
-      <link>https://shkspr.mobi/blog/2026/12/variable-tab-widths-in-pure-css/</link>
-      <guid>https://shkspr.mobi/blog/2026/12/variable-tab-widths-in-pure-css/</guid>
-      <pubDate>Wed, 16 Dec 2026 12:34:01 GMT</pubDate>
-      <source url="https://shkspr.mobi/blog">Terence Eden’s Blog</source>
-      <description>This article explores the use of the CSS 'tab-size' property to control the rendering of tab characters in code blocks. It demonstrates how developers can customize tab widths to fit specific styling preferences or readability requirements.</description>
-    </item>
-
-    <item>
-      <title>Pluralistic: More of something worse (16 Dec 2026)</title>
-      <link>https://pluralistic.net/2026/12/16/see-you-in-2027/</link>
-      <guid>https://pluralistic.net/2026/12/16/see-you-in-2027/</guid>
-      <pubDate>Wed, 16 Dec 2026 22:54:32 GMT</pubDate>
-      <source url="https://pluralistic.net/">Pluralistic: Daily links from Cory Doctorow</source>
-      <description>Cory Doctorow argues that automation driven by management serves to reduce labor costs rather than improve work quality, leading to the process he calls 'enshittification.' He criticizes the tech industry's attempts to frame AI as a revolutionary positive force by drawing flawed analogies to the early web.</description>
-    </item>
-
-    <item>
-      <title>Datasette Enrichments (Datasette Advent Day 16)</title>
-      <link>https://simonwillison.net/2026/Dec/16/datasette-enrichments/</link>
-      <guid>https://simonwillison.net/2026/Dec/16/datasette-enrichments/</guid>
-      <pubDate>Wed, 16 Dec 2026 23:54:15 GMT</pubDate>
-      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
-      <description>Datasette Enrichments allows users to perform row-by-row data transformations such as geocoding or regex extraction. The latest update integrates Datasette Agent, enabling AI-powered suggestions and configuration for these data enrichment processes.</description>
-    </item>
-
-    <item>
-      <title>datasette-enrichments 0.7a0</title>
-      <link>https://simonwillison.net/2026/Dec/16/datasette-enrichments/</link>
-      <guid>https://simonwillison.net/2026/Dec/16/datasette-enrichments/</guid>
-      <pubDate>Wed, 16 Dec 2026 22:37:40 GMT</pubDate>
-      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
-      <description>Datasette Enrichments 0.7a0 introduces an updated UI that uses modal dialogs for performing row-level data transformations. The release also adds integration with Datasette Agent, allowing for smarter, automated form population when modifying table data.</description>
-    </item>
-
-    <item>
-      <title>xkcd 3338: Internet Friends</title>
-      <link>https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/</link>
-      <guid>https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/</guid>
-      <pubDate>Wed, 16 Dec 2026 22:17:40 GMT</pubDate>
-      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
-      <description>Simon Willison shares a recommendation for the latest long-form xkcd comic, 'Internet Friends'. The post highlights the comic's thematic focus on internet history and the evolution of artificial intelligence.</description>
     </item>
   </channel>
 </rss>

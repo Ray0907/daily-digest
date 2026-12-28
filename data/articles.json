@@ -1,6 +1,166 @@
 {
-  "last_updated": "2026-12-27T01:04:34.277Z",
+  "last_updated": "2026-12-28T01:45:56.576Z",
   "articles": [
+    {
+      "id": "4805d28f18f2c889",
+      "title": "Happy Holidays!",
+      "url": "https://susam.net/fc.html",
+      "source": "Susam Pal",
+      "source_url": "https://susam.net/",
+      "published": "2026-12-27T00:00:00.000Z",
+      "summary_en": "The author shares a holiday greeting while explaining their use of 'feed-only' posts, which appear exclusively in RSS feeds rather than on web pages. This practice is inspired by initiatives like the RSS Club to encourage alternative ways of consuming content.",
+      "summary_zh": "作者在分享節日問候的同時，說明了其網站「僅限資訊來源（feed-only）」貼文的概念。這種做法僅發佈於 RSS 訂閱源而非網頁上，旨在響應推廣 RSS Club 等替代性內容傳播方式的趨勢。",
+      "keywords": [
+        "RSS",
+        "Feed-only",
+        "Blogging",
+        "Digital publishing",
+        "RSS Club"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The post explains the concept and rationale behind feed-only publishing.",
+      "pacer_reason_zh": "文章解釋了「僅限資訊來源」發佈模式的概念與背後動機。"
+    },
+    {
+      "id": "7c2586deef2fbdd1",
+      "title": "Endings and Beginnings",
+      "url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+      "source": "Armin Ronacher's Thoughts and Writings",
+      "source_url": "https://lucumr.pocoo.org/",
+      "published": "2026-12-27T00:00:00.000Z",
+      "summary_en": "The author reflects on how AI models have evolved faster than expected, shifting from being a tool for human engineers to a driver of fundamental industry changes. He argues that the new bottleneck in software development is no longer human speed, but the inefficiency of current systems, prompting a move toward faster iteration environments and agent-centric programming.",
+      "summary_zh": "作者回顧過去一年，指出 AI 模型的演進速度遠超預期，已從輔助工具轉變為推動軟體工程根本變革的動力。他認為軟體開發的瓶頸已不再是人類，而是現有系統的效率不足，這促使產業界轉向追求更快的迭代環境與以 AI 代理為中心的程式設計模式。",
+      "keywords": [
+        "AI",
+        "Software Engineering",
+        "Development Tools",
+        "Agents",
+        "Programming Languages"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article is a reflection on conceptual shifts in software engineering driven by AI, rather than a technical tutorial or specific data study.",
+      "pacer_reason_zh": "本文屬於對 AI 推動軟體工程概念轉變的深度思考與觀點闡述，而非技術教學或數據研究報告。"
+    },
+    {
+      "id": "97ffa512cd9bc88b",
+      "title": "\"Goodbye, World!\" A funeral for coding",
+      "url": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/",
+      "source": "Terence Eden’s Blog",
+      "source_url": "https://shkspr.mobi/blog",
+      "published": "2026-12-27T12:34:35.000Z",
+      "summary_en": "The author reflects on the lack of rituals in the programming community by contrasting the ubiquitous 'Hello, World!' tradition with a metaphorical funeral for code. The piece explores the need for symbolic practices in technology to mark significant moments and transitions.",
+      "summary_zh": "作者藉由一場為程式碼舉辦的虛構葬禮，反思了程式設計社群缺乏儀式感的問題。文章對比了象徵性的「Hello, World!」傳統，探討科技領域中建立紀念儀式以標記重要時刻與轉變的必要性。",
+      "keywords": [
+        "coding culture",
+        "rituals",
+        "programming",
+        "Hello World",
+        "technology philosophy"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article is a philosophical exploration of the nature of programming culture and the role of rituals in the community.",
+      "pacer_reason_zh": "本文屬於針對程式設計文化本質與社群儀式作用的哲學性探討。"
+    },
+    {
+      "id": "b8438a3e4940e21a",
+      "title": "Gadget Review: Portable and Flexible 10W(?) Solar Panel ★★☆☆☆",
+      "url": "https://shkspr.mobi/blog/2026/12/gadget-review-portable-and-flexible-10w-solar-panel/",
+      "source": "Terence Eden’s Blog",
+      "source_url": "https://shkspr.mobi/blog",
+      "published": "2026-12-26T12:34:14.000Z",
+      "summary_en": "The author reviews an inexpensive, portable solar panel purchased from AliExpress, highlighting significant discrepancies between its advertised specifications and actual performance. The device failed to meet its 10W power claim and contained misleading information regarding its port compatibility.",
+      "summary_zh": "作者評測了一款從 AliExpress 購買的廉價便攜式太陽能板，並指出該產品的實際性能與廣告宣傳嚴重不符。該設備不僅未能達到 10W 的輸出功率，其接口規格說明也存在誤導性。",
+      "keywords": [
+        "solar panel",
+        "product review",
+        "AliExpress",
+        "gadget",
+        "misleading advertising"
+      ],
+      "pacer": "E",
+      "pacer_reason_en": "The article functions as a practical test and evaluation of a product's real-world performance against its specifications.",
+      "pacer_reason_zh": "本文透過實際測試與評估，將產品的真實性能表現與規格說明進行了比較。"
+    },
+    {
+      "id": "58cf9baac8631fed",
+      "title": "Publishing Git repos with a static site generator",
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-27T12:25:25.000Z",
+      "summary_en": "Alex Chan demonstrates how to host public Git repositories using static web hosting by leveraging Git's 'dumb protocol.' This method allows for serving read-only repositories as simple static files over HTTP, reducing reliance on third-party platforms.",
+      "summary_zh": "Alex Chan 展示了如何利用 Git 的「啞協議」（dumb protocol）將公開代碼庫遷移至靜態網站託管服務。此方法將代碼庫轉換為唯讀的靜態檔案透過 HTTP 傳輸，從而減少對第三方平台的依賴。",
+      "keywords": [
+        "Git",
+        "static hosting",
+        "dumb protocol",
+        "web development",
+        "open source"
+      ],
+      "pacer": "P",
+      "pacer_reason_en": "The article explains a practical method and workflow for migrating and hosting Git repositories statically.",
+      "pacer_reason_zh": "文章介紹了一種實用的遷移與託管 Git 代碼庫的流程與操作方法。"
+    },
+    {
+      "id": "0a8fe079a7b55dc6",
+      "title": "Endings and Beginnings",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-27T11:54:04.000Z",
+      "summary_en": "This post discusses Armin Ronacher's analysis of agentic engineering, highlighting the tension between open-source values and the shift toward proprietary AI models. It emphasizes the need for veteran developers to engage with these changes to guide the future of software development.",
+      "summary_zh": "本文探討 Armin Ronacher 對代理型工程（agentic engineering）的觀點，強調開源價值與封閉 AI 模型之間的矛盾。文中呼籲資深開發者應積極參與技術轉型，以引導軟體開發的未來發展。",
+      "keywords": [
+        "agentic engineering",
+        "open source",
+        "AI",
+        "software development",
+        "ethics"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article is primarily conceptual, focusing on the philosophical and professional implications of AI development within the open-source community.",
+      "pacer_reason_zh": "本文主要屬於概念性探討，聚焦於 AI 發展對開源社群帶來的哲學與專業影響。"
+    },
+    {
+      "id": "447b87e5e785ae3e",
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-27T10:05:56.000Z",
+      "summary_en": "The author reflects on how the rise of AI coding agents has significantly reduced their tolerance for technical debt. By automating refactoring and documentation tasks, agents make it easier to address technical debt as a routine side task rather than a major development project.",
+      "summary_zh": "作者分享了 AI 編程代理（coding agents）的崛起如何降低了他們對技術債的容忍度。由於現在可以通過提示詞自動完成重構和文檔更新，處理技術債已變得像日常雜務一樣輕鬆，而非繁重的開發任務。",
+      "keywords": [
+        "technical-debt",
+        "coding-agents",
+        "AI-development",
+        "refactoring",
+        "software-engineering"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article provides a conceptual shift in how developers approach technical debt in the era of AI automation.",
+      "pacer_reason_zh": "本文提出了一種概念上的轉變，探討開發者在 AI 自動化時代應如何看待技術債。"
+    },
+    {
+      "id": "aa4cbdc80b1e299c",
+      "title": "Managers, here's why you should still hire human engineers",
+      "url": "https://seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/",
+      "source": "seangoedecke.com RSS feed",
+      "source_url": "https://seangoedecke.com",
+      "published": "2026-12-27T00:00:00.000Z",
+      "summary_en": "This article discusses the ongoing importance of human engineers in a landscape increasingly influenced by AI automation. It explores the unique value human judgment and oversight bring to software development processes.",
+      "summary_zh": "這篇文章探討了在人工智慧自動化日益普及的環境下，聘用人類工程師的必要性與持續價值。內容分析了人類判斷力與監管在軟體開發過程中不可或缺的作用。",
+      "keywords": [
+        "human engineers",
+        "AI automation",
+        "software development",
+        "management",
+        "human judgment"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article focuses on explaining the conceptual argument for human-led engineering versus automation.",
+      "pacer_reason_zh": "該文章聚焦於解釋為何人類主導工程相較於自動化更具價值，屬於觀念性探討。"
+    },
     {
       "id": "e32776f420bb8da0",
       "title": "Top Construction Physics Posts of 2026, and Suggest a Post Idea",
