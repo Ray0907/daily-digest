@@ -4,8 +4,53 @@
     <title>Daily Digest</title>
     <link>https://YOUR_USERNAME.github.io/daily-digest</link>
     <description>Curated tech blog summaries, inspired by Andrej Karpathy's reading list</description>
-    <lastBuildDate>Mon, 28 Dec 2026 01:45:56 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:02:59 GMT</lastBuildDate>
     
+    <item>
+      <title>I Already Had tmux</title>
+      <link>https://it-notes.dragas.net/2026/12/28/i-already-had-tmux/</link>
+      <guid>https://it-notes.dragas.net/2026/12/28/i-already-had-tmux/</guid>
+      <pubDate>Mon, 28 Dec 2026 08:15:00 GMT</pubDate>
+      <source url="https://it-notes.dragas.net/">IT Notes</source>
+      <description>This article explores advanced tmux techniques for remote build management beyond simple session detachment. It demonstrates how to configure persistent build windows that stay open after completion, allowing users to inspect logs without needing an active shell.</description>
+    </item>
+
+    <item>
+      <title>Making Things vs. Saying Things </title>
+      <link>https://blog.jim-nielsen.com/2026/making-vs-saying/</link>
+      <guid>https://blog.jim-nielsen.com/2026/making-vs-saying/</guid>
+      <pubDate>Sun, 27 Dec 2026 19:00:00 GMT</pubDate>
+      <source url="https://blog.jim-nielsen.com/">Jim Nielsen’s Blog</source>
+      <description>The author reflects on the shifting satisfaction between coding and writing, noting that while coding offers clear, objective feedback, writing provides deeper long-term fulfillment. They observe that LLMs have changed the nature of coding, making writing a more unique and rewarding intellectual challenge.</description>
+    </item>
+
+    <item>
+      <title>Top 10 posts of 2026</title>
+      <link>https://www.johndcook.com/blog/2026/12/28/top-10-posts-of-2026/</link>
+      <guid>https://www.johndcook.com/blog/2026/12/28/top-10-posts-of-2026/</guid>
+      <pubDate>Mon, 28 Dec 2026 15:13:18 GMT</pubDate>
+      <source url="https://www.johndcook.com/blog">John D. Cook</source>
+      <description>This post provides a curated list of the ten most popular articles published on John D. Cook's website in 2026. The topics range from mathematical identities and computational nuances to historical perspectives on numerical systems.</description>
+    </item>
+
+    <item>
+      <title>Gadget Review: EBL's USB-C powered AA batteries ★★★★⯪</title>
+      <link>https://shkspr.mobi/blog/2026/12/gadget-review-ebls-usb-c-powered-aa-batteries/</link>
+      <guid>https://shkspr.mobi/blog/2026/12/gadget-review-ebls-usb-c-powered-aa-batteries/</guid>
+      <pubDate>Mon, 28 Dec 2026 12:34:12 GMT</pubDate>
+      <source url="https://shkspr.mobi/blog">Terence Eden’s Blog</source>
+      <description>This review examines EBL's new USB-C rechargeable AA batteries, which offer a convenient charging solution for devices still reliant on traditional battery slots. The author evaluates the practicality of integrating modern universal charging standards into everyday AA-powered electronics.</description>
+    </item>
+
+    <item>
+      <title>Nobody Complains About Freedom of Speech </title>
+      <link>https://idiallo.com/byte-size/free-speech-violation</link>
+      <guid>https://idiallo.com/byte-size/free-speech-violation</guid>
+      <pubDate>Mon, 28 Dec 2026 02:55:58 GMT</pubDate>
+      <source url="https://idiallo.com/">Software and Tech stories from an Insider - iDiallo.com</source>
+      <description>The article explores the distinction between true freedom of speech and government-compelled language. It argues that when authorities mandate specific terminology, such as renaming AI to SI, it constitutes an encroachment on speech that private entities cannot effectively mirror.</description>
+    </item>
+
     <item>
       <title>Happy Holidays!</title>
       <link>https://susam.net/fc.html</link>
@@ -859,51 +904,6 @@
       <pubDate>Fri, 18 Dec 2026 00:27:27 GMT</pubDate>
       <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
       <description>This post highlights concerns regarding the impact of AI-generated content on the literary world, specifically how it disadvantages human writers and erodes reader trust. It suggests that the widespread adoption of automated writing threatens the credibility of traditional publishing gatekeepers.</description>
-    </item>
-
-    <item>
-      <title>UK mountains in the Grand Canyon</title>
-      <link>https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/</link>
-      <guid>https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/</guid>
-      <pubDate>Thu, 17 Dec 2026 22:32:19 GMT</pubDate>
-      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
-      <description>Simon Willison developed a tool using AI to visualize whether the Brecon Beacons mountain range would fit inside the Grand Canyon. The project demonstrates the capabilities of generative AI and geospatial data processing, humorously revealing that the mountains would fit if flipped upside down.</description>
-    </item>
-
-    <item>
-      <title>Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)</title>
-      <link>https://simonwillison.net/2026/Dec/17/datasette-paper/</link>
-      <guid>https://simonwillison.net/2026/Dec/17/datasette-paper/</guid>
-      <pubDate>Thu, 17 Dec 2026 21:14:21 GMT</pubDate>
-      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
-      <description>This post highlights the Datasette Paper plugin, a collaborative tool for editing markdown documents directly within Datasette. It features real-time multi-user editing, embedded data widgets, and support for custom SQL queries or interactive views.</description>
-    </item>
-
-    <item>
-      <title>datasette-enrichments-re2 0.2a0</title>
-      <link>https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/</link>
-      <guid>https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/</guid>
-      <pubDate>Thu, 17 Dec 2026 01:02:01 GMT</pubDate>
-      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
-      <description>Simon Willison released version 0.2a0 of the datasette-enrichments-re2 plugin, which allows users to perform regular expression transformations on SQLite data. This update includes support for Datasette Agent hints, edit previews, and integration with the re2-pyodide library for browser-based usage via WebAssembly.</description>
-    </item>
-
-    <item>
-      <title>re2-pyodide v1.1.20261208</title>
-      <link>https://simonwillison.net/2026/Dec/17/re2-pyodide/</link>
-      <guid>https://simonwillison.net/2026/Dec/17/re2-pyodide/</guid>
-      <pubDate>Thu, 17 Dec 2026 00:42:42 GMT</pubDate>
-      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
-      <description>Simon Willison has released re2-pyodide, a wheel that brings Google's secure RE2 regular expression library to the Pyodide/WebAssembly environment. This package acts as a temporary bridge for developers until official support is added to the main google-re2 project.</description>
-    </item>
-
-    <item>
-      <title>The internet didn't get worse, you just got old</title>
-      <link>https://seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/</link>
-      <guid>https://seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <source url="https://seangoedecke.com">seangoedecke.com RSS feed</source>
-      <description>This article explores the phenomenon of why long-term internet users often perceive the web as deteriorating over time. It suggests that this shift in perspective is primarily a result of personal maturation rather than an objective decline in the quality of the internet itself.</description>
     </item>
   </channel>
 </rss>

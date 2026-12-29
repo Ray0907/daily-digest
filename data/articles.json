@@ -1,6 +1,106 @@
 {
-  "last_updated": "2026-12-28T01:45:56.576Z",
+  "last_updated": "2026-12-29T04:02:59.552Z",
   "articles": [
+    {
+      "id": "0e7fc55a96399ed6",
+      "title": "I Already Had tmux",
+      "url": "https://it-notes.dragas.net/2026/12/28/i-already-had-tmux/",
+      "source": "IT Notes",
+      "source_url": "https://it-notes.dragas.net/",
+      "published": "2026-12-28T08:15:00.000Z",
+      "summary_en": "This article explores advanced tmux techniques for remote build management beyond simple session detachment. It demonstrates how to configure persistent build windows that stay open after completion, allowing users to inspect logs without needing an active shell.",
+      "summary_zh": "本文探討了超越簡單會話分離的 tmux 進階技巧，用於管理遠端建置任務。作者展示了如何配置持久化的建置視窗，使其在執行完成後保持開啟狀態，方便使用者無需進入互動式 Shell 即可檢查日誌。",
+      "keywords": [
+        "tmux",
+        "FreeBSD",
+        "automation",
+        "CLI",
+        "build-management"
+      ],
+      "pacer": "P",
+      "pacer_reason_en": "The article provides a practical, step-by-step tutorial on using specific tmux commands to automate and manage build processes.",
+      "pacer_reason_zh": "本文提供了實用的分步教學，指導讀者如何利用特定的 tmux 指令來自動化與管理建置流程。"
+    },
+    {
+      "id": "1b4e658b08806f96",
+      "title": "Making Things vs. Saying Things ",
+      "url": "https://blog.jim-nielsen.com/2026/making-vs-saying/",
+      "source": "Jim Nielsen’s Blog",
+      "source_url": "https://blog.jim-nielsen.com/",
+      "published": "2026-12-27T19:00:00.000Z",
+      "summary_en": "The author reflects on the shifting satisfaction between coding and writing, noting that while coding offers clear, objective feedback, writing provides deeper long-term fulfillment. They observe that LLMs have changed the nature of coding, making writing a more unique and rewarding intellectual challenge.",
+      "summary_zh": "作者探討了編碼與寫作在滿足感上的差異，指出編碼提供了客觀的二元反饋，而寫作則帶來更深層的長期成就感。他們認為，隨著大型語言模型（LLM）的普及，寫作已成為比編碼更具獨特智力挑戰與價值的活動。",
+      "keywords": [
+        "coding",
+        "writing",
+        "LLM",
+        "productivity",
+        "creative work"
+      ],
+      "pacer": "A",
+      "pacer_reason_en": "The article uses an analogous comparison between the nature of coding and prose writing to explore personal satisfaction and the impact of AI.",
+      "pacer_reason_zh": "文章透過對比編碼與散文寫作的性質，來探討個人成就感及人工智慧對創作過程的影響。"
+    },
+    {
+      "id": "8912c4bba4aeb0c6",
+      "title": "Top 10 posts of 2026",
+      "url": "https://www.johndcook.com/blog/2026/12/28/top-10-posts-of-2026/",
+      "source": "John D. Cook",
+      "source_url": "https://www.johndcook.com/blog",
+      "published": "2026-12-28T15:13:18.000Z",
+      "summary_en": "This post provides a curated list of the ten most popular articles published on John D. Cook's website in 2026. The topics range from mathematical identities and computational nuances to historical perspectives on numerical systems.",
+      "summary_zh": "這篇文章整理了 John D. Cook 網站上 2026 年最受歡迎的十篇貼文。內容涵蓋數學恆等式、計算細節以及對古代數系歷史的探討。",
+      "keywords": [
+        "mathematics",
+        "blog recap",
+        "data analysis",
+        "history of math",
+        "John D. Cook"
+      ],
+      "pacer": "R",
+      "pacer_reason_en": "The article functions as a curated list and reference guide to previously published content.",
+      "pacer_reason_zh": "這篇文章作為先前發表內容的精選清單與參考指南。"
+    },
+    {
+      "id": "722b036c6f8adb36",
+      "title": "Gadget Review: EBL's USB-C powered AA batteries ★★★★⯪",
+      "url": "https://shkspr.mobi/blog/2026/12/gadget-review-ebls-usb-c-powered-aa-batteries/",
+      "source": "Terence Eden’s Blog",
+      "source_url": "https://shkspr.mobi/blog",
+      "published": "2026-12-28T12:34:12.000Z",
+      "summary_en": "This review examines EBL's new USB-C rechargeable AA batteries, which offer a convenient charging solution for devices still reliant on traditional battery slots. The author evaluates the practicality of integrating modern universal charging standards into everyday AA-powered electronics.",
+      "summary_zh": "這篇文章評測了 EBL 推出的 USB-C 充電式 AA 電池，為仍需使用傳統電池的設備提供了一種現代化的充電解決方案。作者探討了將通用充電標準應用於日常電池設備的實用性。",
+      "keywords": [
+        "USB-C",
+        "rechargeable batteries",
+        "EBL",
+        "gadget review",
+        "AA batteries"
+      ],
+      "pacer": "E",
+      "pacer_reason_en": "The content functions as a hands-on product review, providing an assessment based on the author's personal testing and evaluation of the device.",
+      "pacer_reason_zh": "本文屬於產品開箱評測，根據作者實際使用後的體驗與評估進行分析。"
+    },
+    {
+      "id": "2779a5d1ac3b5a8e",
+      "title": "Nobody Complains About Freedom of Speech ",
+      "url": "https://idiallo.com/byte-size/free-speech-violation",
+      "source": "Software and Tech stories from an Insider - iDiallo.com",
+      "source_url": "https://idiallo.com/",
+      "published": "2026-12-28T02:55:58.000Z",
+      "summary_en": "The article explores the distinction between true freedom of speech and government-compelled language. It argues that when authorities mandate specific terminology, such as renaming AI to SI, it constitutes an encroachment on speech that private entities cannot effectively mirror.",
+      "summary_zh": "本文探討了言論自由與政府強制語言之間的區別。作者認為，當權力機構強制要求使用特定術語（例如將 AI 改稱為 SI）時，這便構成了對言論的干預，而這是私人企業無法有效模擬的壓制手段。",
+      "keywords": [
+        "Freedom of speech",
+        "Government power",
+        "Terminology",
+        "AI",
+        "Censorship"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The content explains the conceptual definition of freedom of speech and analyzes how government authority influences language norms.",
+      "pacer_reason_zh": "本文闡述了言論自由的概念定義，並分析了政府權力如何影響語言規範。"
+    },
     {
       "id": "4805d28f18f2c889",
       "title": "Happy Holidays!",
