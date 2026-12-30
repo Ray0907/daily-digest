@@ -4,8 +4,89 @@
     <title>Daily Digest</title>
     <link>https://YOUR_USERNAME.github.io/daily-digest</link>
     <description>Curated tech blog summaries, inspired by Andrej Karpathy's reading list</description>
-    <lastBuildDate>Tue, 29 Dec 2026 04:02:59 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 02:18:43 GMT</lastBuildDate>
     
+    <item>
+      <title>One-liner for percentile annotations</title>
+      <link>https://entropicthoughts.com/percentile-annotations-oneliner</link>
+      <guid>https://entropicthoughts.com/percentile-annotations-oneliner</guid>
+      <pubDate>Mon, 28 Dec 2026 23:00:00 GMT</pubDate>
+      <source url="https://entropicthoughts.com/">Entropic Thoughts</source>
+      <description>This article provides a concise one-liner command for calculating and annotating percentiles from numeric data directly in the terminal. It serves as a practical utility for developers processing log files or command-line outputs.</description>
+    </item>
+
+    <item>
+      <title>Simple VM isolation for agents on macOS</title>
+      <link>https://rakhim.exotext.com/simple-vm-isolation-for-agents-on-macos</link>
+      <guid>https://rakhim.exotext.com/simple-vm-isolation-for-agents-on-macos</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://rakhim.exotext.com/">Rakhim's blog</source>
+      <description>The author explores using OrbStack VMs to create an isolated, ephemeral environment for AI agents on macOS to protect personal files and SSH keys. The post highlights security pitfalls regarding network and filesystem access and provides a script called 'orbcage' to automate the setup of a hardened environment.</description>
+    </item>
+
+    <item>
+      <title>A Brief History of Human Condition</title>
+      <link>https://matklad.github.io/2026/12/30/history-of-human-condition.html</link>
+      <guid>https://matklad.github.io/2026/12/30/history-of-human-condition.html</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://matklad.github.io/">matklad</source>
+      <description>The author explores the historical evolution of human civilization, focusing on how humans transitioned from simple individuals to complex, collaborative societies. The post aims to move beyond traditional 'kings and battles' history to examine the mechanisms that allow human collective action.</description>
+    </item>
+
+    <item>
+      <title>Site updates</title>
+      <link>https://www.johndcook.com/blog/2026/12/29/site-updates/</link>
+      <guid>https://www.johndcook.com/blog/2026/12/29/site-updates/</guid>
+      <pubDate>Tue, 29 Dec 2026 16:57:22 GMT</pubDate>
+      <source url="https://www.johndcook.com/blog">John D. Cook</source>
+      <description>John D. Cook reports on recent maintenance performed on his website during the break. The updates primarily focus on improving the robustness and user interface of various calculator tools.</description>
+    </item>
+
+    <item>
+      <title>Game Review: Split Fiction ★★★☆☆</title>
+      <link>https://shkspr.mobi/blog/2026/12/game-review-split-fiction/</link>
+      <guid>https://shkspr.mobi/blog/2026/12/game-review-split-fiction/</guid>
+      <pubDate>Tue, 29 Dec 2026 12:34:14 GMT</pubDate>
+      <source url="https://shkspr.mobi/blog">Terence Eden’s Blog</source>
+      <description>The author reviews the cooperative game 'Split Fiction,' comparing it unfavorably to 'It Takes Two.' The game focuses on a narrative-driven puzzle experience where two players must collaborate to escape a story-extracting machine.</description>
+    </item>
+
+    <item>
+      <title>Happy 17th Birthday to KrebsOnSecurity.com</title>
+      <link>https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/</link>
+      <guid>https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/</guid>
+      <pubDate>Tue, 29 Dec 2026 23:17:21 GMT</pubDate>
+      <source url="https://krebsonsecurity.com/">Krebs on Security</source>
+      <description>KrebsOnSecurity marks its 17th anniversary, reflecting on a challenging year for cybersecurity. Despite a lower volume of posts, the blog achieved record-breaking readership in 2026.</description>
+    </item>
+
+    <item>
+      <title>Jarvis</title>
+      <link>https://simonwillison.net/2026/Dec/30/jarvis/</link>
+      <guid>https://simonwillison.net/2026/Dec/30/jarvis/</guid>
+      <pubDate>Wed, 30 Dec 2026 01:28:11 GMT</pubDate>
+      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
+      <description>Simon Willison shares his experience using OpenAI's technology to create a voice-controlled interface for 3D printing software. By describing objects aloud, he can model and print them, creating a real-world application reminiscent of the AI assistant Jarvis.</description>
+    </item>
+
+    <item>
+      <title>Quoting Amos Wenger</title>
+      <link>https://simonwillison.net/2026/Dec/30/amos-wenger/</link>
+      <guid>https://simonwillison.net/2026/Dec/30/amos-wenger/</guid>
+      <pubDate>Wed, 30 Dec 2026 01:19:23 GMT</pubDate>
+      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
+      <description>Amos Wenger reflects on his shift from traditional hand-coding to a broader sense of agency as an 'inventor.' He suggests that one's relationship with technical minutiae changes over time, prioritizing outcomes over the specific act of artisanal programming.</description>
+    </item>
+
+    <item>
+      <title>Datasette video advent calendar retrospective</title>
+      <link>https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/</link>
+      <guid>https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/</guid>
+      <pubDate>Tue, 29 Dec 2026 20:24:35 GMT</pubDate>
+      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
+      <description>Simon Willison reflects on his 2026 advent calendar project, which featured 25 short daily videos highlighting new tools and features within the Datasette ecosystem. The post covers technical production challenges, the use of coding agents for video editing, and key lessons learned from the initiative.</description>
+    </item>
+
     <item>
       <title>I Already Had tmux</title>
       <link>https://it-notes.dragas.net/2026/12/28/i-already-had-tmux/</link>
@@ -823,87 +904,6 @@
       <pubDate>Fri, 18 Dec 2026 17:30:39 GMT</pubDate>
       <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
       <description>Simon Willison has released ijson-pyodide, a stop-gap WebAssembly wheel for the ijson library to support Pyodide environments. This utility allows developers to seamlessly integrate JSON streaming capabilities into Pyodide projects like Datasette Lite by using conditional dependencies in their pyproject.toml.</description>
-    </item>
-
-    <item>
-      <title>datasette-unsafe-root-for-all 0.1a0</title>
-      <link>https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/</link>
-      <guid>https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/</guid>
-      <pubDate>Fri, 18 Dec 2026 15:33:37 GMT</pubDate>
-      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
-      <description>Simon Willison has released a new Datasette plugin called 'datasette-unsafe-root-for-all', which forces a root session for all requests. This tool is designed specifically to simplify local development and testing of new plugins.</description>
-    </item>
-
-    <item>
-      <title>Quoting Hang Xu</title>
-      <link>https://simonwillison.net/2026/Dec/18/hang-xu/</link>
-      <guid>https://simonwillison.net/2026/Dec/18/hang-xu/</guid>
-      <pubDate>Fri, 18 Dec 2026 08:03:51 GMT</pubDate>
-      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
-      <description>This post highlights a paradigm shift in AI-assisted development where designers act as de-constructors rather than builders. By using generative AI, the workflow changes from building up an MVP to refining and removing excess features from overly complex initial outputs.</description>
-    </item>
-
-    <item>
-      <title>llm-openai-via-codex 0.1a1</title>
-      <link>https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/</link>
-      <guid>https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/</guid>
-      <pubDate>Fri, 18 Dec 2026 07:10:13 GMT</pubDate>
-      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
-      <description>Simon Willison has released version 0.1a1 of the llm-openai-via-codex plugin. This update ensures compatibility with the latest LLM releases, allowing users to access models using their existing OpenAI sessions and billing.</description>
-    </item>
-
-    <item>
-      <title>A Lean introduction to dependent types</title>
-      <link>https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/</link>
-      <guid>https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/</guid>
-      <pubDate>Thu, 17 Dec 2026 01:56:00 GMT</pubDate>
-      <source url="https://eli.thegreenplace.net/">Eli Bendersky's website</source>
-      <description>This article provides a concise introduction to dependent types using the Lean 4 programming language. It aims to offer a brief overview and motivation for why dependent typing is a powerful and useful capability in formal verification and programming.</description>
-    </item>
-
-    <item>
-      <title>I’M COMING WITH YOU</title>
-      <link>https://geohot.github.io//blog/jekyll/update/2026/12/17/coming-with-you.html</link>
-      <guid>https://geohot.github.io//blog/jekyll/update/2026/12/17/coming-with-you.html</guid>
-      <pubDate>Thu, 17 Dec 2026 05:00:00 GMT</pubDate>
-      <source url="https://geohot.github.io//blog/">the singularity is nearer</source>
-      <description>The author reflects on the human desire to transcend obsolescence in the face of rapid AI advancement, expressing a determination to participate in the inevitable emergence of superior intelligence. By blending artistic expression with a futurist mindset, the post explores the complex emotional state of embracing a transformative, potentially post-human future.</description>
-    </item>
-
-    <item>
-      <title>Superintelligence Is Not a Useful Concept</title>
-      <link>https://borretti.me/article/superintelligence-is-not-a-useful-concept</link>
-      <guid>https://borretti.me/article/superintelligence-is-not-a-useful-concept</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <source url="https://borretti.me/">Fernando Borretti</source>
-      <description>The author argues that 'superintelligence' is an inadequate framework for understanding the future of AI. Instead, they call for a more nuanced and accurate ontology to better analyze the capabilities and risks of advanced systems.</description>
-    </item>
-
-    <item>
-      <title>Pell’s equation and Chebyshev’s polynomials</title>
-      <link>https://www.johndcook.com/blog/2026/12/17/pell-chebyshev/</link>
-      <guid>https://www.johndcook.com/blog/2026/12/17/pell-chebyshev/</guid>
-      <pubDate>Thu, 17 Dec 2026 17:09:41 GMT</pubDate>
-      <source url="https://www.johndcook.com/blog">John D. Cook</source>
-      <description>This article explores the historical context of Pell’s equation, a classical Diophantine equation, and examines its mathematical relationship with Chebyshev polynomials. It provides a brief overview of the equation's long-standing research history spanning from ancient mathematicians to Fermat.</description>
-    </item>
-
-    <item>
-      <title>Theatre Review: Choir of Man ★★☆☆☆</title>
-      <link>https://shkspr.mobi/blog/2026/12/theatre-review-choir-of-man/</link>
-      <guid>https://shkspr.mobi/blog/2026/12/theatre-review-choir-of-man/</guid>
-      <pubDate>Thu, 17 Dec 2026 12:34:47 GMT</pubDate>
-      <source url="https://shkspr.mobi/blog">Terence Eden’s Blog</source>
-      <description>This theatre review provides a critical assessment of the stage show 'Choir of Man', characterizing it as a dull performance that relies on cheap gimmicks like free drinks to entertain the audience. The author ultimately gives the production a low rating, suggesting it lacks genuine substance.</description>
-    </item>
-
-    <item>
-      <title>Quoting Gilad Edelman</title>
-      <link>https://simonwillison.net/2026/Dec/18/gilad-edelman/</link>
-      <guid>https://simonwillison.net/2026/Dec/18/gilad-edelman/</guid>
-      <pubDate>Fri, 18 Dec 2026 00:27:27 GMT</pubDate>
-      <source url="http://simonwillison.net/">Simon Willison's Weblog</source>
-      <description>This post highlights concerns regarding the impact of AI-generated content on the literary world, specifically how it disadvantages human writers and erodes reader trust. It suggests that the widespread adoption of automated writing threatens the credibility of traditional publishing gatekeepers.</description>
     </item>
   </channel>
 </rss>

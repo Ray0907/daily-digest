@@ -1,6 +1,186 @@
 {
-  "last_updated": "2026-12-29T04:02:59.552Z",
+  "last_updated": "2026-12-30T02:18:43.553Z",
   "articles": [
+    {
+      "id": "8cf59a6dce7e62a7",
+      "title": "One-liner for percentile annotations",
+      "url": "https://entropicthoughts.com/percentile-annotations-oneliner",
+      "source": "Entropic Thoughts",
+      "source_url": "https://entropicthoughts.com/",
+      "published": "2026-12-28T23:00:00.000Z",
+      "summary_en": "This article provides a concise one-liner command for calculating and annotating percentiles from numeric data directly in the terminal. It serves as a practical utility for developers processing log files or command-line outputs.",
+      "summary_zh": "本文提供了一行指令，用於直接在終端機中對數值數據進行百分位數計算與標註。這是一個適合開發者在處理日誌檔案或指令輸出時使用的實用工具。",
+      "keywords": [
+        "terminal",
+        "command line",
+        "percentile",
+        "data processing",
+        "linux"
+      ],
+      "pacer": "P",
+      "pacer_reason_en": "The article is a practical, step-by-step tutorial providing a specific command-line snippet for a technical task.",
+      "pacer_reason_zh": "本文是一篇實用的逐步教學，提供了解決技術任務的特定指令腳本。"
+    },
+    {
+      "id": "ded90520aa0aa7df",
+      "title": "Simple VM isolation for agents on macOS",
+      "url": "https://rakhim.exotext.com/simple-vm-isolation-for-agents-on-macos",
+      "source": "Rakhim's blog",
+      "source_url": "https://rakhim.exotext.com/",
+      "published": "2026-12-29T00:00:00.000Z",
+      "summary_en": "The author explores using OrbStack VMs to create an isolated, ephemeral environment for AI agents on macOS to protect personal files and SSH keys. The post highlights security pitfalls regarding network and filesystem access and provides a script called 'orbcage' to automate the setup of a hardened environment.",
+      "summary_zh": "作者分享了如何利用 OrbStack 虛擬機為 macOS 上的 AI 代理程式建立隔離的執行環境，以保護個人文件與 SSH 金鑰安全。文中指出了隔離環境在網路與檔案存取上的潛在風險，並提供了一個名為「orbcage」的腳本工具來自動化部署受限的開發沙盒。",
+      "keywords": [
+        "macOS",
+        "AI agents",
+        "OrbStack",
+        "VM isolation",
+        "security"
+      ],
+      "pacer": "P",
+      "pacer_reason_en": "The article provides a practical, step-by-step approach to securing AI agents, including a script for automated setup.",
+      "pacer_reason_zh": "這篇文章提供了保護 AI 代理的實用操作指南，並包含自動化設定的指令腳本。"
+    },
+    {
+      "id": "3eb439b31fc83dc3",
+      "title": "A Brief History of Human Condition",
+      "url": "https://matklad.github.io/2026/12/30/history-of-human-condition.html",
+      "source": "matklad",
+      "source_url": "https://matklad.github.io/",
+      "published": "2026-12-30T00:00:00.000Z",
+      "summary_en": "The author explores the historical evolution of human civilization, focusing on how humans transitioned from simple individuals to complex, collaborative societies. The post aims to move beyond traditional 'kings and battles' history to examine the mechanisms that allow human collective action.",
+      "summary_zh": "作者探討了人類文明的演進史，重點關注人類如何從個體發展成能進行大規模協作的複雜社會。本文試圖超越傳統以「帝王與戰爭」為主的歷史敘事，探討人類實現集體行動背後的機制。",
+      "keywords": [
+        "human history",
+        "civilization",
+        "collaboration",
+        "evolution",
+        "human condition"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article is an exploration of abstract concepts regarding human history, collective cooperation, and the evolution of civilization.",
+      "pacer_reason_zh": "本文是對人類歷史、集體協作及文明演進等抽象概念的探索與解釋。"
+    },
+    {
+      "id": "93f5339e260f2147",
+      "title": "Site updates",
+      "url": "https://www.johndcook.com/blog/2026/12/29/site-updates/",
+      "source": "John D. Cook",
+      "source_url": "https://www.johndcook.com/blog",
+      "published": "2026-12-29T16:57:22.000Z",
+      "summary_en": "John D. Cook reports on recent maintenance performed on his website during the break. The updates primarily focus on improving the robustness and user interface of various calculator tools.",
+      "summary_zh": "John D. Cook 分享了他在假期期間對網站進行的維護工作。主要的改進在於優化了多個計算器頁面，增強了對邊緣情況的處理能力並提升了使用者介面體驗。",
+      "keywords": [
+        "website maintenance",
+        "calculator",
+        "user interface",
+        "web development",
+        "John D. Cook"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The post provides a conceptual overview of site maintenance updates rather than a technical tutorial or data-heavy report.",
+      "pacer_reason_zh": "該文章提供了網站維護更新的概念性概述，而非技術教學或數據報告。"
+    },
+    {
+      "id": "831401b686fe432b",
+      "title": "Game Review: Split Fiction ★★★☆☆",
+      "url": "https://shkspr.mobi/blog/2026/12/game-review-split-fiction/",
+      "source": "Terence Eden’s Blog",
+      "source_url": "https://shkspr.mobi/blog",
+      "published": "2026-12-29T12:34:14.000Z",
+      "summary_en": "The author reviews the cooperative game 'Split Fiction,' comparing it unfavorably to 'It Takes Two.' The game focuses on a narrative-driven puzzle experience where two players must collaborate to escape a story-extracting machine.",
+      "summary_zh": "作者評論了合作遊戲《Split Fiction》，並將其與《It Takes Two》進行了比較，認為表現略遜一籌。遊戲的核心機制是兩名玩家需要透過合作解決謎題，逃離一台試圖提取故事靈感的機器。",
+      "keywords": [
+        "game review",
+        "co-op games",
+        "Split Fiction",
+        "gaming",
+        "indie games"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article is a subjective review describing the game's premise, mechanics, and the author's personal experience.",
+      "pacer_reason_zh": "本文屬於主觀評論，旨在介紹遊戲背景、機制以及作者的個人體驗。"
+    },
+    {
+      "id": "f58461bea72bd68c",
+      "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "source": "Krebs on Security",
+      "source_url": "https://krebsonsecurity.com/",
+      "published": "2026-12-29T23:17:21.000Z",
+      "summary_en": "KrebsOnSecurity marks its 17th anniversary, reflecting on a challenging year for cybersecurity. Despite a lower volume of posts, the blog achieved record-breaking readership in 2026.",
+      "summary_zh": "KrebsOnSecurity 慶祝成立 17 週年，並回顧了這一年在資安領域面臨的挑戰。儘管發文頻率降低，該部落格在 2026 年仍創下了歷史新高的閱讀流量。",
+      "keywords": [
+        "KrebsOnSecurity",
+        "Cybersecurity",
+        "Anniversary",
+        "Digital Media",
+        "Brian Krebs"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article functions as an anniversary reflection, describing the current state and status of the publication.",
+      "pacer_reason_zh": "本文屬於週年紀念回顧，旨在描述該出版物的現況與里程碑。"
+    },
+    {
+      "id": "59c1b16195d77b68",
+      "title": "Jarvis",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-30T01:28:11.000Z",
+      "summary_en": "Simon Willison shares his experience using OpenAI's technology to create a voice-controlled interface for 3D printing software. By describing objects aloud, he can model and print them, creating a real-world application reminiscent of the AI assistant Jarvis.",
+      "summary_zh": "Simon Willison 分享了他利用 OpenAI 技術打造語音控制 3D 列印軟體的經驗。透過口述描述物件，系統能自動建模並發送至印表機進行列印，實現了類似鋼鐵人賈維斯的 AI 體驗。",
+      "keywords": [
+        "generative-ai",
+        "openai",
+        "3d-printing",
+        "ai",
+        "llms"
+      ],
+      "pacer": "E",
+      "pacer_reason_en": "The post serves as an anecdotal evidence of current AI capabilities by documenting a practical experiment combining voice control and 3D printing.",
+      "pacer_reason_zh": "本文透過實作紀錄展示了語音控制與 3D 列印結合的實驗成果，作為當前 AI 能力的實證。"
+    },
+    {
+      "id": "dbb425f7bc498014",
+      "title": "Quoting Amos Wenger",
+      "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-30T01:19:23.000Z",
+      "summary_en": "Amos Wenger reflects on his shift from traditional hand-coding to a broader sense of agency as an 'inventor.' He suggests that one's relationship with technical minutiae changes over time, prioritizing outcomes over the specific act of artisanal programming.",
+      "summary_zh": "Amos Wenger 反思了他從傳統手寫程式轉向以「發明家」身份獲得更高掌控感的過程。他認為個人對技術細節的執著會隨年齡增長而改變，重點在於實現目標而非拘泥於手工編碼。",
+      "keywords": [
+        "Amos Wenger",
+        "coding",
+        "software engineering",
+        "generative AI",
+        "productivity"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The content provides a conceptual reflection on the philosophy of programming and personal career evolution.",
+      "pacer_reason_zh": "此內容提供了關於程式設計哲學與個人職涯演進的概念性反思。"
+    },
+    {
+      "id": "b52f3959d2476ee5",
+      "title": "Datasette video advent calendar retrospective",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-29T20:24:35.000Z",
+      "summary_en": "Simon Willison reflects on his 2026 advent calendar project, which featured 25 short daily videos highlighting new tools and features within the Datasette ecosystem. The post covers technical production challenges, the use of coding agents for video editing, and key lessons learned from the initiative.",
+      "summary_zh": "Simon Willison 回顧了 2026 年的「Datasette 聖誕倒數」專案，該專案透過 25 部每日短片展示了 Datasette 生態系統的新功能。本文探討了影片製作的技術挑戰、利用 AI 代理進行剪輯的心得，以及從中獲得的年度經驗教訓。",
+      "keywords": [
+        "Datasette",
+        "video production",
+        "retrospective",
+        "coding agents",
+        "software development"
+      ],
+      "pacer": "E",
+      "pacer_reason_en": "The article functions as a project retrospective, providing empirical insights and lessons learned from a specific multi-week initiative.",
+      "pacer_reason_zh": "本文屬於專案回顧，分享了針對特定多週計畫所獲得的實證經驗與心得。"
+    },
     {
       "id": "0e7fc55a96399ed6",
       "title": "I Already Had tmux",
