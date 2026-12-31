@@ -1,6 +1,186 @@
 {
-  "last_updated": "2026-12-30T02:18:43.553Z",
+  "last_updated": "2026-12-31T02:00:29.387Z",
   "articles": [
+    {
+      "id": "0fa171cae35160f1",
+      "title": "Building a tiny proof checker",
+      "url": "https://bernsteinbear.com/blog/tiny-proof/?utm_source=rss",
+      "source": "Max Bernstein's Blog",
+      "source_url": "https://bernsteinbear.com/",
+      "published": "2026-12-30T00:00:00.000Z",
+      "summary_en": "This post explores the Lean programming language, which functions as both a tool for writing software and a formal proof checker. The author describes the interactive process of constructing mathematical proofs and encourages readers to experiment with Lean's syntax and theorem-proving workflow.",
+      "summary_zh": "這篇文章介紹了 Lean 程式語言，該語言不僅能編寫軟體，同時也是一種形式化驗證工具。作者描述了編寫數學證明時的互動體驗，並鼓勵讀者嘗試操作 Lean 的語法，親自體驗定理證明的過程。",
+      "keywords": [
+        "Lean",
+        "formal methods",
+        "proof checker",
+        "programming",
+        "mathematics"
+      ],
+      "pacer": "P",
+      "pacer_reason_en": "The article functions as an introductory guide and encouragement for readers to interactively test and write proofs in the Lean environment.",
+      "pacer_reason_zh": "本文作為入門引導，鼓勵讀者在 Lean 環境中進行互動式測試與編寫證明。"
+    },
+    {
+      "id": "e8d6a1af314030ae",
+      "title": "LLM vs. MP3 Player",
+      "url": "https://blog.jim-nielsen.com/2026/llm-vs-mp3-player/",
+      "source": "Jim Nielsen’s Blog",
+      "source_url": "https://blog.jim-nielsen.com/",
+      "published": "2026-12-30T19:00:00.000Z",
+      "summary_en": "The author recounts the frustrating experience of manually managing music files on a modern MP3 player for his son. He highlights the tedious feedback loop of transferring files, editing metadata, and troubleshooting persistent playback issues due to poor device software.",
+      "summary_zh": "作者分享了為兒子手動管理 MP3 播放器音樂檔案的挫折經歷。文中描述了反覆傳輸檔案、編輯元數據以及排除播放器軟體缺陷所帶來的繁瑣流程。",
+      "keywords": [
+        "MP3 player",
+        "file management",
+        "metadata",
+        "tech support",
+        "usability"
+      ],
+      "pacer": "A",
+      "pacer_reason_en": "The article uses the frustrating real-world experience of managing an MP3 player as an analogy for deeper issues in modern technology and user interface design.",
+      "pacer_reason_zh": "本文透過管理 MP3 播放器的實際挫折經驗，作為探討現代科技與使用者介面設計問題的類比。"
+    },
+    {
+      "id": "2d8bb2819efb4c08",
+      "title": "How They Stuff The Animals",
+      "url": "https://feed.tedium.co/link/15204/17578902/stuffed-animal-history",
+      "source": "Tedium: The Dull Side of the Internet.",
+      "source_url": "https://tedium.co/",
+      "published": "2026-12-30T00:00:00.000Z",
+      "summary_en": "This article explores the often-overlooked history and manufacturing processes behind stuffed animals. It provides an in-depth look at a common consumer item that many people take for granted.",
+      "summary_zh": "本文探討了填充玩具背後鮮為人知的歷史與製作過程。透過深入剖析我們習以為常的玩偶，帶領讀者了解這項日常消費品背後的細節。",
+      "keywords": [
+        "stuffed animals",
+        "manufacturing",
+        "history",
+        "toys",
+        "Tedium"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article focuses on providing an explanation and history of a specific subject, fitting the conceptual category.",
+      "pacer_reason_zh": "本文旨在提供特定主題的背景說明與歷史脈絡，符合概念型（Conceptual）分類。"
+    },
+    {
+      "id": "b3be53451be0826e",
+      "title": "This Week in Source Control: 30 December 2026",
+      "url": "https://nesbitt.io/2026/12/30/this-week-in-source-control.html",
+      "source": "Andrew Nesbitt",
+      "source_url": "https://nesbitt.io/",
+      "published": "2026-12-30T10:00:00.000Z",
+      "summary_en": "This weekly digest covers recent updates and security patches in the version control and forge ecosystem. Key highlights include critical fixes for git-credential-oauth regarding OAuth token vulnerabilities and security updates for Forgejo Actions.",
+      "summary_zh": "本週摘要涵蓋了版本控制與代碼託管生態系統的最新更新與安全性修補。重點包括 git-credential-oauth 的 OAuth 權杖漏洞修復，以及 Forgejo Actions 的安全性更新。",
+      "keywords": [
+        "version control",
+        "git",
+        "security",
+        "Forgejo",
+        "OAuth"
+      ],
+      "pacer": "R",
+      "pacer_reason_en": "The article functions as a periodic reference digest, curating news and updates from various sources in the development tools sector.",
+      "pacer_reason_zh": "本文屬於定期整理的參考摘要，彙整了開發工具領域的各項新聞與更新資訊。"
+    },
+    {
+      "id": "ca309eaf5bf30e93",
+      "title": "How to install Anubis on SteamOS",
+      "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+      "source": "Xe Iaso's blog",
+      "source_url": "https://xeiaso.net/",
+      "published": "2026-12-30T00:00:00.000Z",
+      "summary_en": "This post provides a brief overview regarding the installation process of Anubis on SteamOS. The author emphasizes that there is a logical rationale behind the specific steps provided for this configuration.",
+      "summary_zh": "本文簡要介紹了在 SteamOS 上安裝 Anubis 的流程。作者強調這些安裝步驟背後都有其明確的邏輯與原因。",
+      "keywords": [
+        "Anubis",
+        "SteamOS",
+        "Installation",
+        "Guide",
+        "Tech"
+      ],
+      "pacer": "P",
+      "pacer_reason_en": "The article functions as a procedural guide for installing software on a specific platform.",
+      "pacer_reason_zh": "本文屬於針對特定平台進行軟體安裝的操作指南。"
+    },
+    {
+      "id": "389edbfebee771b6",
+      "title": "Why can't you buy eBooks with National Book Tokens?",
+      "url": "https://shkspr.mobi/blog/2026/12/why-cant-you-buy-ebooks-with-national-book-tokens/",
+      "source": "Terence Eden’s Blog",
+      "source_url": "https://shkspr.mobi/blog",
+      "published": "2026-12-30T12:34:56.000Z",
+      "summary_en": "The author explores why National Book Tokens are increasingly irrelevant in the modern digital age, specifically highlighting their inability to be used for purchasing eBooks. The post discusses the disconnect between traditional gift vouchers and the current digital reading ecosystem.",
+      "summary_zh": "作者探討了為什麼國家圖書代金券（National Book Tokens）在現代數位時代顯得越來越不合時宜，特別是無法用於購買電子書的問題。文章分析了傳統紙本禮券與當前數位閱讀生態之間的斷層。",
+      "keywords": [
+        "eBooks",
+        "National Book Tokens",
+        "retail",
+        "digital transformation",
+        "bookselling"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article is a conceptual critique exploring the misalignment between a traditional product model and modern digital industry standards.",
+      "pacer_reason_zh": "本文屬於概念性評論，探討了傳統產品模式與現代數位產業標準之間的不協調。"
+    },
+    {
+      "id": "ae6ab7b3970bfb2f",
+      "title": "Barnard 33: The Horsehead nebula",
+      "url": "https://maurycyz.com/astro/b33_2/",
+      "source": "Maurycy's Blog",
+      "source_url": "https://maurycyz.com/",
+      "published": "2026-12-29T00:00:00.000Z",
+      "summary_en": "This post provides technical details and processing parameters for an astrophotography project capturing the Horsehead Nebula (Barnard 33). It outlines the equipment used, total exposure time, and the specific image processing steps taken to produce the final stack.",
+      "summary_zh": "本文介紹了馬頭星雲 (Barnard 33) 天文攝影專案的技術參數與處理流程。文中詳細說明了所使用的拍攝設備、累計曝光時間以及後製處理步驟。",
+      "keywords": [
+        "Horsehead Nebula",
+        "Astrophotography",
+        "Barnard 33",
+        "Image processing",
+        "Deep sky"
+      ],
+      "pacer": "E",
+      "pacer_reason_en": "The content acts as a technical evidence log, documenting specific equipment, exposure data, and a processing workflow for a specific astronomical observation.",
+      "pacer_reason_zh": "內容紀錄了特定天文觀測的設備參數、曝光數據與後製流程，屬於技術性證據紀錄。"
+    },
+    {
+      "id": "1c65d66278c0871a",
+      "title": "I was about to delete Ladybird, but they added extensions ",
+      "url": "https://idiallo.com/byte-size/ladybird-browser-now-runs-extensions",
+      "source": "Software and Tech stories from an Insider - iDiallo.com",
+      "source_url": "https://idiallo.com/",
+      "published": "2026-12-30T22:40:30.000Z",
+      "summary_en": "The author explores the performance of the open-source Ladybird browser, initially finding it slow when loading heavy websites. After discovering the browser recently added extension support, the author installed uBlock Origin, which significantly improved performance and usability. This experience highlights the impact of ad-blocking on browser efficiency and the author's decision to keep using Ladybird.",
+      "summary_zh": "作者分享了對開源瀏覽器 Ladybird 的使用體驗，起初發現其在處理繁重網頁時效能不佳。在發現 Ladybird 支援擴充功能後，作者安裝了 uBlock Origin，不僅大幅提升了網頁載入速度，也改善了瀏覽體驗，最終決定將其作為日常工具使用。",
+      "keywords": [
+        "Ladybird",
+        "web browser",
+        "uBlock Origin",
+        "ad-blocking",
+        "browser performance"
+      ],
+      "pacer": "E",
+      "pacer_reason_en": "The article functions as a case study/experiment testing browser performance before and after installing an extension.",
+      "pacer_reason_zh": "本文透過實際測試案例，分享在安裝擴充功能前後對瀏覽器效能的影響與體驗。"
+    },
+    {
+      "id": "739fd312b28ed016",
+      "title": "Quoting Helen Toner",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2026-12-30T12:44:22.000Z",
+      "summary_en": "Simon Willison quotes Helen Toner regarding Google's vague announcement about unauthorized data exfiltration. The discussion highlights concerns that Google's lack of clarity could imply the theft of actual AI model weights.",
+      "summary_zh": "Simon Willison 引用了 Helen Toner 對於 Google 關於未經授權數據外洩公告的評論。討論重點在於 Google 含糊不清的說明，可能會讓人誤以為其 AI 模型權重已遭竊取。",
+      "keywords": [
+        "ai-ethics",
+        "gemini",
+        "google",
+        "generative-ai",
+        "llms"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The content focuses on interpreting and explaining the implications of a specific corporate announcement within the context of AI safety.",
+      "pacer_reason_zh": "內容重點在於解讀並說明在 AI 安全脈絡下，特定企業公告所帶來的影響與意涵。"
+    },
     {
       "id": "8cf59a6dce7e62a7",
       "title": "One-liner for percentile annotations",
