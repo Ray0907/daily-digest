@@ -1,6 +1,166 @@
 {
-  "last_updated": "2027-01-01T02:17:34.626Z",
+  "last_updated": "2027-01-02T02:18:10.615Z",
   "articles": [
+    {
+      "id": "589285b4aa7df237",
+      "title": "Flask in 2026",
+      "url": "https://blog.miguelgrinberg.com/post/flask-in-2026",
+      "source": "Miguel Grinberg's Blog",
+      "source_url": "https://blog.miguelgrinberg.com/feed",
+      "published": "2027-01-01T14:59:45.000Z",
+      "summary_en": "This post provides a brief annual update on the state of the Flask web framework in 2026. The author notes that it has been an exceptionally quiet year for the project with minimal changes.",
+      "summary_zh": "本文針對 Flask 網頁框架在 2026 年的發展狀況進行了年度簡短回顧。作者指出，這一年對於 Flask 專案而言相當平靜，整體變動極少。",
+      "keywords": [
+        "Flask",
+        "Python",
+        "Web Framework",
+        "Software Development",
+        "2026 Update"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article serves as an conceptual overview and status update on a software project's progress.",
+      "pacer_reason_zh": "本文旨在提供軟體專案發展現況的概述與概念性更新。"
+    },
+    {
+      "id": "ae98f53bbab92b9a",
+      "title": "Introducing OoOpsie",
+      "url": "http://xania.org/202701/introducing-ooopsie?utm_source=feed&utm_medium=rss",
+      "source": "Matt Godbolt’s blog",
+      "source_url": "http://xania.org/?utm_source=feed&utm_medium=rss",
+      "published": "2027-01-01T13:24:00.000Z",
+      "summary_en": "Matt Godbolt introduces 'OoOpsie,' an interactive web-based simulator designed to visualize how modern CPUs execute code out-of-order. The tool allows users to step through CPU processes cycle-by-cycle to observe pipeline stages, branch prediction, and speculative execution.",
+      "summary_zh": "Matt Godbolt 推出了 OoOpsie，這是一個網頁版的互動式模擬器，旨在視覺化現代 CPU 如何進行亂序執行（out-of-order execution）。使用者可以逐個時鐘週期觀察處理器流水線、分支預測以及推測性執行的運作過程。",
+      "keywords": [
+        "OoOpsie",
+        "CPU",
+        "simulation",
+        "out-of-order execution",
+        "Compiler Explorer"
+      ],
+      "pacer": "P",
+      "pacer_reason_en": "The article functions as an introduction and tutorial-style guide to a new interactive tool, demonstrating its features for educational purposes.",
+      "pacer_reason_zh": "該文章介紹了一款新的互動工具，並透過示範其功能來引導使用者如何進行學習與操作。"
+    },
+    {
+      "id": "71794e08255710c6",
+      "title": "Agents Don’t Hallucinate",
+      "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
+      "source": "Armin Ronacher's Thoughts and Writings",
+      "source_url": "https://lucumr.pocoo.org/",
+      "published": "2027-01-01T00:00:00.000Z",
+      "summary_en": "The author argues that Large Language Models perform exceptionally well through in-context learning, which allows them to adapt to novel tasks like programming languages without prior training. By processing tools, documentation, and error messages, models can effectively infer functionality and interact with complex systems.",
+      "summary_zh": "作者認為大型語言模型（LLM）透過「上下文學習」展現出強大的適應能力，無需預先訓練即可處理如新程式語言等未知任務。模型能透過解析工具、文件和錯誤訊息來推斷系統功能，從而有效地完成複雜的交互操作。",
+      "keywords": [
+        "LLM",
+        "In-context learning",
+        "Agents",
+        "AI capabilities",
+        "Prompt engineering"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article explores the conceptual framework of how in-context learning enables LLMs to function as autonomous agents.",
+      "pacer_reason_zh": "本文探討了上下文學習如何使大型語言模型能夠作為自主代理運作的概念框架。"
+    },
+    {
+      "id": "d6cf8dad4c1aa00e",
+      "title": "My ears are getting worse and disk space is getting more expensive",
+      "url": "https://shkspr.mobi/blog/2027/01/my-ears-are-getting-worse-and-disk-space-is-getting-more-expensive/",
+      "source": "Terence Eden’s Blog",
+      "source_url": "https://shkspr.mobi/blog",
+      "published": "2027-01-01T12:34:55.000Z",
+      "summary_en": "The author reflects on the evolution of digital audio quality versus storage constraints over the past two decades. He explores how early technological limitations forced compromises in bitrate and sound fidelity, contrasting them with modern standards and his changing auditory perception.",
+      "summary_zh": "作者回顧了過去二十年來數位音訊品質與儲存空間限制之間的演變。文中探討了早期的技術侷限如何迫使人們在位元率與音質上做出妥協，並對比了現代標準與個人聽覺感受的變化。",
+      "keywords": [
+        "digital audio",
+        "MP3",
+        "storage",
+        "technology history",
+        "bitrate"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article focuses on the conceptual evolution and personal reflection of technology and audio standards over time.",
+      "pacer_reason_zh": "本文側重於科技與音訊標準隨時間演變的概念性反思與個人回顧。"
+    },
+    {
+      "id": "80364c4639e13c07",
+      "title": "Upgrading an old TV to Bluetooth with the ES-BT30 ★★★★☆",
+      "url": "https://shkspr.mobi/blog/2026/12/upgrading-an-old-tv-to-bluetooth-with-the-es-bt30/",
+      "source": "Terence Eden’s Blog",
+      "source_url": "https://shkspr.mobi/blog",
+      "published": "2026-12-31T12:34:18.000Z",
+      "summary_en": "The article reviews the Essager ES-BT30, an affordable Bluetooth transmitter that connects to devices via a 3.5mm headphone jack. It provides a simple solution for upgrading older hardware, such as gym TVs, with modern wireless audio connectivity.",
+      "summary_zh": "本文評測了 Essager ES-BT30 這款平價藍牙發射器，它能透過 3.5mm 耳機孔連接至舊款設備。這為健身房電視等舊型硬體提供了一種簡單的升級方案，使其具備現代無線音訊傳輸功能。",
+      "keywords": [
+        "Bluetooth",
+        "Essager ES-BT30",
+        "Tech Upgrade",
+        "Audio",
+        "DIY"
+      ],
+      "pacer": "P",
+      "pacer_reason_en": "The content describes a specific hardware solution and explains how to set up the device, functioning primarily as a how-to guide for a hardware upgrade.",
+      "pacer_reason_zh": "內容描述了一項具體的硬體解決方案並解釋了設備的安裝方式，主要作為硬體升級的操作指南。"
+    },
+    {
+      "id": "48c651256a39aa02",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "source": "Simon Willison's Weblog",
+      "source_url": "http://simonwillison.net/",
+      "published": "2027-01-01T23:58:18.000Z",
+      "summary_en": "This post summarizes the major trends of 2026 in the LLM landscape, highlighting the dominance of agentic workflows, the transformation of software engineering, and the emergence of recursive self-improvement. It reflects on how AI labs successfully commercialized code generation as a primary business model.",
+      "summary_zh": "本文總結了 2026 年大型語言模型（LLM）領域的主要趨勢，強調了代理人工作流（Agents）的主導地位、軟體工程的轉型以及遞迴自我改進的出現。同時也探討了 AI 實驗室如何將程式碼生成確立為成功的商業模式。",
+      "keywords": [
+        "LLM",
+        "Agents",
+        "Software Engineering",
+        "AI Trends",
+        "Recursive Self-Improvement"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article is a conceptual overview and retrospective analysis of major industry trends and shifts in AI capability throughout the year.",
+      "pacer_reason_zh": "本文是對年度產業趨勢與人工智慧能力轉變的概念性概述與回顧分析。"
+    },
+    {
+      "id": "b25c0e48944beb88",
+      "title": "Ten reasons to be optimistic about software engineering and AI",
+      "url": "https://seangoedecke.com/reasons-to-be-optimistic/",
+      "source": "seangoedecke.com RSS feed",
+      "source_url": "https://seangoedecke.com",
+      "published": "2027-01-02T00:00:00.000Z",
+      "summary_en": "The article explores the future of software engineering in the age of AI, highlighting ten key reasons for optimism. It argues that AI will augment developers' capabilities rather than replace them, fostering a more productive and creative professional landscape.",
+      "summary_zh": "這篇文章探討了人工智慧時代軟體工程的未來，並提出了對此保持樂觀的十大理由。作者認為 AI 將增強開發者的能力而非取代他們，從而促進更具生產力與創造力的專業環境。",
+      "keywords": [
+        "software engineering",
+        "artificial intelligence",
+        "tech industry",
+        "future of work",
+        "productivity"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article discusses the theoretical impact of AI on the field of software engineering, providing conceptual arguments for the future of the industry.",
+      "pacer_reason_zh": "本文探討人工智慧對軟體工程領域的理論影響，並提供關於產業未來的概念性論點。"
+    },
+    {
+      "id": "10fe7c3b455a5e89",
+      "title": "Moral mazes in big tech companies",
+      "url": "https://seangoedecke.com/moral-mazes/",
+      "source": "seangoedecke.com RSS feed",
+      "source_url": "https://seangoedecke.com",
+      "published": "2027-01-01T00:00:00.000Z",
+      "summary_en": "This article examines the complex social dynamics and ethical conflicts often found within large technology corporations. It explores how internal power structures and bureaucratic incentives can lead to moral compromises among employees.",
+      "summary_zh": "這篇文章探討了大型科技公司內部常見的複雜社會動態與道德衝突。內容分析了內部的權力結構與行政激勵機制如何導致員工在道德選擇上做出妥協。",
+      "keywords": [
+        "Moral Mazes",
+        "Big Tech",
+        "Corporate Culture",
+        "Ethics",
+        "Organizational Behavior"
+      ],
+      "pacer": "C",
+      "pacer_reason_en": "The article provides a conceptual analysis of organizational structures and behavioral ethics in the tech industry.",
+      "pacer_reason_zh": "本文針對科技產業的組織結構與行為倫理提供了概念性的分析。"
+    },
     {
       "id": "615bf4832ff1eb76",
       "title": "Weekly Update 536: live with Scott Helme from a cabin in the Norwegian mountains",
